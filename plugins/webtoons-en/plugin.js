@@ -2,6 +2,20 @@ const BASE = "https://www.webtoons.com";
 const LANG_PATH = "en";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, ".detail_header .subj, h1.subj") || [])[0] || null,
+        author: (kouhi.html.selectText(html, ".detail_header .author, .author") || [])[0] || null,
+        synopsis: (kouhi.html.selectText(html, ".detail_body .summary, .summary") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".detail_header .genre a, .genre a"),
+        status: (kouhi.html.selectText(html, ".detail_header .day_info, .day_info") || [])[0] || null,
+        coverUrl: (kouhi.html.selectAttr(html, ".detail_header .thmb img, .thmb img", "src") || [])[0] || null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${BASE}/${LANG_PATH}/originals`);
     const titles = kouhi.html.selectText(html, ".daily_card .subj, .card_lst .subj");

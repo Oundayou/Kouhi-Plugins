@@ -1,6 +1,20 @@
 const BASE = "https://mangakakalot.com";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, ".story-info-right h1, h1") || [])[0] || null,
+        author: (kouhi.html.selectText(html, ".story-info-right .table-value a") || [])[0] || null,
+        synopsis: (kouhi.html.selectText(html, "#panel-story-info-description") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".table-value a[href*='genre']"),
+        status: (kouhi.html.selectText(html, ".story-info-right .table-value") || [])[2] || null,
+        coverUrl: (kouhi.html.selectAttr(html, ".story-info-left .info-image img", "src") || [])[0] || null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${BASE}/manga_list?type=topview&category=all&state=all&page=${page}`);
     const titles = kouhi.html.selectText(html, ".list-truyen-item-wrap h3 a");

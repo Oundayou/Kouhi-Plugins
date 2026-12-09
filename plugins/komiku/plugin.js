@@ -2,6 +2,20 @@ const BASE = "https://komiku.id";
 const API = "https://api.komiku.id";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, "h1") || [])[0] || null,
+        author: (kouhi.html.selectText(html, ".author, .creator") || [])[0] || null,
+        synopsis: (kouhi.html.selectText(html, ".desc, .sinopsis, p.desc") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".genre a, .genre li a"),
+        status: (kouhi.html.selectText(html, ".status, .info .status") || [])[0] || null,
+        coverUrl: (kouhi.html.selectAttr(html, ".judul img, .thumb img, img.lazy", "src") || [])[0] || null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${API}/manga/page/${page}/?orderby=meta_value_num`);
     const titles = kouhi.html.selectText(html, ".bge .kan h3");

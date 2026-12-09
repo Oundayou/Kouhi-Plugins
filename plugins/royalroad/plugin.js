@@ -1,6 +1,20 @@
 const BASE = "https://www.royalroad.com";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, "h1") || [])[0] || null,
+        author: (kouhi.html.selectText(html, "h4 a[href^='/profile/'], .author a") || [])[0] || null,
+        synopsis: (kouhi.html.selectText(html, ".description .hidden-content, .description") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".tags a, .fiction-tag"),
+        status: (kouhi.html.selectText(html, ".label") || [])[0] || null,
+        coverUrl: (kouhi.html.selectAttr(html, ".cover-art img, .thumbnail img", "src") || [])[0] || null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${BASE}/fictions/best-rated?page=${page}`);
     const titles = kouhi.html.selectText(html, ".fiction-list-item h2.fiction-title a");

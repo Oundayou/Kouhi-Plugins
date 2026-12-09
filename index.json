@@ -4,255 +4,255 @@
     {
       "id": "id.kouhi.mangadex",
       "name": "MangaDex (Indonesia)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "id",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-id/plugin.js",
-      "sha256": "e55d955f11029a6fee1e7173c305b285fce91db5c54115401af25270f039de1c"
+      "sha256": "8fd5ce1b4c045e3291d11ffc65de257a24cb5df7fa7ecfb3cf6dbdda4f290ea8"
     },
     {
       "id": "en.kouhi.mangadex",
       "name": "MangaDex (English)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "en",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-en/plugin.js",
-      "sha256": "a66e6c4f00d24053efaf12af4335794f60a32e352bb9aa4df00c6bf12bde64b4"
+      "sha256": "0c4b18bfd1683ce679566f6a05f2be8357940c74d0e84bf3a4dcbd6c9cdb1dc6"
     },
     {
       "id": "ja.kouhi.mangadex",
       "name": "MangaDex (日本語)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "ja",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-ja/plugin.js",
-      "sha256": "58ddac7ebdcd18ebc1bb02aa8646b40a24dc07009dcae26a2dae40c1eb40ca9a"
+      "sha256": "2bec8bd74cdb34e9c26dbd27b177154a986fa07cfde43b49081b2f86be499ae6"
     },
     {
       "id": "ko.kouhi.mangadex",
       "name": "MangaDex (한국어)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "ko",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-ko/plugin.js",
-      "sha256": "506e974f9442d9a29390f5e9bacc20a65ececc5d8150009fe632d426cee5fa04"
+      "sha256": "f22983ff89f8fd099c29f8e1943f73e989cbcee4db6329b408d6c7579b674b8c"
     },
     {
       "id": "zh.kouhi.mangadex",
       "name": "MangaDex (中文)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "zh",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-zh/plugin.js",
-      "sha256": "3a5f0af282eb967cc1f03ec50dc62cf9c2ea7c0afbb150eb71ed50b7bfae88fd"
+      "sha256": "ee2372bfe05d1ea26b60c6f45a3f9f489bb2b333a1dff95000db83f3e0b0dab5"
     },
     {
       "id": "es.kouhi.mangadex",
       "name": "MangaDex (Español)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "es",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-es/plugin.js",
-      "sha256": "15371d58dc09f35f5cdd476d3232e55922b9bc207164b3f1ecdbe0ab09f78f2b"
+      "sha256": "b5986da0acab3c256281e03e255886f9c6359846697550f6f49be76e694a757b"
     },
     {
       "id": "fr.kouhi.mangadex",
       "name": "MangaDex (Français)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "fr",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-fr/plugin.js",
-      "sha256": "ab3ccbd56d3a2633644ecbc76794e735e983ed91095dea4b14543cd6fe847372"
+      "sha256": "f30e68a2b1414b997dbc39727044592c2bf69cc039b5d5bec5de35bb08ebaf2a"
     },
     {
       "id": "pt.kouhi.mangadex",
       "name": "MangaDex (Português)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "pt-br",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-pt/plugin.js",
-      "sha256": "c4f27c49cb7607799acb3e35c4eba003efcfc838fdce5b3b56fe771029a1ba78"
+      "sha256": "3beefff32deb1a5864925cd724183cbd22ee8f53aa09ff36094b7cc744e6d1cd"
     },
     {
       "id": "ru.kouhi.mangadex",
       "name": "MangaDex (Русский)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "ru",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-ru/plugin.js",
-      "sha256": "451f73f6e19957ced9a07389c7b7d4168e05526f8e134226f2978a3240d7dcd6"
+      "sha256": "f6685523e55e5654e9ca474d0951bcf6dc6d82b45be7700cbb80085e9642b400"
     },
     {
       "id": "vi.kouhi.mangadex",
       "name": "MangaDex (Tiếng Việt)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "vi",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-vi/plugin.js",
-      "sha256": "398dd371da620ef4899db92c9d7db1feda9751eb8af36e9a63b6bdf053009376"
+      "sha256": "b1ccb0f96c450d6f3aca8b06bdf28da7f06e0cbe1742eee0a25ecf0d49f6218f"
     },
     {
       "id": "id.kouhi.komiku",
       "name": "Komiku",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "id",
       "baseUrl": "https://komiku.id",
       "scriptUrl": "plugins/komiku/plugin.js",
-      "sha256": "5c4915720882d40600775eebf766c371d45443fce7344ab5f0792e050523db50"
+      "sha256": "ba699bfc8313ee329d0c2de4a6989fd40f25ad7beacf6cbe6fd05067ee2d67aa"
     },
     {
       "id": "id.kouhi.kiryuu",
       "name": "Kiryuu",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "id",
       "baseUrl": "https://kiryuu.id",
       "scriptUrl": "plugins/kiryuu/plugin.js",
-      "sha256": "e16a35fbce1ba697484305c791294a208852129c1159d49693728a401f579245"
+      "sha256": "35667d2735395e5d29c35ccde72df749bd4018939375b5b1f0164e0686f25f5d"
     },
     {
       "id": "en.kouhi.mangakakalot",
       "name": "Mangakakalot",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "en",
       "baseUrl": "https://mangakakalot.com",
       "scriptUrl": "plugins/mangakakalot/plugin.js",
-      "sha256": "b454703cab9ea2cfca6b3103994d646aac8bbb8955106160c211911bbc109805"
+      "sha256": "a28297e21d1de66efafb53f1b1b4ffe3bb2ed90b9caa4c2cf7a53e9479f7d512"
     },
     {
       "id": "id.kouhi.webtoons",
       "name": "LINE Webtoon (Indonesia)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "id",
       "baseUrl": "https://www.webtoons.com",
       "scriptUrl": "plugins/webtoons-id/plugin.js",
-      "sha256": "08d2e3076321b34e08866687fb590641e291db983538d5a2fc39741d50a6a3bc"
+      "sha256": "d193b6ba4c9aeb515fd6a6f8b56711d860d017e60b4f70182afd4bd3f2cdd66e"
     },
     {
       "id": "en.kouhi.webtoons",
       "name": "LINE Webtoon (English)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "en",
       "baseUrl": "https://www.webtoons.com",
       "scriptUrl": "plugins/webtoons-en/plugin.js",
-      "sha256": "66c5b942e82e530b69b958c59edde2de4b2dcf6b6ff52b654af45c670750ea44"
+      "sha256": "9e23d898707c102aa1a0bd53bea4064c858771f9bed8c006ebcb249f558805a2"
     },
     {
       "id": "id.kouhi.meionovel",
       "name": "MeioNovel",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "id",
       "baseUrl": "https://meionovel.id",
       "scriptUrl": "plugins/meionovel/plugin.js",
-      "sha256": "bf49f3fd9774fc9c3b6ab5e83904d07851508261f9bff2a821434c4251a3ac28"
+      "sha256": "09fcb252c2e0d9bfcdeb6877e2a3367d21280382028b6cb481ef46a4117d033b"
     },
     {
       "id": "en.kouhi.scribblehub",
       "name": "ScribbleHub",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "en",
       "baseUrl": "https://www.scribblehub.com",
       "scriptUrl": "plugins/scribblehub/plugin.js",
-      "sha256": "297a2325ea53ec59363cf136996ac6150de67843dc8973d26019c56558d9dc47"
+      "sha256": "41d350936a48c17b7415a406dd9c4b9295fb4f78af3f1fb8ad926964a498331e"
     },
     {
       "id": "jp.kouhi.kakuyomu",
       "name": "Kakuyomu (カクヨム)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "ja",
       "baseUrl": "https://kakuyomu.jp",
       "scriptUrl": "plugins/kakuyomu/plugin.js",
-      "sha256": "e7d3368a7cef49003ab1c3899dbf1a035ac5a3cce445b7dc0a11ca759e159ae6"
+      "sha256": "3a66ca3f1861a3c31c3e6ab08a4608fdfbb51620a53269e47d8f493c29e335ff"
     },
     {
       "id": "en.kouhi.ao3",
       "name": "Archive of Our Own (AO3)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "multi",
       "baseUrl": "https://archiveofourown.org",
       "scriptUrl": "plugins/ao3/plugin.js",
-      "sha256": "8c5db3daf0e0d24a6ee24e11f17a4f3a9ff6d9dd7c0b3fc190dc2d7adf869d95"
+      "sha256": "3731fa2a7992c550ae2baf88c8b8a4a1cc85a95baaa93e929a223cf51c876031"
     },
     {
       "id": "en.kouhi.xkcd",
       "name": "XKCD",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "en",
       "baseUrl": "https://xkcd.com",
       "scriptUrl": "plugins/xkcd/plugin.js",
-      "sha256": "1836ce47318f5e8d21ea073d30d05d38da6d009afea552218cd8e453a3e930f3"
+      "sha256": "0cd550e442ac38aa6d36f83c09c1c8f3e773279963e03b14fb54ddcaaef726e7"
     },
     {
       "id": "en.kouhi.royalroad",
       "name": "RoyalRoad",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "en",
       "baseUrl": "https://www.royalroad.com",
       "scriptUrl": "plugins/royalroad/plugin.js",
-      "sha256": "2c86dce6a2fe597d24b98f55916cd23512f23206f2aa1d06b598da31b3e3d278"
+      "sha256": "fe5b733ffcb1816eefbc5de29d4ffcbbded8da8c896dbc15f2baa0c3414ec229"
     },
     {
       "id": "jp.kouhi.syosetu",
       "name": "Syosetu (小説家になろう)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "ja",
       "baseUrl": "https://ncode.syosetu.com",
       "scriptUrl": "plugins/syosetu/plugin.js",
-      "sha256": "13adc71237d8ec9489551266a12266d31c05b1f8a22a309ea7de73544f25552e"
+      "sha256": "71dd71e4090b4a736405e9ae10a979f876e40f9d7a50a2493f72542f6e61cf33"
     },
     {
       "id": "en.kouhi.gutendex",
       "name": "Project Gutenberg (Gutendex)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "apiVersion": 1,
       "type": "NOVEL",
       "lang": "en",
       "baseUrl": "https://gutendex.com",
       "scriptUrl": "plugins/gutendex/plugin.js",
-      "sha256": "e368f7c8dd303eba346dfadc734478d8cf5f1ac2a58e4e96b4d8cd16a6baeda9"
+      "sha256": "de7f52f7f53f3be9ce56c6e0f8cd03362912b0e503b624a8bd8f3a33a3cc659c"
     }
   ]
 }

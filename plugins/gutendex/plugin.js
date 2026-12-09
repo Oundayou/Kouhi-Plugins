@@ -1,6 +1,21 @@
 const API = "https://gutendex.com/books";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const book = JSON.parse(kouhi.http.get(seriesUrl));
+      const formats = book.formats || {};
+      return {
+        title: book.title || null,
+        author: (book.authors || []).map(a => a.name).filter(x => x).join(", ") || null,
+        synopsis: (book.summaries || []).join("\n\n") || null,
+        genres: (book.subjects || []).slice(0, 8),
+        status: "Lengkap",
+        coverUrl: formats["image/jpeg"] || null
+      };
+    } catch (e) { return null; }
+  },
+
   search(query, page) {
     const q = encodeURIComponent((query || "").trim());
     const url = q ? `${API}/?search=${q}&page=${page}` : `${API}/?page=${page}`;

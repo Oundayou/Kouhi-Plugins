@@ -1,6 +1,20 @@
 const BASE = "https://archiveofourown.org";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, ".work .title") || [])[0] || null,
+        author: (kouhi.html.selectText(html, ".work .byline a") || []).join(", ") || null,
+        synopsis: (kouhi.html.selectText(html, ".work .summary .userstuff") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".work .tags .tag").slice(0, 12),
+        status: (kouhi.html.selectText(html, ".work .stats .status") || [])[0] || null,
+        coverUrl: null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${BASE}/works/search?work_search[sort_column]=kudos_count&page=${page}`);
     const titles = kouhi.html.selectText(html, "li.work h4.heading a:first-child");

@@ -1,6 +1,20 @@
 const BASE = "https://www.scribblehub.com";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, ".fic_title") || [])[0] || (kouhi.html.selectText(html, "h1") || [])[0] || null,
+        author: (kouhi.html.selectText(html, ".auth_name_fic") || [])[0] || null,
+        synopsis: (kouhi.html.selectText(html, ".wi_fic_desc") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".wi_fic_genre a, .wi_fic_genre span"),
+        status: (kouhi.html.selectText(html, ".wi_status") || [])[0] || null,
+        coverUrl: (kouhi.html.selectAttr(html, ".fic_image img", "src") || [])[0] || null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${BASE}/series-ranking/?sort=1&order=1&pg=${page}`);
     const titles = kouhi.html.selectText(html, ".search_main_box .search_title a");

@@ -1,6 +1,20 @@
 const BASE = "https://kakuyomu.jp";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const html = kouhi.http.get(seriesUrl);
+      return {
+        title: (kouhi.html.selectText(html, "h1") || [])[0] || null,
+        author: (kouhi.html.selectText(html, "a[href^='/users/']") || [])[0] || null,
+        synopsis: (kouhi.html.selectText(html, "#introduction") || [])[0] || null,
+        genres: kouhi.html.selectText(html, ".widget-workTagList a, .widget-workTagList span"),
+        status: (kouhi.html.selectText(html, ".widget-workStatus") || [])[0] || null,
+        coverUrl: null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const html = kouhi.http.get(`${BASE}/rankings/all/weekly`);
     const titles = kouhi.html.selectText(html, "h3.widget-workCard-title a");

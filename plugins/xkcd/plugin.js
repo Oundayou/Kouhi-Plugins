@@ -1,6 +1,34 @@
 const BASE = "https://xkcd.com";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const m = seriesUrl.match(/\/(\d+)$/);
+      if (!m) {
+        const latest = JSON.parse(kouhi.http.get(`${BASE}/info.0.json`));
+        return {
+          title: "XKCD",
+          author: "Randall Munroe",
+          artist: "Randall Munroe",
+          synopsis: "Komik web mingguan karya Randall Munroe.",
+          genres: ["Comedy", "Science"],
+          status: "Berjalan",
+          coverUrl: latest.img || null
+        };
+      }
+      const item = JSON.parse(kouhi.http.get(`${BASE}/${m[1]}/info.0.json`));
+      return {
+        title: item.title || null,
+        author: "Randall Munroe",
+        artist: "Randall Munroe",
+        synopsis: item.alt || null,
+        genres: ["Comedy", "Science"],
+        status: "Berjalan",
+        coverUrl: item.img || null
+      };
+    } catch (e) { return null; }
+  },
+
   search(query, page) {
     const latest = JSON.parse(kouhi.http.get(`${BASE}/info.0.json`));
     const items = [

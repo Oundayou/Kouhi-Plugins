@@ -2,6 +2,25 @@ const API = "https://api.syosetu.com/novelapi/api/";
 const BASE = "https://ncode.syosetu.com";
 
 const KouhiPlugin = {
+  detail(seriesUrl) {
+    try {
+      const ncode = (seriesUrl.match(/syosetu\.com\/([a-z0-9]+)/i) || [])[1];
+      if (!ncode) return null;
+      const arr = JSON.parse(kouhi.http.get(`${API}?out=json&ncode=${ncode}`));
+      const it = arr && arr[1];
+      if (!it) return null;
+      const genreMap = { 1: "Roman", 2: "Fantasi", 3: "Sastra", 4: "SF", 5: "Horor", 6: "Lainnya" };
+      return {
+        title: it.title || null,
+        author: it.writer || null,
+        synopsis: it.story || null,
+        genres: genreMap[it.genre] ? [genreMap[it.genre]] : [],
+        status: it.end === 1 ? "Tamat" : "Berjalan",
+        coverUrl: null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const st = (page - 1) * 20 + 1;
     const raw = kouhi.http.get(`${API}?out=json&lim=20&st=${st}&order=hyoka`);

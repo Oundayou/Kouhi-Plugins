@@ -12,6 +12,31 @@ function mapManga(m) {
 }
 
 const KouhiPlugin = {
+  detail(seriesId) {
+    try {
+      const raw = kouhi.http.get(`${API}/manga/${seriesId}?includes[]=cover_art&includes[]=author&includes[]=artist`);
+      const d = JSON.parse(raw).data;
+      if (!d) return null;
+      const a = d.attributes || {};
+      const titles = a.title || {};
+      const desc = a.description || {};
+      const rel = d.relationships || [];
+      const coverRel = rel.find(r => r.type === "cover_art");
+      const authorRel = rel.find(r => r.type === "author");
+      const artistRel = rel.find(r => r.type === "artist");
+      const file = coverRel && coverRel.attributes ? coverRel.attributes.fileName : null;
+      return {
+        title: titles[LANG] || titles.en || titles["ja-ro"] || Object.values(titles)[0] || null,
+        author: authorRel && authorRel.attributes ? authorRel.attributes.name : null,
+        artist: artistRel && artistRel.attributes ? artistRel.attributes.name : null,
+        synopsis: desc[LANG] || desc.en || Object.values(desc)[0] || null,
+        genres: (a.tags || []).map(t => t.attributes && t.attributes.name).filter(x => x),
+        status: a.status || null,
+        coverUrl: file ? `https://uploads.mangadex.org/covers/${d.id}/${file}.512.jpg` : null
+      };
+    } catch (e) { return null; }
+  },
+
   popular(page) {
     const offset = (page - 1) * 20;
     const url = `${API}/manga?limit=20&offset=${offset}&includes[]=cover_art&availableTranslatedLanguage[]=${LANG}&order[followedCount]=desc`;
