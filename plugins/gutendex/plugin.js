@@ -1,0 +1,48 @@
+const API = "https://gutendex.com/books";
+
+const KouhiPlugin = {
+  search(query, page) {
+    const q = encodeURIComponent((query || "").trim());
+    const url = q ? `${API}/?search=${q}&page=${page}` : `${API}/?page=${page}`;
+    const data = JSON.parse(kouhi.http.get(url));
+    const results = data.results || [];
+    return results.slice(0, 20).map(book => {
+      const formats = book.formats || {};
+      const cover = formats["image/jpeg"] || null;
+      return {
+        url: `${API}/${book.id}`,
+        title: book.title,
+        coverUrl: cover
+      };
+    });
+  },
+
+  chapters(seriesUrl) {
+    const book = JSON.parse(kouhi.http.get(seriesUrl));
+    const formats = book.formats || {};
+    const htmlUrl =
+      formats["text/html; charset=utf-8"] ||
+      formats["text/html"] ||
+      formats["text/plain; charset=utf-8"] ||
+      formats["text/plain"];
+    if (!htmlUrl) return [];
+    return [{
+      url: htmlUrl,
+      name: `Full Text · ${book.title}`,
+      number: 1
+    }];
+  },
+
+  content(chapterUrl) {
+    const body = kouhi.http.get(chapterUrl);
+    if (chapterUrl.includes(".txt") || !body.includes("<p")) {
+      const paras = body
+        .split(/\r?\n\r?\n/)
+        .slice(0, 120)
+        .map(p => `<p>${p.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</p>`)
+        .join("\n");
+      return { type: "TEXT", html: paras };
+    }
+    return { type: "TEXT", html: body };
+  }
+};

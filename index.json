@@ -1,0 +1,27 @@
+{
+  "name": "Kouhi Official Plugins",
+  "plugins": [
+    {
+      "id": "en.kouhi.xkcd",
+      "name": "XKCD",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "en",
+      "baseUrl": "https://xkcd.com",
+      "scriptUrl": "plugins/xkcd/plugin.js",
+      "sha256": "1836ce47318f5e8d21ea073d30d05d38da6d009afea552218cd8e453a3e930f3"
+    },
+    {
+      "id": "en.kouhi.gutendex",
+      "name": "Project Gutenberg (Gutendex)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "en",
+      "baseUrl": "https://gutendex.com",
+      "scriptUrl": "plugins/gutendex/plugin.js",
+      "sha256": "e368f7c8dd303eba346dfadc734478d8cf5f1ac2a58e4e96b4d8cd16a6baeda9"
+    }
+  ]
+}
