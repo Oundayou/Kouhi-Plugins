@@ -2,6 +2,28 @@
   "name": "Kouhi Official Plugins",
   "plugins": [
     {
+      "id": "id.kouhi.mangadex",
+      "name": "MangaDex (Indonesia)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "id",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-id/plugin.js",
+      "sha256": "21470b3c498d79787009c2baa268c129c3ff9d5b8c08bb41e6d63187eb09512b"
+    },
+    {
+      "id": "en.kouhi.mangadex",
+      "name": "MangaDex (English)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "en",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-en/plugin.js",
+      "sha256": "a151075ee5fbd6621b5f93e6dead3752ee1d7aef25816889152f3dcbfe372a0a"
+    },
+    {
       "id": "en.kouhi.xkcd",
       "name": "XKCD",
       "version": "1.0.0",
@@ -11,6 +33,28 @@
       "baseUrl": "https://xkcd.com",
       "scriptUrl": "plugins/xkcd/plugin.js",
       "sha256": "1836ce47318f5e8d21ea073d30d05d38da6d009afea552218cd8e453a3e930f3"
+    },
+    {
+      "id": "en.kouhi.royalroad",
+      "name": "RoyalRoad",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "en",
+      "baseUrl": "https://www.royalroad.com",
+      "scriptUrl": "plugins/royalroad/plugin.js",
+      "sha256": "2c86dce6a2fe597d24b98f55916cd23512f23206f2aa1d06b598da31b3e3d278"
+    },
+    {
+      "id": "jp.kouhi.syosetu",
+      "name": "Syosetu (\u5c0f\u8aac\u5bb6\u306b\u306a\u308d\u3046)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "ja",
+      "baseUrl": "https://ncode.syosetu.com",
+      "scriptUrl": "plugins/syosetu/plugin.js",
+      "sha256": "13adc71237d8ec9489551266a12266d31c05b1f8a22a309ea7de73544f25552e"
     },
     {
       "id": "en.kouhi.gutendex",
