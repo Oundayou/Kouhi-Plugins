@@ -10,7 +10,7 @@
       "lang": "id",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-id/plugin.js",
-      "sha256": "21470b3c498d79787009c2baa268c129c3ff9d5b8c08bb41e6d63187eb09512b"
+      "sha256": "e55d955f11029a6fee1e7173c305b285fce91db5c54115401af25270f039de1c"
     },
     {
       "id": "en.kouhi.mangadex",
@@ -21,7 +21,194 @@
       "lang": "en",
       "baseUrl": "https://mangadex.org",
       "scriptUrl": "plugins/mangadex-en/plugin.js",
-      "sha256": "a151075ee5fbd6621b5f93e6dead3752ee1d7aef25816889152f3dcbfe372a0a"
+      "sha256": "a66e6c4f00d24053efaf12af4335794f60a32e352bb9aa4df00c6bf12bde64b4"
+    },
+    {
+      "id": "ja.kouhi.mangadex",
+      "name": "MangaDex (日本語)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "ja",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-ja/plugin.js",
+      "sha256": "58ddac7ebdcd18ebc1bb02aa8646b40a24dc07009dcae26a2dae40c1eb40ca9a"
+    },
+    {
+      "id": "ko.kouhi.mangadex",
+      "name": "MangaDex (한국어)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "ko",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-ko/plugin.js",
+      "sha256": "506e974f9442d9a29390f5e9bacc20a65ececc5d8150009fe632d426cee5fa04"
+    },
+    {
+      "id": "zh.kouhi.mangadex",
+      "name": "MangaDex (中文)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "zh",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-zh/plugin.js",
+      "sha256": "3a5f0af282eb967cc1f03ec50dc62cf9c2ea7c0afbb150eb71ed50b7bfae88fd"
+    },
+    {
+      "id": "es.kouhi.mangadex",
+      "name": "MangaDex (Español)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "es",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-es/plugin.js",
+      "sha256": "15371d58dc09f35f5cdd476d3232e55922b9bc207164b3f1ecdbe0ab09f78f2b"
+    },
+    {
+      "id": "fr.kouhi.mangadex",
+      "name": "MangaDex (Français)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "fr",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-fr/plugin.js",
+      "sha256": "ab3ccbd56d3a2633644ecbc76794e735e983ed91095dea4b14543cd6fe847372"
+    },
+    {
+      "id": "pt.kouhi.mangadex",
+      "name": "MangaDex (Português)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "pt-br",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-pt/plugin.js",
+      "sha256": "c4f27c49cb7607799acb3e35c4eba003efcfc838fdce5b3b56fe771029a1ba78"
+    },
+    {
+      "id": "ru.kouhi.mangadex",
+      "name": "MangaDex (Русский)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "ru",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-ru/plugin.js",
+      "sha256": "451f73f6e19957ced9a07389c7b7d4168e05526f8e134226f2978a3240d7dcd6"
+    },
+    {
+      "id": "vi.kouhi.mangadex",
+      "name": "MangaDex (Tiếng Việt)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "vi",
+      "baseUrl": "https://mangadex.org",
+      "scriptUrl": "plugins/mangadex-vi/plugin.js",
+      "sha256": "398dd371da620ef4899db92c9d7db1feda9751eb8af36e9a63b6bdf053009376"
+    },
+    {
+      "id": "id.kouhi.komiku",
+      "name": "Komiku",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "id",
+      "baseUrl": "https://komiku.id",
+      "scriptUrl": "plugins/komiku/plugin.js",
+      "sha256": "5c4915720882d40600775eebf766c371d45443fce7344ab5f0792e050523db50"
+    },
+    {
+      "id": "id.kouhi.kiryuu",
+      "name": "Kiryuu",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "id",
+      "baseUrl": "https://kiryuu.id",
+      "scriptUrl": "plugins/kiryuu/plugin.js",
+      "sha256": "e16a35fbce1ba697484305c791294a208852129c1159d49693728a401f579245"
+    },
+    {
+      "id": "en.kouhi.mangakakalot",
+      "name": "Mangakakalot",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "en",
+      "baseUrl": "https://mangakakalot.com",
+      "scriptUrl": "plugins/mangakakalot/plugin.js",
+      "sha256": "b454703cab9ea2cfca6b3103994d646aac8bbb8955106160c211911bbc109805"
+    },
+    {
+      "id": "id.kouhi.webtoons",
+      "name": "LINE Webtoon (Indonesia)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "id",
+      "baseUrl": "https://www.webtoons.com",
+      "scriptUrl": "plugins/webtoons-id/plugin.js",
+      "sha256": "08d2e3076321b34e08866687fb590641e291db983538d5a2fc39741d50a6a3bc"
+    },
+    {
+      "id": "en.kouhi.webtoons",
+      "name": "LINE Webtoon (English)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "en",
+      "baseUrl": "https://www.webtoons.com",
+      "scriptUrl": "plugins/webtoons-en/plugin.js",
+      "sha256": "66c5b942e82e530b69b958c59edde2de4b2dcf6b6ff52b654af45c670750ea44"
+    },
+    {
+      "id": "id.kouhi.meionovel",
+      "name": "MeioNovel",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "id",
+      "baseUrl": "https://meionovel.id",
+      "scriptUrl": "plugins/meionovel/plugin.js",
+      "sha256": "bf49f3fd9774fc9c3b6ab5e83904d07851508261f9bff2a821434c4251a3ac28"
+    },
+    {
+      "id": "en.kouhi.scribblehub",
+      "name": "ScribbleHub",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "en",
+      "baseUrl": "https://www.scribblehub.com",
+      "scriptUrl": "plugins/scribblehub/plugin.js",
+      "sha256": "297a2325ea53ec59363cf136996ac6150de67843dc8973d26019c56558d9dc47"
+    },
+    {
+      "id": "jp.kouhi.kakuyomu",
+      "name": "Kakuyomu (カクヨム)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "ja",
+      "baseUrl": "https://kakuyomu.jp",
+      "scriptUrl": "plugins/kakuyomu/plugin.js",
+      "sha256": "e7d3368a7cef49003ab1c3899dbf1a035ac5a3cce445b7dc0a11ca759e159ae6"
+    },
+    {
+      "id": "en.kouhi.ao3",
+      "name": "Archive of Our Own (AO3)",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "multi",
+      "baseUrl": "https://archiveofourown.org",
+      "scriptUrl": "plugins/ao3/plugin.js",
+      "sha256": "8c5db3daf0e0d24a6ee24e11f17a4f3a9ff6d9dd7c0b3fc190dc2d7adf869d95"
     },
     {
       "id": "en.kouhi.xkcd",
@@ -47,7 +234,7 @@
     },
     {
       "id": "jp.kouhi.syosetu",
-      "name": "Syosetu (\u5c0f\u8aac\u5bb6\u306b\u306a\u308d\u3046)",
+      "name": "Syosetu (小説家になろう)",
       "version": "1.0.0",
       "apiVersion": 1,
       "type": "NOVEL",

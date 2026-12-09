@@ -4,7 +4,7 @@ const LANG = "en";
 function mapManga(m) {
   const attr = m.attributes || {};
   const titles = attr.title || {};
-  const title = titles.en || titles["ja-ro"] || Object.values(titles)[0] || "Untitled";
+  const title = titles[LANG] || titles.en || titles["ja-ro"] || Object.values(titles)[0] || "Untitled";
   const coverRel = (m.relationships || []).find(r => r.type === "cover_art");
   const file = coverRel && coverRel.attributes ? coverRel.attributes.fileName : null;
   const coverUrl = file ? `https://uploads.mangadex.org/covers/${m.id}/${file}.256.jpg` : null;
@@ -47,9 +47,6 @@ const KouhiPlugin = {
     const hash = data.chapter.hash;
     const files = data.chapter.dataSaver && data.chapter.dataSaver.length ? data.chapter.dataSaver : data.chapter.data;
     const folder = data.chapter.dataSaver && data.chapter.dataSaver.length ? "data-saver" : "data";
-    return {
-      type: "IMAGES",
-      urls: files.map(f => `${base}/${folder}/${hash}/${f}`)
-    };
+    return { type: "IMAGES", urls: files.map(f => `${base}/${folder}/${hash}/${f}`) };
   }
 };

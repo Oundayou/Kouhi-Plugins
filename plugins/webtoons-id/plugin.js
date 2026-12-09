@@ -1,0 +1,45 @@
+const BASE = "https://www.webtoons.com";
+const LANG_PATH = "id";
+
+const KouhiPlugin = {
+  popular(page) {
+    const html = kouhi.http.get(`${BASE}/${LANG_PATH}/originals`);
+    const titles = kouhi.html.selectText(html, ".daily_card .subj, .card_lst .subj");
+    const hrefs = kouhi.html.selectAttr(html, ".daily_card a.daily_card_item, .card_lst a", "href");
+    const covers = kouhi.html.selectAttr(html, ".daily_card img, .card_lst img", "src");
+    return titles.slice(0, 24).map((title, i) => ({
+      url: hrefs[i] && hrefs[i].startsWith("http") ? hrefs[i] : `${BASE}${hrefs[i] || ""}`,
+      title,
+      coverUrl: covers[i] || null
+    }));
+  },
+  latest(page) { return this.popular(page); },
+  search(query, page) {
+    const q = encodeURIComponent((query || "").trim());
+    if (!q) return this.popular(page);
+    const html = kouhi.http.get(`${BASE}/${LANG_PATH}/search?keyword=${q}`);
+    const titles = kouhi.html.selectText(html, ".card_lst .subj");
+    const hrefs = kouhi.html.selectAttr(html, ".card_lst a", "href");
+    const covers = kouhi.html.selectAttr(html, ".card_lst img", "src");
+    return titles.map((title, i) => ({
+      url: hrefs[i] && hrefs[i].startsWith("http") ? hrefs[i] : `${BASE}${hrefs[i] || ""}`,
+      title,
+      coverUrl: covers[i] || null
+    }));
+  },
+  chapters(seriesUrl) {
+    const html = kouhi.http.get(seriesUrl);
+    const names = kouhi.html.selectText(html, "#_listUl li .subj span");
+    const hrefs = kouhi.html.selectAttr(html, "#_listUl li a", "href");
+    return names.map((name, i) => ({
+      url: hrefs[i] && hrefs[i].startsWith("http") ? hrefs[i] : `${BASE}${hrefs[i] || ""}`,
+      name,
+      number: names.length - i
+    })).reverse();
+  },
+  content(chapterUrl) {
+    const html = kouhi.http.get(chapterUrl, { Referer: BASE + "/" });
+    const urls = kouhi.html.selectAttr(html, "#_imageList img._images", "data-url");
+    return { type: "IMAGES", urls };
+  }
+};
