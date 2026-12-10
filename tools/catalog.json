@@ -1,0 +1,1647 @@
+[
+ {
+  "name": "Aethon Webcomics",
+  "baseUrl": "https://aethonwebcomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Akaza Scans",
+  "baseUrl": "https://akazascans.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Aqua Manga",
+  "baseUrl": "https://aquamanga.io",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Arena Scans",
+  "baseUrl": "https://arenascan.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Aster Scans",
+  "baseUrl": "https://asterscans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Athrea Scans",
+  "baseUrl": "https://athreascans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "Aurora",
+  "baseUrl": "https://comicaurora.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Battle In 5 Seconds After Meeting",
+  "baseUrl": "https://deatte5.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Bun Manga",
+  "baseUrl": "https://bunmanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "ClanManhwa",
+  "baseUrl": "https://clanmanhwa.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Clown Corps",
+  "baseUrl": "https://clowncorps.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Cocomic",
+  "baseUrl": "https://cocomic.co",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Commit Strip",
+  "baseUrl": "https://commitstrip.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Cucumber Manga",
+  "baseUrl": "https://cucumbermanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Cyanide & Happiness",
+  "baseUrl": "https://explosm.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Decadence Scans",
+  "baseUrl": "https://reader.decadencescans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Elan School",
+  "baseUrl": "https://elan.school",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Eva Scans",
+  "baseUrl": "https://evascans.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Fairies vs Tentacles",
+  "baseUrl": "https://eldrikdgt.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Fastest Manga",
+  "baseUrl": "https://fastestmanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Frieren Online",
+  "baseUrl": "https://frieren.online",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Gourmet Scans",
+  "baseUrl": "https://gourmetsupremacy.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Grrl Power Comic",
+  "baseUrl": "https://grrlpowercomic.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "HariManga.co.uk",
+  "baseUrl": "https://harimanga.co.uk",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Hive Scans",
+  "baseUrl": "https://hivetoons.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Hunlight Comics",
+  "baseUrl": "https://hunlightcomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "I'm An Evil God",
+  "baseUrl": "https://imanevilgod.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Jago Dibuja",
+  "baseUrl": "https://jagodibuja.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Jinmangas",
+  "baseUrl": "https://mangafree.info",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "K Manga",
+  "baseUrl": "https://kmanga.kodansha.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Kaiji Manga Online",
+  "baseUrl": "https://w9.kaijimanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Kemono Café",
+  "baseUrl": "https://kemono.cafe",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Kensscan",
+  "baseUrl": "https://kensscan.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Kodansha",
+  "baseUrl": "https://kodansha.us",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "KokoMangas",
+  "baseUrl": "https://kokomangas.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "KSGroupScans",
+  "baseUrl": "https://ksgroupscans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Kun Manga Online",
+  "baseUrl": "https://kunmanga.online",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "KunManga.co.uk",
+  "baseUrl": "https://kunmanga.co.uk",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Lagoon Scans",
+  "baseUrl": "https://lagoonscans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "LHTranslation",
+  "baseUrl": "https://lhtranslation.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Lily Manga",
+  "baseUrl": "https://lilymanga.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Lovesjane Scans",
+  "baseUrl": "https://lovesjane.site",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Luminare Translations",
+  "baseUrl": "https://luminaretranslations.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Madara Scans",
+  "baseUrl": "https://madarascans.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Manga Drama",
+  "baseUrl": "https://mangadrama.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Manga Eclipse",
+  "baseUrl": "https://mangaeclipse.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manga Multi",
+  "baseUrl": "https://mangamulti.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Manga Trend",
+  "baseUrl": "https://mangatrend.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Mangack",
+  "baseUrl": "https://mangack.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "MangaGG",
+  "baseUrl": "https://mangagg.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "MangaHot",
+  "baseUrl": "https://mangahot.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Mangakakalot",
+  "baseUrl": "https://www.mangagoku.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Mangakakalot.fun",
+  "baseUrl": "https://mangakakalot.fun",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "MangaOwl.io (unoriginal)",
+  "baseUrl": "https://mangaowl.io",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Mangasushi",
+  "baseUrl": "https://mangasushi.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manhua Plus",
+  "baseUrl": "https://manhuaplus.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manhuanext",
+  "baseUrl": "https://manhuanext.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manhwa Comics",
+  "baseUrl": "https://manhwacomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manhwa Reads",
+  "baseUrl": "https://manhwareads.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manhwa Toon",
+  "baseUrl": "https://manhwatoon.me",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "ManhwaDen",
+  "baseUrl": "https://manhwaden.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "ManhwaFan",
+  "baseUrl": "https://manhwafan.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "ManhwaHub.to",
+  "baseUrl": "https://manhwahub.to",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Manhwatop",
+  "baseUrl": "https://manhwatop.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Mehgazone",
+  "baseUrl": "https://mehgazone.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Mgread.io",
+  "baseUrl": "https://mgread.io",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "OctopusManga",
+  "baseUrl": "https://octopusmanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "One Punch Man Online",
+  "baseUrl": "https://w21.1punchman.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Philia Scans",
+  "baseUrl": "https://philiascans.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "lightnovelwp"
+ },
+ {
+  "name": "Read Horimiya Online",
+  "baseUrl": "https://read-horimiya.online",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Read Maid Sama Manga Online",
+  "baseUrl": "https://w14.maid-sama.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Read One-Punch Man Manga Online",
+  "baseUrl": "https://ww7.readopm.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Read The Beginning After The End Manga Online",
+  "baseUrl": "https://w22.thebeginningaftertheendmanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Read The Exiled Heavy Knight Manga Online",
+  "baseUrl": "https://w4.theexiledheavyknight.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Real Life Comics",
+  "baseUrl": "https://reallifecomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Rinko Comics",
+  "baseUrl": "https://rinkocomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "RokariComics",
+  "baseUrl": "https://rokaricomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Ruby Comics",
+  "baseUrl": "https://rubycomics.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "RuriDragon Manga Online",
+  "baseUrl": "https://w2.ruridragon.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Sandra and Woo",
+  "baseUrl": "https://sandraandwoo.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Schlock Mercenary",
+  "baseUrl": "https://schlockmercenary.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Scythe Scans",
+  "baseUrl": "https://scythescans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "SeraphicDeviltry",
+  "baseUrl": "https://seraphic-deviltry.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "SilentQuill",
+  "baseUrl": "https://silentquill.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Sleepy Translations",
+  "baseUrl": "https://sleepytranslations.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "The Draw Play",
+  "baseUrl": "https://thedrawplay.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "The Girl from Random Chatting Manga Online",
+  "baseUrl": "https://thegirlfromrandomchatting.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "The Wandering Inn",
+  "baseUrl": "https://webcomic.wanderinginn.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Thunder Scans",
+  "baseUrl": "https://en-thunderscans.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "ToonLook",
+  "baseUrl": "https://toonlook.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Top Manhua",
+  "baseUrl": "https://mangatop.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "TopManhua.fan",
+  "baseUrl": "https://topmanhua.fan",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Tower Of God Manga Online",
+  "baseUrl": "https://w85.thetowerofgod.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Violet Scans",
+  "baseUrl": "https://violetmanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Vixen Logic",
+  "baseUrl": "https://vixenlogic.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "WebtoonScan",
+  "baseUrl": "https://webtoonscan.org",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "YakshaComics",
+  "baseUrl": "https://yakshacomics.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Zazamanga",
+  "baseUrl": "https://zazamanga.com",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "ZinManga.art",
+  "baseUrl": "https://zinmanga.art",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Zinmanga.net",
+  "baseUrl": "https://zinmanga.net",
+  "lang": "en",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "APKOMIK",
+  "baseUrl": "https://01.apkomik.com",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Astral Scans",
+  "baseUrl": "https://astralscans.site",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "BacaKomik",
+  "baseUrl": "https://bacakomik.my",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Hatsu",
+  "baseUrl": "https://new.hatsu.to",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Kiryuu",
+  "baseUrl": "https://v7.kiryuu.to",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Komik AV",
+  "baseUrl": "https://komikav.net",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Komik Next G Online",
+  "baseUrl": "https://komiknextgonline.com",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Komik Station",
+  "baseUrl": "https://komikstation.org",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "Komikindo",
+  "baseUrl": "https://komikindo.click",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "KomikIndoID",
+  "baseUrl": "https://komikindo.ch",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "KomikRealm",
+  "baseUrl": "https://komikrealm.org",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Komiku.com",
+  "baseUrl": "https://01.komiku.asia",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Luvyaa",
+  "baseUrl": "https://v6.luvyaa.co",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "Manhwa List",
+  "baseUrl": "https://m1.manhwalist.my.id",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "ManhwaLand.mom",
+  "baseUrl": "https://link.manhwaland.land",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "MyNimeku",
+  "baseUrl": "https://mynimeku.com",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "NarasiNinja",
+  "baseUrl": "https://narasininja.net",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Natsu",
+  "baseUrl": "https://natsu.one",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Ngomik (unoriginal)",
+  "baseUrl": "https://02.ngomik.cc",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "Noromax",
+  "baseUrl": "https://noromax02.my.id",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "Ota Scans",
+  "baseUrl": "https://yurilab.top",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "madara"
+ },
+ {
+  "name": "Rosyscans",
+  "baseUrl": "https://rosyscans.com",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Ryukomik",
+  "baseUrl": "https://ryukomik.com",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Sasangeyou",
+  "baseUrl": "https://sasangeyou.net",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "The Library of Ohara",
+  "baseUrl": "https://thelibraryofohara.com",
+  "lang": "id",
+  "type": "COMIC",
+  "engine": "wp"
+ },
+ {
+  "name": "Asian Hobbyist",
+  "baseUrl": "https://asianhobbyist.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "BlumeVerse",
+  "baseUrl": "https://blume-verse.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "BoxNovel",
+  "baseUrl": "https://novelnice.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "CClaw Translations",
+  "baseUrl": "https://cclawtranslations.home.blog",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Crimson Scrolls",
+  "baseUrl": "https://crimsonscrolls.net",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Curspe",
+  "baseUrl": "https://curspe.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Decoded Novels",
+  "baseUrl": "https://decodednovels.ca",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Divine Dao Library",
+  "baseUrl": "https://divinedaolibrary.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Doby Translations",
+  "baseUrl": "https://dobytranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "DobyNovels",
+  "baseUrl": "https://dobynovels.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Dragonholic",
+  "baseUrl": "https://dragonholictranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Dusk Blossoms",
+  "baseUrl": "https://duskblossoms.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "EatApplePies",
+  "baseUrl": "https://eatapplepies.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Eternalune",
+  "baseUrl": "https://eternalune.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Etude Translations",
+  "baseUrl": "https://etudetranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Experimental Translations",
+  "baseUrl": "https://experimentaltranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Faq Wiki",
+  "baseUrl": "https://faqwiki.xyz",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Firebird's Nest",
+  "baseUrl": "https://firebirdsnest.org",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "First Try Translations",
+  "baseUrl": "https://firsttrytranslations.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "HangulPlanet",
+  "baseUrl": "https://hangulplanet.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Hen Novel Translations",
+  "baseUrl": "https://hennoveltranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Hiraeth Translation",
+  "baseUrl": "https://hiraethtranslation.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Hyacinth in Bloom",
+  "baseUrl": "https://hyacinthbloom.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Impatient MTL Reader",
+  "baseUrl": "https://impatientmtlreader533234643.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Ippotranslations",
+  "baseUrl": "https://ippotranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Kakushi Translations",
+  "baseUrl": "https://kakushitranslations.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Kay's Translations",
+  "baseUrl": "https://kaystls.site",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "KnoxT",
+  "baseUrl": "https://knoxt.space",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Lazy Girl Translations",
+  "baseUrl": "https://lazygirltranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Light Novel Translations",
+  "baseUrl": "https://lightnovelstranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "LightNovelHeaven",
+  "baseUrl": "https://lightnovelheaven.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Lovelyblossoms",
+  "baseUrl": "https://lovelyblossoms.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "LulloBox",
+  "baseUrl": "https://lullobox.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Madder Translates",
+  "baseUrl": "https://maddertranslates.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Maehwasup",
+  "baseUrl": "https://maehwasup.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Miumiu's musings",
+  "baseUrl": "https://miumiu596.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Mizupan's Archives",
+  "baseUrl": "https://mizupanshoko.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "MTL-Novel",
+  "baseUrl": "https://mtl-novel.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Nani Mo Wakaranai Kedo",
+  "baseUrl": "https://wwaraitai.co",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "NephologyTL",
+  "baseUrl": "https://nephologytl.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Noice Translations",
+  "baseUrl": "https://noicetranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Novel Ninja",
+  "baseUrl": "https://novelninja.xyz",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Novel Short",
+  "baseUrl": "https://novel-short.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Novel7s",
+  "baseUrl": "https://novel7s.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "NovelLib",
+  "baseUrl": "https://novelib.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Novelonomicon",
+  "baseUrl": "https://novelonomicon.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "NovelScroll",
+  "baseUrl": "https://novelscroll.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "NyX Translation",
+  "baseUrl": "https://nyx-translation.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "OssanTL",
+  "baseUrl": "https://ossantl.my.id",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Pastel Tales",
+  "baseUrl": "https://pasteltales.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Peach Puff Translations",
+  "baseUrl": "https://peachpuff.in",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Pink Muffin TL",
+  "baseUrl": "https://pinkmuffinyum.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Primodial Translation",
+  "baseUrl": "https://primodialtranslation.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "procrastranslation",
+  "baseUrl": "https://procrastranslation.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Re:Library",
+  "baseUrl": "https://re-library.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "RinkageTranslation",
+  "baseUrl": "https://rinkagetranslation.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "RPGNovels",
+  "baseUrl": "https://rpgnovels.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Sads Translates",
+  "baseUrl": "https://sadstranslates.page",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "SonicMTL",
+  "baseUrl": "https://sonicmtl.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Stabbing with a Syringe",
+  "baseUrl": "https://stabbingwithasyringe.home.blog",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Taekan",
+  "baseUrl": "https://taekan.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "TapToTale",
+  "baseUrl": "https://taptotale.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "TaxingCorn117's Translations",
+  "baseUrl": "https://taxingcorn117stranslations.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "The Sun Is Cold",
+  "baseUrl": "https://thesuniscold.translatednovels.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "The Wandering Inn",
+  "baseUrl": "https://wanderinginn.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "TinyTranslation",
+  "baseUrl": "https://tinytranslation.xyz",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Towards the Sky",
+  "baseUrl": "https://adcaelumtranslations.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "TranslatinOtaku",
+  "baseUrl": "https://translatinotaku.net",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Translation Weaver",
+  "baseUrl": "https://transweaver.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Tseirp Translations",
+  "baseUrl": "https://tseirptranslations.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Universal Novel",
+  "baseUrl": "https://universalnovel.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Witch Cult Translations",
+  "baseUrl": "https://witchculttranslation.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Working NEET Translation",
+  "baseUrl": "https://isogashiineeto.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "WuxiaWorld.Site",
+  "baseUrl": "https://wuxiaworld.site",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Ynver Moon",
+  "baseUrl": "https://ynvermoon.wordpress.com",
+  "lang": "en",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "IndoWebNovel",
+  "baseUrl": "https://indowebnovel.id",
+  "lang": "id",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "MeioNovel",
+  "baseUrl": "https://meionovels.com",
+  "lang": "id",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "NovelRingan",
+  "baseUrl": "https://novelringan.com",
+  "lang": "id",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "WBNovel",
+  "baseUrl": "https://wbnovel.com",
+  "lang": "id",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Anime Center BR",
+  "baseUrl": "https://animecenterbr.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Anslid",
+  "baseUrl": "https://anslid.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "ArNovel",
+  "baseUrl": "https://ar-no.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Chireads",
+  "baseUrl": "https://chireads.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "E-KİTAPLAR",
+  "baseUrl": "https://e-kitaplar.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Galaxy Novels",
+  "baseUrl": "https://galaxynovels.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "HarkenEliwood",
+  "baseUrl": "https://harkeneliwood.wordpress.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Hasu Translations",
+  "baseUrl": "https://hasutl.wordpress.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "HizoManga",
+  "baseUrl": "https://hizomanga.net",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Illusia",
+  "baseUrl": "https://illusia.com.br",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "J-Garden",
+  "baseUrl": "https://j-garden.fr",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Jaomix",
+  "baseUrl": "https://jaomix.ru",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "KissWood",
+  "baseUrl": "https://kisswood.eu",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Kol Novel",
+  "baseUrl": "https://kolnovel.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "MiraiK Novels",
+  "baseUrl": "https://miraik.nextnovels.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Novel Lucky",
+  "baseUrl": "https://novel-lucky.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "NovelDeGlace",
+  "baseUrl": "https://noveldeglace.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "NovelTR",
+  "baseUrl": "https://noveltr.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Novhell",
+  "baseUrl": "https://novhell.org",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Oasis Translations",
+  "baseUrl": "https://oasistranslations.wordpress.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Re:Zero Türkçe",
+  "baseUrl": "https://rezeroturkce.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Re:Zero Web Novel FR",
+  "baseUrl": "https://rezerowebnovelfr.wordpress.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Riwyat",
+  "baseUrl": "https://cenele.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Tsundoku Traduções",
+  "baseUrl": "https://tsundoku.com.br",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "mangathemesia"
+ },
+ {
+  "name": "TuNovelaLigera",
+  "baseUrl": "https://tunovelaligera.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "TurkceLightNovels",
+  "baseUrl": "https://turkcelightnovels.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "madara"
+ },
+ {
+  "name": "Warrior Legend Trad",
+  "baseUrl": "https://warriorlegendtrad.wordpress.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "WuxiaLnScantrad",
+  "baseUrl": "https://wuxialnscantrad.wordpress.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "Свободный Мир Ранобэ",
+  "baseUrl": "https://ifreedom.su",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "روايات فانز",
+  "baseUrl": "https://rewayatfans.com",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ },
+ {
+  "name": "روايه فانز",
+  "baseUrl": "https://rewayahfans.net",
+  "lang": "multi",
+  "type": "NOVEL",
+  "engine": "wp"
+ }
+]
