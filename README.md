@@ -66,13 +66,17 @@ Penjelasan lengkap ada di [`docs/WINGS.md`](docs/WINGS.md).
 https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index.json
 ```
 
-Kalau hanya ingin satu jalur, pasang index sayapnya langsung:
+Kalau installer sudah mendukung index per sayap (lihat
+[`docs/FORMAT.md`](docs/FORMAT.md)), kamu bisa memasang satu jalur saja:
 
 ```
 https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index/comic.json
 https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index/novel.json
 https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index/anime.json
 ```
+
+Selama installer belum menerimanya, pakai `index.json` di atas; isinya sama,
+hanya digabung.
 
 > **Tidak menemukan situsmu?** Kouhi Reader punya **Sumber Web Kustom**: tempel alamat
 > beranda situs WordPress/Madara di tab Jelajah dan situs itu langsung bisa dibaca tanpa
