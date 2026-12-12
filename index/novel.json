@@ -1,7 +1,7 @@
 {
   "name": "Kouhi novel",
   "wing": "novel",
-  "count": 34,
+  "count": 35,
   "plugins": [
     {
       "id": "en.kouhi.blume-verse-com",
@@ -452,6 +452,23 @@
       "generated": true,
       "verified": true,
       "format": "legacy"
+    },
+    {
+      "id": "id.kouhi.indowebnovel-id",
+      "name": "IndoWebNovel",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "id",
+      "baseUrl": "https://indowebnovel.id",
+      "scriptUrl": "plugins/novel/indowebnovel-id/plugin.js",
+      "sha256": "06f870c8b7a63406ce7d785c980f00b6168c28bd7050700d3e44f858ae1cbd9e",
+      "iconUrl": "https://indowebnovel.id/favicon.ico",
+      "description": "Baca novel dari indowebnovel.id langsung di Kouhi Reader. Streaming tanpa unduhan; unduh hanya jika kamu mau.",
+      "engine": "khusus",
+      "format": "legacy",
+      "nsfw": false,
+      "generated": false
     },
     {
       "id": "id.kouhi.meionovel",

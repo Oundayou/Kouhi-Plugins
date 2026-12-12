@@ -1,7 +1,7 @@
 {
   "name": "Kouhi comic",
   "wing": "comic",
-  "count": 66,
+  "count": 67,
   "plugins": [
     {
       "id": "en.kouhi.akazascans-org",
@@ -890,6 +890,23 @@
       "generated": true,
       "verified": true,
       "format": "legacy"
+    },
+    {
+      "id": "id.kouhi.01-komiku-asia",
+      "name": "Komiku",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "id",
+      "baseUrl": "https://01.komiku.asia",
+      "scriptUrl": "plugins/comic/01-komiku-asia/plugin.js",
+      "sha256": "c8e11783ba5c0230d4aaa5b80bdf21630325a32f13a722f350dbb5447c6f57c8",
+      "iconUrl": "https://01.komiku.asia/favicon.ico",
+      "description": "Baca comic dari 01.komiku.asia langsung di Kouhi Reader. Streaming tanpa unduhan; unduh hanya jika kamu mau.",
+      "engine": "khusus",
+      "format": "legacy",
+      "nsfw": false,
+      "generated": false
     },
     {
       "id": "id.kouhi.webtoons",

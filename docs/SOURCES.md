@@ -1,6 +1,6 @@
 # Daftar Sumber
 
-Total **100 plugin** — 66 komik, 34 novel, 0 anime.
+Total **102 plugin** — 67 komik, 35 novel, 0 anime.
 Semua dibaca langsung (streaming). Unduhan opsional per chapter.
 
 Index per sayap: [Komik](../index/comic.json), [Novel](../index/novel.json), [Anime](../index/anime.json).
@@ -68,13 +68,14 @@ Index per sayap: [Komik](../index/comic.json), [Novel](../index/novel.json), [An
 |------|--------|-------|
 | MangaDex (Français) | `mangadex.org` | `khusus` |
 
-## Komik · Indonesia (12)
+## Komik · Indonesia (13)
 
 | Nama | Sumber | Mesin |
 |------|--------|-------|
 | APKOMIK | `01.apkomik.com` | `wp` |
 | Komik Station | `komikstation.org` | `mangathemesia` |
 | Komikindo | `komikindo.click` | `wp` |
+| Komiku | `01.komiku.asia` | `khusus` |
 | LINE Webtoon (Indonesia) | `www.webtoons.com` | `khusus` |
 | Luvyaa | `v6.luvyaa.co` | `mangathemesia` |
 | MangaDex (Indonesia) | `mangadex.org` | `khusus` |
@@ -152,10 +153,11 @@ Index per sayap: [Komik](../index/comic.json), [Novel](../index/novel.json), [An
 | Working NEET Translation | `isogashiineeto.com` | `wp` |
 | Ynver Moon | `ynvermoon.wordpress.com` | `wp` |
 
-## Novel · Indonesia (2)
+## Novel · Indonesia (3)
 
 | Nama | Sumber | Mesin |
 |------|--------|-------|
+| IndoWebNovel | `indowebnovel.id` | `khusus` |
 | MeioNovel | `meionovel.id` | `khusus` |
 | WBNovel | `wbnovel.com` | `madara` |
 

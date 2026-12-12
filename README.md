@@ -142,8 +142,10 @@ menghitung `sha256`, dan menambahkan entri ke index sayap yang benar. Setelah
 itu:
 
 1. Edit `plugins/<sayap>/<slug>/plugin.js` (selector, URL, header).
-2. Jalankan `python3 tools/validate.py` untuk memeriksa path, hash, dan index.
-3. Uji di Kouhi Reader: buka Jelajah → plugin → Populer → chapter → isi.
+2. Uji langsung ke situsnya tanpa aplikasi:
+   `node tools/uji/jalan.js plugins/<sayap>/<slug>/plugin.js`
+3. `python3 tools/refresh_sha.py` lalu `python3 tools/validate.py`.
+4. Uji juga di Kouhi Reader: Jelajah → plugin → Populer → chapter → isi.
 
 Spesifikasi lengkap ada di repo utama `Oundayou/Kouhi-Reader`
 (`docs/PLUGIN-MODEL.md`) dan di [`docs/FORMAT.md`](docs/FORMAT.md) repo ini
@@ -154,8 +156,15 @@ Spesifikasi lengkap ada di repo utama `Oundayou/Kouhi-Reader`
 ```bash
 python3 tools/validate.py            # path, tipe, sha256, id dobel, index sayap
 python3 tools/validate.py --wing comic
+python3 tools/refresh_sha.py         # hitung ulang sha256 setelah plugin diedit
 python3 tools/render_sources_md.py   # tulis ulang docs/SOURCES.md dari index.json
+
+node tools/uji/jalan.js plugins/novel/indowebnovel-id/plugin.js  # uji live
 ```
+
+`tools/uji/` meniru `kouhi.http` dan `kouhi.html` di Node, lalu menjalankan
+populer, terbaru, cari, detail, daftar bab, dan isi bab terhadap situs asli.
+Rinciannya di [`tools/uji/README.md`](tools/uji/README.md).
 
 Validasi tidak menyentuh jaringan. Kalau satu entri rusak, perintah berhenti
 dengan daftar galat, tetapi berkas sayap lain tidak diubah.
@@ -166,3 +175,13 @@ Domain situs baca sering berpindah. Tiga sumber lama (`komiku.id`, `kiryuu.id`,
 `mangakakalot.com`) sudah mati dan karena itu **dihapus** dari index; kandidat
 pengganti tetap tersimpan di `tools/catalog.json` untuk diuji ulang nanti. Setiap
 plugin generate punya `verified: true` bila lolos uji hidup (populer → chapter → isi).
+
+Dua plugin tulisan tangan (Des 2026) menyimpan catatan domainnya sendiri:
+
+- `plugins/comic/01-komiku-asia` — Komiku kini dilayani dari mirror
+  `01.komiku.asia` (frontend React Server Components; data dibaca dari muatan
+  JSON halaman, bukan kartu HTML).
+- `plugins/novel/indowebnovel-id` — situs mengumumkan pindah ke
+  `indowebnovel.com`. Tautan bab dipakai apa adanya, jadi perpindahan domain
+  tidak memutus plugin; hanya `BASE` (beranda/katalog/cari) yang perlu diubah
+  kalau `.id` berhenti melayani.

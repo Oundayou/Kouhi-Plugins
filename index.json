@@ -890,6 +890,23 @@
       "format": "legacy"
     },
     {
+      "id": "id.kouhi.01-komiku-asia",
+      "name": "Komiku",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "COMIC",
+      "lang": "id",
+      "baseUrl": "https://01.komiku.asia",
+      "scriptUrl": "plugins/comic/01-komiku-asia/plugin.js",
+      "sha256": "c8e11783ba5c0230d4aaa5b80bdf21630325a32f13a722f350dbb5447c6f57c8",
+      "iconUrl": "https://01.komiku.asia/favicon.ico",
+      "description": "Baca comic dari 01.komiku.asia langsung di Kouhi Reader. Streaming tanpa unduhan; unduh hanya jika kamu mau.",
+      "engine": "khusus",
+      "format": "legacy",
+      "nsfw": false,
+      "generated": false
+    },
+    {
       "id": "id.kouhi.webtoons",
       "name": "LINE Webtoon (Indonesia)",
       "version": "1.1.0",
@@ -1562,6 +1579,23 @@
       "format": "legacy"
     },
     {
+      "id": "id.kouhi.indowebnovel-id",
+      "name": "IndoWebNovel",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "type": "NOVEL",
+      "lang": "id",
+      "baseUrl": "https://indowebnovel.id",
+      "scriptUrl": "plugins/novel/indowebnovel-id/plugin.js",
+      "sha256": "06f870c8b7a63406ce7d785c980f00b6168c28bd7050700d3e44f858ae1cbd9e",
+      "iconUrl": "https://indowebnovel.id/favicon.ico",
+      "description": "Baca novel dari indowebnovel.id langsung di Kouhi Reader. Streaming tanpa unduhan; unduh hanya jika kamu mau.",
+      "engine": "khusus",
+      "format": "legacy",
+      "nsfw": false,
+      "generated": false
+    },
+    {
       "id": "id.kouhi.meionovel",
       "name": "MeioNovel",
       "version": "1.1.0",
@@ -1685,11 +1719,11 @@
   "wings": {
     "comic": {
       "index": "index/comic.json",
-      "count": 66
+      "count": 67
     },
     "novel": {
       "index": "index/novel.json",
-      "count": 34
+      "count": 35
     },
     "anime": {
       "index": "index/anime.json",
