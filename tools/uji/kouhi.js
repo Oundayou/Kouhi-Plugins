@@ -12,6 +12,10 @@ const { create } = require("./html");
 const UA =
   "Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
 
+// Batas waktu satu permintaan. Pemantauan rutin memakai 8 dtk supaya situs
+// mati tidak menahan seluruh pemeriksaan.
+const BATAS = Number(process.env.KOUHI_TIMEOUT_MS || 25000);
+
 const cache = new Map();
 const catatan = [];
 
@@ -24,7 +28,7 @@ function get(url) {
     isi = execFileSync(
       "curl",
       [
-        "-sS", "-L", "--compressed", "-m", "25",
+        "-sS", "-L", "--compressed", "-m", String(Math.max(3, Math.ceil(BATAS / 1000))),
         "-A", UA,
         "-H", "Accept-Language: id,en;q=0.8",
         "-w", "\n__KODE__%{http_code}",

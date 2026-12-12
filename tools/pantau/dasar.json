@@ -1,0 +1,5657 @@
+{
+ "format": "kouhi-pantau-dasar",
+ "version": 1,
+ "dibuat": "2026-12-12T05:49:19Z",
+ "plugin": {
+  "en.kouhi.reader-decadencescans-com": {
+   "domain": {
+    "kode": "000",
+    "kelas": "tls",
+    "hostAkhir": "reader.decadencescans.com",
+    "pindah": false,
+    "detik": 0.51,
+    "galat": "curl: (35) TLS connect error: error:0A000438:SSL routines::tlsv1 alert internal error"
+   },
+   "tahap": null,
+   "galat": null
+  },
+  "en.kouhi.w9-kaijimanga-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "w9.kaijimanga.com",
+    "pindah": false,
+    "detik": 1.14,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 3,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Tobaku Mokushiroku Kaiji",
+      "Tobaku Hakairoku Kaiji",
+      "Tobaku Datenroku Kaiji"
+     ],
+     "url": "https://w9.kaijimanga.com/tobaku-mokushiroku-kaiji/",
+     "ms": 2276
+    },
+    "search": {
+     "jumlah": 3,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Tobaku Mokushiroku Kaiji",
+      "Tobaku Hakairoku Kaiji",
+      "Tobaku Datenroku Kaiji"
+     ],
+     "url": "https://w9.kaijimanga.com/tobaku-mokushiroku-kaiji/",
+     "ms": 1568,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Tobaku Mokushiroku Kaiji",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1077,
+     "url": "https://w9.kaijimanga.com/tobaku-mokushiroku-kaiji/"
+    },
+    "bab": {
+     "jumlah": 38,
+     "nomorMax": 38,
+     "contoh": [
+      "Tobaku Mokushiroku Kaiji, Chapter 38",
+      "Tobaku Mokushiroku Kaiji, Chapter 37",
+      "Tobaku Mokushiroku Kaiji, Chapter 36"
+     ],
+     "ms": 465,
+     "url": "https://w9.kaijimanga.com/manga/tobaku-mokushiroku-kaiji-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 34,
+     "ms": 1461
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.akazascans-org": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "akazascans.org",
+    "pindah": false,
+    "detik": 1.49,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "Shadow Slave",
+      "Emperor’s Domination",
+      "Fair Trade Commission"
+     ],
+     "url": "https://akazascans.org/manga/emperors-domination/",
+     "ms": 2232
+    },
+    "search": {
+     "jumlah": 11,
+     "sampul": 11,
+     "aneh": 0,
+     "contoh": [
+      "Shadow Slave",
+      "Fair Trade Commission",
+      "Emperor’s Domination"
+     ],
+     "url": "https://akazascans.org/manga/shadow-slave/",
+     "ms": 1754,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Shadow Slave",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1938,
+     "url": "https://akazascans.org/manga/shadow-slave/"
+    },
+    "bab": {
+     "jumlah": 18,
+     "nomorMax": 17,
+     "contoh": [
+      "Chapter 17 November 12, 2026",
+      "Chapter 16 November 5, 2026",
+      "Chapter 15 October 30, 2026"
+     ],
+     "ms": 202,
+     "url": "https://akazascans.org/shadow-slave-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 22,
+     "ms": 1434
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.asterscans-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "asterscans.com",
+    "pindah": false,
+    "detik": 1.52,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 24,
+     "sampul": 24,
+     "aneh": 0,
+     "contoh": [
+      "Obsession",
+      "I Will Become the Ex-Wife of the Beast",
+      "The Squirrel Will Raise the Baby Tiger"
+     ],
+     "url": "https://asterscans.com/manga/sufficient-motivation/",
+     "ms": 2225
+    },
+    "search": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Obsession",
+      "I Will Become the Ex-Wife of the Beast",
+      "My husband hid the child"
+     ],
+     "url": "https://asterscans.com/manga/obsession/",
+     "ms": 1939,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Obsession",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2564,
+     "url": "https://asterscans.com/manga/obsession/"
+    },
+    "bab": {
+     "jumlah": 19,
+     "nomorMax": 19,
+     "contoh": [
+      "Chapter 19 November 27, 2026",
+      "Chapter 18 November 20, 2026",
+      "Chapter 17 November 13, 2026"
+     ],
+     "ms": 538,
+     "url": "https://asterscans.com/obsession-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 3,
+     "ms": 1078
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.cucumbermanga-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "cucumbermanga.com",
+    "pindah": false,
+    "detik": 1.78,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "Dear.00",
+      "Potion&#8217;s App",
+      "Sergeant, could you pick up the soap?"
+     ],
+     "url": "https://cucumbermanga.com/manga/dear-00/",
+     "ms": 2698
+    },
+    "search": {
+     "jumlah": 18,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Potion&#8217;s App",
+      "Ep 4 THE END",
+      "Ep 3 Warning 18+"
+     ],
+     "url": "https://cucumbermanga.com/manga/potions-app/",
+     "ms": 1528,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Potion&#8217;s App",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1977,
+     "url": "https://cucumbermanga.com/manga/potions-app/"
+    },
+    "bab": {
+     "jumlah": 20,
+     "nomorMax": 131.5,
+     "contoh": [
+      "Chapter 105.7 Comeback Announcement",
+      "Chapter 105.6",
+      "Chapter 31.6"
+     ],
+     "ms": 493,
+     "url": "https://cucumbermanga.com/manga/you-are-my-world-yaoi/chapter-34-5-season-1-finale/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1395
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.evascans-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "evascans.net",
+    "pindah": false,
+    "detik": 1.59,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 19,
+     "sampul": 19,
+     "aneh": 0,
+     "contoh": [
+      "You Like Someone With That Face?",
+      "Being A Wicked Woman Is Comfortable And Pleasant",
+      "I Became the Male Lead’s Adopted Daughter"
+     ],
+     "url": "https://evascans.net/series/changing-my-husband-through-a-forced-marriage/",
+     "ms": 3874
+    },
+    "search": {
+     "jumlah": 2,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Color Being A Wicked Woman Is Comfortable And Pleasant Ongoing",
+      "Color Trapped on a Deserted Island with the Male Leads Ongoing"
+     ],
+     "url": "https://evascans.net/series/being-a-wicked-woman-is-comfortable-and-pleasant/",
+     "ms": 1521,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Being A Wicked Woman Is Comfortable And Pleasant",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2821,
+     "url": "https://evascans.net/series/being-a-wicked-woman-is-comfortable-and-pleasant/"
+    },
+    "bab": {
+     "jumlah": 110,
+     "nomorMax": 110,
+     "contoh": [
+      "Chapter 110 October 20, 2026",
+      "Chapter 109 October 13, 2026",
+      "Chapter 108 October 6, 2026"
+     ],
+     "ms": 247,
+     "url": "https://evascans.net/being-a-wicked-woman-is-comfortable-and-pleasant-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1397
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.arenascan-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "arenascan.com",
+    "pindah": false,
+    "detik": 1.95,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 48,
+     "sampul": 48,
+     "aneh": 0,
+     "contoh": [
+      "Full-Time Awakening",
+      "Someone Stop Her!",
+      "Tomb Raider King"
+     ],
+     "url": "https://arenascan.com/manga/evolution-begins-with-a-big-tree/",
+     "ms": 5246
+    },
+    "search": {
+     "jumlah": 35,
+     "sampul": 34,
+     "aneh": 0,
+     "contoh": [
+      "Someone Stop Her!",
+      "SSS Grade Saint Knight",
+      "Full-Time Awakening"
+     ],
+     "url": "https://arenascan.com/manga/someone-stop-her/",
+     "ms": 3393,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Someone Stop Her!",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1681,
+     "url": "https://arenascan.com/manga/someone-stop-her/"
+    },
+    "bab": {
+     "jumlah": 124,
+     "nomorMax": 122,
+     "contoh": [
+      "Chapter 122 December 7, 2026",
+      "Chapter 121 November 29, 2026",
+      "Chapter 120 November 22, 2026"
+     ],
+     "ms": 57,
+     "url": "https://arenascan.com/someone-stop-her-0/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 45,
+     "ms": 1231
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.clanmanhwa-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "clanmanhwa.com",
+    "pindah": false,
+    "detik": 2.61,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+      "ArchmageCurriculum",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness"
+     ],
+     "url": "https://clanmanhwa.com/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome",
+     "ms": 3760
+    },
+    "search": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "How to Survive in a Ruined World as a Grade 4 Human",
+      "Whispers of a Scheming Demon",
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome"
+     ],
+     "url": "https://clanmanhwa.com/manga/how-to-survive-in-a-ruined-world-as-a-grade-4-human",
+     "ms": 3179,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "How to Survive in a Ruined World as a Grade 4 Human",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1920,
+     "url": "https://clanmanhwa.com/manga/how-to-survive-in-a-ruined-world-as-a-grade-4-human"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 252,
+     "contoh": [
+      "Chapter 11",
+      "Chapter 10",
+      "Chapter 7"
+     ],
+     "ms": 396,
+     "url": "https://clanmanhwa.com/manga/return-of-the-mount-hua-sect/chapter-191"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 148,
+     "ms": 1833
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.hivetoons-org": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "hivetoons.org",
+    "pindah": false,
+    "detik": 2.05,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Read Series ⟶",
+      "Plans",
+      "ManhwaPinned"
+     ],
+     "url": "https://hivetoons.org/series/red-shirt",
+     "ms": 5244
+    },
+    "search": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Read Series ⟶",
+      "Plans",
+      "ManhwaPinned"
+     ],
+     "url": "https://hivetoons.org/series/red-shirt",
+     "ms": 3818,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Red Shirt",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1420,
+     "url": "https://hivetoons.org/series/red-shirt"
+    },
+    "bab": {
+     "jumlah": 26,
+     "nomorMax": 655,
+     "contoh": [
+      "Start ReadingChapter 1",
+      "Chapter 78The End2 months",
+      "Chapter 77Neville Takeover3 months"
+     ],
+     "ms": 395,
+     "url": "https://hivetoons.org/series/red-shirt/chapter-54"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 15,
+     "ms": 1363
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.harimanga-co-uk": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "harimanga.co.uk",
+    "pindah": false,
+    "detik": 2.44,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+      "ArchmageCurriculum",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness"
+     ],
+     "url": "https://harimanga.co.uk/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome",
+     "ms": 3906
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Logout"
+     ],
+     "url": "https://harimanga.co.uk/auth/user-logout",
+     "ms": 2375,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2119,
+     "url": "https://harimanga.co.uk/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 942,
+     "contoh": [
+      "Chapter 11",
+      "Chapter 10",
+      "Chapter 7"
+     ],
+     "ms": 450,
+     "url": "https://harimanga.co.uk/manga/a-dragonslayer-s-peerless-regression/chapter-113"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 168,
+     "ms": 1949
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.kensscan-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "kensscan.com",
+    "pindah": false,
+    "detik": 2.0,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 13,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "New",
+      "New",
+      "New"
+     ],
+     "url": "https://kensscan.com/manga/saikai-no-yuusha/",
+     "ms": 1835
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Kajiya de Hajimeru Isekai Slow Life"
+     ],
+     "url": "https://kensscan.com/manga/kajiya-de-hajimeru-isekai-slow-life/",
+     "ms": 1615,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Kajiya de Hajimeru Isekai Slow Life",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1413,
+     "url": "https://kensscan.com/manga/kajiya-de-hajimeru-isekai-slow-life/"
+    },
+    "bab": {
+     "jumlah": 68,
+     "nomorMax": 33,
+     "contoh": [
+      "Chapter 33",
+      "Chapter 32.2",
+      "Chapter 32.1"
+     ],
+     "ms": 56,
+     "url": "https://kensscan.com/manga/kajiya-de-hajimeru-isekai-slow-life/chapter-1-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 25,
+     "ms": 1117
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.athreascans-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "athreascans.com",
+    "pindah": false,
+    "detik": 2.9,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "Falling",
+      "Stop Fighting, Go to Bed",
+      "MURMUR"
+     ],
+     "url": "https://athreascans.com/manga/falling/",
+     "ms": 6569
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 1,
+     "aneh": 0,
+     "contoh": [
+      "Just Eat Me Once, Oppa"
+     ],
+     "url": "https://athreascans.com/manga/just-eat-me-once-oppa/",
+     "ms": 2491,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Just Eat Me Once, Oppa",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 2486,
+     "url": "https://athreascans.com/manga/just-eat-me-once-oppa/"
+    },
+    "bab": {
+     "jumlah": 28,
+     "nomorMax": 28,
+     "contoh": [
+      "Chapter 28 October 26, 2026",
+      "Chapter 27 June 1, 2026",
+      "Chapter 26 May 25, 2026"
+     ],
+     "ms": 89,
+     "url": "https://athreascans.com/just-eat-me-once-oppa-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 12,
+     "ms": 2544
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.kokomangas-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "kokomangas.com",
+    "pindah": false,
+    "detik": 1.43,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "Isekai Summoner, Shinwa no Kaibutsu-tachi to Gendai de Musou Suru ~Uragirareta M",
+      "Isekai de Haishin Katsudou wo Shitara Tairyou no Yandere Shinja wo Umidashite Sh",
+      "Isekai fukushu ~ore o ijimeta yatsura o saikyo sukiru de shihai suru"
+     ],
+     "url": "https://kokomangas.com/manga/isekai-summoner-shinwa-no-kaibutsu-tachi-to-gendai-de-musou-suru-uragirareta-moto-eiyuu-wa-aiomome-na-nakama-to-heiwa-ni-kurashitai/",
+     "ms": 1584
+    },
+    "search": {
+     "jumlah": 23,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Action",
+      "Adventure",
+      "Comedy"
+     ],
+     "url": null,
+     "ms": 2557,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Isekai Summoner, Shinwa no Kaibutsu-tachi to Gendai de Musou Suru ~Uragirareta Moto Eiyuu wa, Aiomome na Nakama to Heiwa",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1546,
+     "url": "https://kokomangas.com/manga/isekai-summoner-shinwa-no-kaibutsu-tachi-to-gendai-de-musou-suru-uragirareta-moto-eiyuu-wa-aiomome-na-nakama-to-heiwa-ni-kurashitai/"
+    },
+    "bab": {
+     "jumlah": 2,
+     "nomorMax": 2,
+     "contoh": [
+      "Read First",
+      "Read Last"
+     ],
+     "ms": 210,
+     "url": "https://kokomangas.com/manga/isekai-summoner-shinwa-no-kaibutsu-tachi-to-gendai-de-musou-suru-uragirareta-moto-eiyuu-wa-aiomome-na-nakama-to-heiwa-ni-kurashitai/chapter-14-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 19,
+     "ms": 1105
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.kunmanga-online": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "kunmanga.online",
+    "pindah": false,
+    "detik": 1.99,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Since I Reincarnated as a Fallen Noble, I Will Master [Cursed Speech] to Save My",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness",
+      "Stitch in Time"
+     ],
+     "url": "https://kunmanga.online/manga/since-i-reincarnated-as-a-fallen-noble-i-will-master-cursed-speech-to-save-my-family",
+     "ms": 3200
+    },
+    "search": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "The SS-Rank Freshman of the Super Magic Academy",
+      "How to Survive in a Ruined World as a Grade 4 Human",
+      "Whispers of a Scheming Demon"
+     ],
+     "url": "https://kunmanga.online/manga/the-ss-rank-freshman-of-the-super-magic-academy",
+     "ms": 1799,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The SS-Rank Freshman of the Super Magic Academy",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1662,
+     "url": "https://kunmanga.online/manga/the-ss-rank-freshman-of-the-super-magic-academy"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 68,
+     "contoh": [
+      "Chapter 12",
+      "Chapter 11",
+      "Chapter 5"
+     ],
+     "ms": 305,
+     "url": "https://kunmanga.online/manga/the-princess-maid/chapter-64"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 103,
+     "ms": 1561
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.lovesjane-site": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "lovesjane.site",
+    "pindah": false,
+    "detik": 1.55,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 5,
+     "sampul": 5,
+     "aneh": 0,
+     "contoh": [
+      "Lohandra Scandal",
+      "Confession Agent",
+      "Miyeon"
+     ],
+     "url": "https://lovesjane.site/manga/lohandra-scandal/",
+     "ms": 3252
+    },
+    "search": {
+     "jumlah": 18,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Lohandra Scandal",
+      "Confession Agent",
+      "Miyeon"
+     ],
+     "url": "https://lovesjane.site/manga/lohandra-scandal/",
+     "ms": 1396,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Lohandra Scandal",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1314,
+     "url": "https://lovesjane.site/manga/lohandra-scandal/"
+    },
+    "bab": {
+     "jumlah": 10,
+     "nomorMax": 57,
+     "contoh": [
+      "Chapter 5",
+      "Chapter 4",
+      "Chapter 33"
+     ],
+     "ms": 178,
+     "url": "https://lovesjane.site/manga/manga-6/chapter-19/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 4,
+     "ms": 1162
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.mangaeclipse-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangaeclipse.com",
+    "pindah": false,
+    "detik": 0.96,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "I Desire To Be Carefree",
+      "Great Heaven Sovereign",
+      "Super Affection System !"
+     ],
+     "url": "https://mangaeclipse.com/manga/i-desire-to-be-carefree/",
+     "ms": 1247
+    },
+    "search": {
+     "jumlah": 17,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Wuxia Manhua",
+      "Community",
+      "Copyrights"
+     ],
+     "url": null,
+     "ms": 900,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "HOT I Desire To Be Carefree",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2118,
+     "url": "https://mangaeclipse.com/manga/i-desire-to-be-carefree/"
+    },
+    "bab": {
+     "jumlah": 61,
+     "nomorMax": 61,
+     "contoh": [
+      "Chapter 61",
+      "Chapter 60",
+      "Chapter 59"
+     ],
+     "ms": 23,
+     "url": "https://mangaeclipse.com/manga/i-desire-to-be-carefree/chapter-01/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 30,
+     "ms": 1883
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.mangahot-org": {
+   "domain": {
+    "kode": "000",
+    "kelas": "tls",
+    "hostAkhir": "mangahot.org",
+    "pindah": false,
+    "detik": 0.44,
+    "galat": "curl: (35) TLS connect error: error:0A000438:SSL routines::tlsv1 alert internal error"
+   },
+   "tahap": null,
+   "galat": null
+  },
+  "en.kouhi.kunmanga-co-uk": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "kunmanga.co.uk",
+    "pindah": false,
+    "detik": 2.11,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 11,
+     "sampul": 11,
+     "aneh": 0,
+     "contoh": [
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+      "ArchmageCurriculum",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness"
+     ],
+     "url": "https://kunmanga.co.uk/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome",
+     "ms": 3254
+    },
+    "search": {
+     "jumlah": 2,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Logout",
+      "[email&#160;protected]"
+     ],
+     "url": "https://kunmanga.co.uk/auth/user-logout",
+     "ms": 1696,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1867,
+     "url": "https://kunmanga.co.uk/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 68,
+     "contoh": [
+      "Chapter 12",
+      "Chapter 11",
+      "Chapter 5"
+     ],
+     "ms": 295,
+     "url": "https://kunmanga.co.uk/manga/the-princess-maid/chapter-64"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 103,
+     "ms": 1550
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 1.19,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 66
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.lagoonscans-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "lagoonscans.com",
+    "pindah": false,
+    "detik": 1.29,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 5371
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.madarascans-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "madarascans.net",
+    "pindah": false,
+    "detik": 2.21,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 32,
+     "sampul": 32,
+     "aneh": 0,
+     "contoh": [
+      "Rebirth: Monarch of the Dead",
+      "I Became a Genius at the Academy in a World Where Magic Reigns Supreme",
+      "After Being Reincarnated, I Will Reach the Top With My Divergent Cheats"
+     ],
+     "url": "https://madarascans.net/series/thrown-into-murim-with-an-instant-kill-skill/",
+     "ms": 3606
+    },
+    "search": {
+     "jumlah": 2,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "MANGA Fantasy Ginga: Nande Uchuu ni Goblin ya Orc ga Iru nda Ongoing",
+      "MANGA Steel Lower-Class Citizens Ongoing"
+     ],
+     "url": "https://madarascans.net/series/fantasy-ginga-nande-uchuu-ni-goblin-ya-orc-ga-iru-nda/",
+     "ms": 1380,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Fantasy Ginga: Nande Uchuu ni Goblin ya Orc ga Iru nda",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 1192,
+     "url": "https://madarascans.net/series/fantasy-ginga-nande-uchuu-ni-goblin-ya-orc-ga-iru-nda/"
+    },
+    "bab": {
+     "jumlah": 28,
+     "nomorMax": 11.1,
+     "contoh": [
+      "Chapter 11.1 October 6, 2026",
+      "Chapter 10.3 September 9, 2026",
+      "Chapter 10.2 August 24, 2026"
+     ],
+     "ms": 23,
+     "url": "https://madarascans.net/why-are-there-goblins-and-orcs-in-space-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1172
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.mangagg-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangagg.com",
+    "pindah": false,
+    "detik": 1.15,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 29,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "HOT MANHWA",
+      "HOT MANHUA",
+      "I&#8217;m Trapped In A Game With the Male Leads Who Hate Me"
+     ],
+     "url": "https://mangagg.com/comic/i-m-trapped-in-a-game-with-the-male-leads-who-hate-me/",
+     "ms": 1531
+    },
+    "search": {
+     "jumlah": 24,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "HOT MANHWA",
+      "HOT MANHUA",
+      "I&#8217;m Trapped In A Game With the Male Leads Who Hate Me"
+     ],
+     "url": "https://mangagg.com/comic/i-m-trapped-in-a-game-with-the-male-leads-who-hate-me/",
+     "ms": 1218,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "I&#8217;m Trapped In A Game With the Male Leads Who Hate Me",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1221,
+     "url": "https://mangagg.com/comic/i-m-trapped-in-a-game-with-the-male-leads-who-hate-me/"
+    },
+    "bab": {
+     "jumlah": 2,
+     "nomorMax": 2,
+     "contoh": [
+      "Read First",
+      "Read Last"
+     ],
+     "ms": 205,
+     "url": "https://mangagg.com/comic/i-m-trapped-in-a-game-with-the-male-leads-who-hate-me/chapter-51/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 64,
+     "ms": 1940
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.lilymanga-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "lilymanga.net",
+    "pindah": false,
+    "detik": 2.47,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 36,
+     "sampul": 36,
+     "aneh": 0,
+     "contoh": [
+      "Real demo Shiawase ni Shite Kudasai ne?",
+      "Childhood Friend, Big Love",
+      "Mietemasu yo! Aizawa-san"
+     ],
+     "url": "https://lilymanga.net/comic/real-demo-shiawase-ni-shite-kudasai-ne/",
+     "ms": 6217
+    },
+    "search": {
+     "jumlah": 3,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Browser",
+      "Report",
+      "&#8220;Eat, Sleep, Yuri, Repeat&#8221; T-Shirt: Embrace Your Love for GL with St"
+     ],
+     "url": "https://lilymanga.net/eat-sleep-yuri-repeat-t-shirt-embrace-your-love-for-gl-with-style-t-shirt/",
+     "ms": 1550,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Real demo Shiawase ni Shite Kudasai ne?",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2657,
+     "url": "https://lilymanga.net/comic/real-demo-shiawase-ni-shite-kudasai-ne/"
+    },
+    "bab": {
+     "jumlah": 2,
+     "nomorMax": 2,
+     "contoh": [
+      "Read First",
+      "Read Last"
+     ],
+     "ms": 139,
+     "url": "https://lilymanga.net/comic/real-demo-shiawase-ni-shite-kudasai-ne/chapter-22-5/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 14,
+     "ms": 1951
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.mangatrend-org": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangatrend.org",
+    "pindah": false,
+    "detik": 1.64,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Characters",
+      "OP 01 One Piece Action · Adventure · 9.5 1,827 views",
+      "K 02 Kingdom Action · Drama · 9.0 672 views"
+     ],
+     "url": "https://mangatrend.org/characters-index/",
+     "ms": 2131
+    },
+    "search": {
+     "jumlah": 7,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Characters",
+      "OP Reviews One Piece Review: Nearly Three Decades In, Still the Benchmark 14 min",
+      "OP One Piece (anime) 2 min read · New"
+     ],
+     "url": "https://mangatrend.org/characters-index/",
+     "ms": 1627,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Characters",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1378,
+     "url": "https://mangatrend.org/characters-index/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 77
+    }
+   },
+   "galat": [
+    "bab: kosong"
+   ]
+  },
+  "en.kouhi.manhwareads-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "manhwareads.com",
+    "pindah": false,
+    "detik": 1.31,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "Tales of Demons and Gods",
+      "Kengan Omega",
+      "Star Martial God Technique"
+     ],
+     "url": "https://manhwareads.com/manga/tales-of-demons-and-gods/",
+     "ms": 1380
+    },
+    "search": {
+     "jumlah": 14,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Manga",
+      "Action",
+      "The Little Brat Runs Wild"
+     ],
+     "url": "https://manhwareads.com/manga-2/",
+     "ms": 1118,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Manga",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1177,
+     "url": "https://manhwareads.com/manga-2/"
+    },
+    "bab": {
+     "jumlah": 22,
+     "nomorMax": 1199,
+     "contoh": [
+      "Chapter 035.5",
+      "Vol.TBD Chapter 335",
+      "Vol.25 Chapter 223"
+     ],
+     "ms": 250,
+     "url": "https://manhwareads.com/manga/steel-ball-run/24/vol-24-chapter-094-world-of-stars-and-stripes-official-color-scans/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 27,
+     "ms": 1102
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.manhuanext-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "manhuanext.com",
+    "pindah": false,
+    "detik": 1.13,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "Surviving as a Fourth-Class Extra in a Ruined World",
+      "My Artifact Stats Stack Infinitely",
+      "★The Ultimate Tank Returns★ Dominating With 10,000x Attack Speed"
+     ],
+     "url": "https://manhuanext.com/manga/surviving-as-a-fourth-class-extra-in-a-ruined-world/",
+     "ms": 2351
+    },
+    "search": {
+     "jumlah": 12,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Buy Coins",
+      "Action",
+      "Adventure"
+     ],
+     "url": "https://manhuanext.com/manga/surviving-as-a-fourth-class-extra-in-a-ruined-world/",
+     "ms": 1311,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Surviving as a Fourth-Class Extra in a Ruined World",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1620,
+     "url": "https://manhuanext.com/manga/surviving-as-a-fourth-class-extra-in-a-ruined-world/"
+    },
+    "bab": {
+     "jumlah": 12,
+     "nomorMax": 43,
+     "contoh": [
+      "Chapter 22",
+      "Chapter 21",
+      "Chapter 6"
+     ],
+     "ms": 252,
+     "url": "https://manhuanext.com/manga/game-invasion-awaken-dual-talents-at-the-start-like-manga/chapter-16/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 35,
+     "ms": 1286
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.manhwahub-to": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "manhwahub.to",
+    "pindah": false,
+    "detik": 1.05,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 18,
+     "sampul": 18,
+     "aneh": 0,
+     "contoh": [
+      "My Older Childhood Friend Can’t Wait -Made Me His Wife After 22 Years of Love-",
+      "A Flood of Stories Raw",
+      "The Slutty Wife Can&#8217;t Stop Coming on Virgin Cock &#8220;No&#8230; I Can&#8"
+     ],
+     "url": "https://manhwahub.to/manhwa/my-older-childhood-friend-cant-wait-made-me-his-wife-after-22-years-of-love/",
+     "ms": 3336
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Sign in"
+     ],
+     "url": null,
+     "ms": 793,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "A Flood of Stories Raw",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1141,
+     "url": "https://manhwahub.to/manhwa/a-flood-of-stories-raw/"
+    },
+    "bab": {
+     "jumlah": 12,
+     "nomorMax": 52,
+     "contoh": [
+      "Chapter 52",
+      "Chapter 51",
+      "Chapter 50"
+     ],
+     "ms": 47,
+     "url": "https://manhwahub.to/manhwa/a-flood-of-stories-raw/chapter-41/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 16,
+     "ms": 967
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.manhwacomics-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "manhwacomics.com",
+    "pindah": false,
+    "detik": 1.29,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 2,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Manhwa",
+      "Go To Homepage"
+     ],
+     "url": "https://manhwacomics.com/all-mahwa/",
+     "ms": 3705
+    },
+    "search": {
+     "jumlah": 17,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Webtoons",
+      "Drama",
+      "Fantasy"
+     ],
+     "url": "https://manhwacomics.com/all-mahwa/",
+     "ms": 1519,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "All Mangas",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1296,
+     "url": "https://manhwacomics.com/all-mahwa/"
+    },
+    "bab": {
+     "jumlah": 32,
+     "nomorMax": 289,
+     "contoh": [
+      "Chapter 136",
+      "Chapter 135",
+      "Chapter 58"
+     ],
+     "ms": 469,
+     "url": "https://manhwacomics.com/manhwa/gender-swap-and-naughty-checkup/chapter-17/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 12,
+     "ms": 1390
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.seraphic-deviltry-com": {
+   "domain": {
+    "kode": "000",
+    "kelas": "tls",
+    "hostAkhir": "seraphic-deviltry.com",
+    "pindah": false,
+    "detik": 0.43,
+    "galat": "curl: (35) TLS connect error: error:0A000438:SSL routines::tlsv1 alert internal error"
+   },
+   "tahap": null,
+   "galat": null
+  },
+  "en.kouhi.manhuaplus-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "manhuaplus.com",
+    "pindah": false,
+    "detik": 1.81,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Magic Emperor",
+      "Tales Of Demons And Gods",
+      "I Am the Fated Villain"
+     ],
+     "url": "https://manhuaplus.com/manga/demon-magic-emperor01/",
+     "ms": 2253
+    },
+    "search": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Adventure",
+      "Anime",
+      "Cooking"
+     ],
+     "url": "https://manhuaplus.com/manga/martial-peak/",
+     "ms": 1510,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Martial Peak",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 3596,
+     "url": "https://manhuaplus.com/manga/martial-peak/"
+    },
+    "bab": {
+     "jumlah": 2000,
+     "nomorMax": 3862,
+     "contoh": [
+      "mu-plugins",
+      "mu-plugins",
+      "mu-plugins"
+     ],
+     "ms": 261,
+     "url": "https://manhuaplus.com/manga/martial-peak/chapter-1890/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 14,
+     "ms": 3003
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.octopusmanga-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "octopusmanga.com",
+    "pindah": false,
+    "detik": 1.39,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "Dear.00",
+      "Potion&#8217;s App",
+      "Sergeant, could you pick up the soap?"
+     ],
+     "url": "https://octopusmanga.com/manga/dear-00/",
+     "ms": 1885
+    },
+    "search": {
+     "jumlah": 18,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Potion&#8217;s App",
+      "Ep 4 THE END",
+      "Ep 3 Warning 18+"
+     ],
+     "url": "https://octopusmanga.com/manga/potions-app/",
+     "ms": 1428,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Potion&#8217;s App",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1470,
+     "url": "https://octopusmanga.com/manga/potions-app/"
+    },
+    "bab": {
+     "jumlah": 20,
+     "nomorMax": 131.5,
+     "contoh": [
+      "Chapter 105.7 Comeback Announcement",
+      "Chapter 105.6",
+      "Chapter 31.6"
+     ],
+     "ms": 342,
+     "url": "https://octopusmanga.com/manga/you-are-my-world-yaoi/chapter-34-5-season-1-finale/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1268
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.violetmanga-com": {
+   "domain": {
+    "kode": "000",
+    "kelas": "tls",
+    "hostAkhir": "violetmanga.com",
+    "pindah": false,
+    "detik": 0.44,
+    "galat": "curl: (35) TLS connect error: error:0A000438:SSL routines::tlsv1 alert internal error"
+   },
+   "tahap": null,
+   "galat": null
+  },
+  "en.kouhi.manhwafan-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "manhwafan.com",
+    "pindah": false,
+    "detik": 1.86,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 11,
+     "sampul": 11,
+     "aneh": 0,
+     "contoh": [
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+      "ArchmageCurriculum",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness"
+     ],
+     "url": "https://manhwafan.com/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome",
+     "ms": 2942
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Logout"
+     ],
+     "url": "https://manhwafan.com/auth/user-logout",
+     "ms": 1514,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1869,
+     "url": "https://manhwafan.com/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 942,
+     "contoh": [
+      "Chapter 11",
+      "Chapter 10",
+      "Chapter 7"
+     ],
+     "ms": 335,
+     "url": "https://manhwafan.com/manga/a-dragonslayer-s-peerless-regression/chapter-113"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 168,
+     "ms": 1570
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.webtoons": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "m.webtoons.com",
+    "pindah": true,
+    "detik": 5.81,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 3747
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.rubycomics-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "rubycomics.net",
+    "pindah": false,
+    "detik": 1.43,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "My Ex-Boyfriend Is Too Sexy",
+      "The Taste of the Teaching Assistant",
+      "Tears on a Withered Flower"
+     ],
+     "url": "https://rubycomics.net/manga/my-ex-boyfriend-is-too-sexy/",
+     "ms": 1978
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "I only like XX",
+      "Noona, it’s not a dream",
+      "Sexy Widow"
+     ],
+     "url": "https://rubycomics.net/manga/i-only-like-xx/",
+     "ms": 1443,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "I only like XX",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1276,
+     "url": "https://rubycomics.net/manga/i-only-like-xx/"
+    },
+    "bab": {
+     "jumlah": 20,
+     "nomorMax": 131,
+     "contoh": [
+      "Chapter 101.5",
+      "Chapter 101",
+      "Chapter 111 - END"
+     ],
+     "ms": 121,
+     "url": "https://rubycomics.net/manga/tears-on-a-withered-flower/chapter-130/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 3,
+     "ms": 1196
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.xkcd": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "xkcd.com",
+    "pindah": false,
+    "detik": 1.41,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "plugin[nama] is not a function",
+     "ms": 1
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: plugin[nama] is not a function",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.w21-1punchman-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "w21.1punchman.com",
+    "pindah": false,
+    "detik": 1.14,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "One-Punch Man &#8211; Chapter 246",
+      "One-Punch Man &#8211; Chapter 245",
+      "One-Punch Man &#8211; Chapter 244"
+     ],
+     "url": "https://w21.1punchman.com/manga/one-punch-man-chapter-246/",
+     "ms": 3692
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "One-Punch Man &#8211; Chapter 226"
+     ],
+     "url": "https://w21.1punchman.com/manga/one-punch-man-chapter-226/",
+     "ms": 1886,
+     "kata": "shadow"
+    },
+    "detail": {
+     "judul": "One-Punch Man &#8211; Chapter 246",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1072,
+     "url": "https://w21.1punchman.com/manga/one-punch-man-chapter-246/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 246,
+     "contoh": [
+      "one punch man chapter 246 manga",
+      "One-Punch Man Chapter 246 online",
+      "One-Punch Man &#8211; Chapter 246"
+     ],
+     "ms": 96,
+     "url": "https://w21.1punchman.com/manga/one-punch-man-chapter-246/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 92
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.ww7-readopm-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "ww7.readopm.com",
+    "pindah": false,
+    "detik": 1.14,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Official",
+      "Onepunch-Man (ONE)",
+      "Colored"
+     ],
+     "url": "https://ww7.readopm.com/manga/one-punch-man-official/",
+     "ms": 2096
+    },
+    "search": {
+     "jumlah": 4,
+     "sampul": 1,
+     "aneh": 0,
+     "contoh": [
+      "One Punch Man 087 (128) Spoilers &#038; RAW",
+      "More Anime &#038; Manga",
+      "Read Manga"
+     ],
+     "url": "https://ww7.readopm.com/chapter/one-punch-man-087-128-spoilers-raw/",
+     "ms": 1132,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Read One Punch Man Manga Online",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 970,
+     "url": "https://ww7.readopm.com/manga/one-punch-man-official/"
+    },
+    "bab": {
+     "jumlah": 189,
+     "nomorMax": 189,
+     "contoh": [
+      "Read",
+      "Read",
+      "Read"
+     ],
+     "ms": 174,
+     "url": "https://ww7.readopm.com/chapter/one-punch-man-official-chapter-1/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 380,
+     "ms": 1313
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.scythescans-com": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "scythescans.com",
+    "pindah": false,
+    "detik": 1.14,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 2445
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.webtoonscan-org": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "webtoonscan.org",
+    "pindah": false,
+    "detik": 1.15,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 18,
+     "sampul": 18,
+     "aneh": 0,
+     "contoh": [
+      "Taming My Step-Sister (Official)",
+      "My Unholy House Fairy (Uncensored)",
+      "My Dad’s Friend, Who I Thought Was a Gentleman Raw"
+     ],
+     "url": "https://webtoonscan.org/manhwa/taming-my-step-sister-official/",
+     "ms": 3664
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Sign in"
+     ],
+     "url": null,
+     "ms": 861,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Taming My Step-Sister (Official)",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 873,
+     "url": "https://webtoonscan.org/manhwa/taming-my-step-sister-official/"
+    },
+    "bab": {
+     "jumlah": 12,
+     "nomorMax": 30,
+     "contoh": [
+      "Chapter 30",
+      "Chapter 29",
+      "Chapter 28"
+     ],
+     "ms": 15,
+     "url": "https://webtoonscan.org/manhwa/taming-my-step-sister-official/chapter-19/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 27,
+     "ms": 938
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.en-thunderscans-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "en-thunderscans.com",
+    "pindah": false,
+    "detik": 1.49,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 23,
+     "sampul": 23,
+     "aneh": 0,
+     "contoh": [
+      "Rebirth: Monarch of the Dead",
+      "Demonic Emperor",
+      "TALES OF DEMONS AND GODS"
+     ],
+     "url": "https://en-thunderscans.com/comics/thrown-into-murim-with-an-instant-kill-skill/",
+     "ms": 2259
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Color 8.5 The Illegitimate Son Became a Monster Summoner 8.5 Ongoing"
+     ],
+     "url": "https://en-thunderscans.com/comics/the-illegitimate-son-became-a-monster-summoner/",
+     "ms": 1443,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Illegitimate Son Became a Monster Summoner",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 1328,
+     "url": "https://en-thunderscans.com/comics/the-illegitimate-son-became-a-monster-summoner/"
+    },
+    "bab": {
+     "jumlah": 13,
+     "nomorMax": 13,
+     "contoh": [
+      "Chapter 13 December 5, 2026",
+      "Chapter 12 November 29, 2026",
+      "Chapter 11 November 21, 2026"
+     ],
+     "ms": 100,
+     "url": "https://en-thunderscans.com/the-illegitimate-son-became-a-monster-summoner-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1551
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.webcomic-wanderinginn-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "webcomic.wanderinginn.com",
+    "pindah": false,
+    "detik": 1.35,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 5,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Page Reader",
+      "Scroll Reader",
+      "The Last Tide"
+     ],
+     "url": "https://webcomic.wanderinginn.com/chapter-1/",
+     "ms": 1512
+    },
+    "search": {
+     "jumlah": 4,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Page Reader",
+      "Scroll Reader",
+      "The Last Tide"
+     ],
+     "url": "https://webcomic.wanderinginn.com/chapter-1/",
+     "ms": 1218,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Last Tide",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1245,
+     "url": "https://webcomic.wanderinginn.com/the-last-tide/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 3,
+     "contoh": [
+      "Read The Last Tide: Chapter 3",
+      "The Last Tide: Chapter 1",
+      "The Last Tide: Chapter 2"
+     ],
+     "ms": 49,
+     "url": "https://webcomic.wanderinginn.com/chapter/the-last-tide-chapter-2/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1380
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.yakshacomics-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "yakshacomics.com",
+    "pindah": false,
+    "detik": 2.37,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "After Improperly Licking a Dog, I Became a Billionaire",
+      "Infinite Evolution Starting From Zero",
+      "Beast Tamer&#8217;s Revenge"
+     ],
+     "url": "https://yakshacomics.com/manga/after-improperly-licking-a-dog-i-became-a-billionaire/",
+     "ms": 2589
+    },
+    "search": {
+     "jumlah": 11,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Traveling Between Two Worlds: Before the College Entrance Examination, I Hoarded",
+      "Starting as a Grim Reaper, I Summon the Netherworld with a Wave of My Hand",
+      "The Mech Mechanic"
+     ],
+     "url": "https://yakshacomics.com/manga/traveling-between-two-worlds-before-the-college-entrance-examination-i-hoarded-ten-billion-worth-of-supplies/",
+     "ms": 2304,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Traveling Between Two Worlds: Before the College Entrance Examination, I Hoarded Ten Billion Worth of Supplies",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1488,
+     "url": "https://yakshacomics.com/manga/traveling-between-two-worlds-before-the-college-entrance-examination-i-hoarded-ten-billion-worth-of-supplies/"
+    },
+    "bab": {
+     "jumlah": 19,
+     "nomorMax": 19,
+     "contoh": [
+      "Chapter 19",
+      "Chapter 18",
+      "Chapter 17"
+     ],
+     "ms": 9,
+     "url": "https://yakshacomics.com/manga/traveling-between-two-worlds-before-the-college-entrance-examination-i-hoarded-ten-billion-worth-of-supplies/chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 6,
+     "ms": 1917
+    }
+   },
+   "galat": []
+  },
+  "es.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.89,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 63
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "fr.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.96,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 64
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.zinmanga-art": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "zinmanga.art",
+    "pindah": false,
+    "detik": 1.92,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+      "ArchmageCurriculum",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness"
+     ],
+     "url": "https://zinmanga.art/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome",
+     "ms": 2646
+    },
+    "search": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "The SS-Rank Freshman of the Super Magic Academy",
+      "How to Survive in a Ruined World as a Grade 4 Human",
+      "Whispers of a Scheming Demon"
+     ],
+     "url": "https://zinmanga.art/manga/the-ss-rank-freshman-of-the-super-magic-academy",
+     "ms": 1959,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The SS-Rank Freshman of the Super Magic Academy",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2231,
+     "url": "https://zinmanga.art/manga/the-ss-rank-freshman-of-the-super-magic-academy"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 942,
+     "contoh": [
+      "Chapter 11",
+      "Chapter 10",
+      "Chapter 7"
+     ],
+     "ms": 313,
+     "url": "https://zinmanga.art/manga/a-dragonslayer-s-peerless-regression/chapter-113"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 168,
+     "ms": 1849
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.sleepytranslations-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "sleepytranslations.com",
+    "pindah": false,
+    "detik": 2.82,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "Retired Villainess Transmigrates into a Cannon Fodder",
+      "Raised by Monster Royalty",
+      "After The Abyss Dragon Woke Up"
+     ],
+     "url": "https://sleepytranslations.com/series/retired-villainess-transmigrates-into-a-cannon-fodder/",
+     "ms": 6591
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Recruitment"
+     ],
+     "url": null,
+     "ms": 2275,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Retired Villainess Transmigrates into a Cannon Fodder",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2472,
+     "url": "https://sleepytranslations.com/series/retired-villainess-transmigrates-into-a-cannon-fodder/"
+    },
+    "bab": {
+     "jumlah": 20,
+     "nomorMax": 949,
+     "contoh": [
+      "Chapter 231",
+      "Chapter 230",
+      "Chapter 368"
+     ],
+     "ms": 212,
+     "url": "https://sleepytranslations.com/series/in-the-middle-of-the-night-in-the-dukes-residence/chapter-112/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 2583
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.01-komiku-asia": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "01.komiku.asia",
+    "pindah": false,
+    "detik": 1.02,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "Solo Leveling",
+      "Magic Emperor",
+      "Martial Peak"
+     ],
+     "url": "https://01.komiku.asia/manga/060624-solo-leveling",
+     "ms": 1098
+    },
+    "search": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "Global Job Change: Shadow Monarch, I’m Invincible, Do Whatever You Want",
+      "Kage no Jitsuryokusha ni Naritakute! Shichikage Retsuden",
+      "Kage No Jitsuryokusha Ni Naritakute"
+     ],
+     "url": "https://01.komiku.asia/manga/global-job-change-shadow-monarch-im-invincible-do-whatever-you-want",
+     "ms": 1096,
+     "kata": "shadow"
+    },
+    "detail": {
+     "judul": "Global Job Change: Shadow Monarch, I’m Invincible, Do Whatever You Want",
+     "penulis": "五月三工作室",
+     "status": "Manhua · Ongoing",
+     "genre": 3,
+     "ringkasan": "Lima ratus tahun yang lalu, permainan menyerbu realitas, membentuk kembali dunia dan mengantarkan era kebangkitan universal. Monster dan binatang buas berkeliaran bebas, sementara ruang bawah tanah, alam rahasia, dan jurang yang tak terhitung jumlahnya muncul. Di dalamnya terdapat peluang untuk mendapatkan kekuatan yang tak terbayangkan—tetapi juga untuk menghadapi keputusasaan yang tak terukur. H",
+     "sampul": true,
+     "ms": 865,
+     "url": "https://01.komiku.asia/manga/global-job-change-shadow-monarch-im-invincible-do-whatever-you-want"
+    },
+    "bab": {
+     "jumlah": 10,
+     "nomorMax": 9,
+     "contoh": [
+      "Chapter 9",
+      "Chapter 8",
+      "Chapter 7"
+     ],
+     "ms": 3,
+     "url": "https://01.komiku.asia/read/id/global-job-change-shadow-monarch-im-invincible-do-whatever-you-want/ch0-483059"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 4,
+     "ms": 706
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.zinmanga-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "zinmanga.net",
+    "pindah": false,
+    "detik": 1.96,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Tsumi no Ko wa Koori no Shishi no Itoshiki Hanayome",
+      "ArchmageCurriculum",
+      "Dinners with My Darling: How the Former Monster King Ate Her Way to Happiness"
+     ],
+     "url": "https://zinmanga.net/manga/tsumi-no-ko-wa-koori-no-shishi-no-itoshiki-hanayome",
+     "ms": 2721
+    },
+    "search": {
+     "jumlah": 20,
+     "sampul": 20,
+     "aneh": 0,
+     "contoh": [
+      "The SS-Rank Freshman of the Super Magic Academy",
+      "How to Survive in a Ruined World as a Grade 4 Human",
+      "Whispers of a Scheming Demon"
+     ],
+     "url": "https://zinmanga.net/manga/the-ss-rank-freshman-of-the-super-magic-academy",
+     "ms": 2390,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The SS-Rank Freshman of the Super Magic Academy",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2062,
+     "url": "https://zinmanga.net/manga/the-ss-rank-freshman-of-the-super-magic-academy"
+    },
+    "bab": {
+     "jumlah": 24,
+     "nomorMax": 942,
+     "contoh": [
+      "Chapter 11",
+      "Chapter 10",
+      "Chapter 7"
+     ],
+     "ms": 281,
+     "url": "https://zinmanga.net/manga/a-dragonslayer-s-peerless-regression/chapter-113"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 168,
+     "ms": 1661
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.01-apkomik-com": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "01.apkomik.com",
+    "pindah": false,
+    "detik": 0.91,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 2853
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.komikstation-org": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "komikstation.org",
+    "pindah": false,
+    "detik": 0.94,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 4,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Surprise Me!",
+      "Rekrut",
+      "Site Disclaimer"
+     ],
+     "url": null,
+     "ms": 1766
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.93,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 61
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.komikindo-click": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "komikindo.click",
+    "pindah": false,
+    "detik": 2.8,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 41,
+     "sampul": 41,
+     "aneh": 0,
+     "contoh": [
+      "Raise Diary Journal",
+      "A Dangerous Deal and The Girl",
+      "Kakak Iparku"
+     ],
+     "url": "https://komikindo.click/manga/dekamuchi-manimo-kakuzatou/",
+     "ms": 2668
+    },
+    "search": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "Raise Diary Journal",
+      "Aunt Husband (Arginine)",
+      "Wireless Onahole (Swehwangjorongie)"
+     ],
+     "url": "https://komikindo.click/manga/raise-diary-journal/",
+     "ms": 3456,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Raise Diary Journal",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1665,
+     "url": "https://komikindo.click/manga/raise-diary-journal/"
+    },
+    "bab": {
+     "jumlah": 54,
+     "nomorMax": 54,
+     "contoh": [
+      "Chapter 54 December 12, 2026",
+      "Chapter 53 December 11, 2026",
+      "Chapter 52 December 11, 2026"
+     ],
+     "ms": 180,
+     "url": "https://komikindo.click/raise-diary-journal-chapter-01/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1767
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.v6-luvyaa-co": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "v6.luvyaa.co",
+    "pindah": false,
+    "detik": 0.98,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 2941
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.narasininja-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "narasininja.net",
+    "pindah": false,
+    "detik": 1.77,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 48,
+     "sampul": 24,
+     "aneh": 0,
+     "contoh": [
+      "Undead Unluck",
+      "Arifureta Shokugyou de Sekai Saikyou",
+      "Infinite Level Up in Murim"
+     ],
+     "url": "https://narasininja.net/komik/undead-unluck",
+     "ms": 2930
+    },
+    "search": {
+     "jumlah": 48,
+     "sampul": 24,
+     "aneh": 0,
+     "contoh": [
+      "Undead Unluck",
+      "Arifureta Shokugyou de Sekai Saikyou",
+      "Infinite Level Up in Murim"
+     ],
+     "url": "https://narasininja.net/komik/undead-unluck",
+     "ms": 3246,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Undead Unluck",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1829,
+     "url": "https://narasininja.net/komik/undead-unluck"
+    },
+    "bab": {
+     "jumlah": 89,
+     "nomorMax": 89,
+     "contoh": [
+      "Chapter 1",
+      "Chapter 2",
+      "Chapter 3"
+     ],
+     "ms": 143,
+     "url": "https://narasininja.net/komik/undead-unluck/chapter-80/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 38,
+     "ms": 2110
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.rosyscans-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "rosyscans.com",
+    "pindah": false,
+    "detik": 1.55,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 25,
+     "sampul": 25,
+     "aneh": 0,
+     "contoh": [
+      "Cry, or Better Yet, Beg",
+      "Serena",
+      "The Remarried Empress"
+     ],
+     "url": "https://rosyscans.com/manga/as-the-heart-leads/",
+     "ms": 2770
+    },
+    "search": {
+     "jumlah": 14,
+     "sampul": 14,
+     "aneh": 0,
+     "contoh": [
+      "The Remarried Empress",
+      "Cry, or Better Yet, Beg",
+      "Accidental Love"
+     ],
+     "url": "https://rosyscans.com/manga/the-remarried-empress/",
+     "ms": 2534,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Remarried Empress",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1613,
+     "url": "https://rosyscans.com/manga/the-remarried-empress/"
+    },
+    "bab": {
+     "jumlah": 249,
+     "nomorMax": 253,
+     "contoh": [
+      "Chapter 253 December 5, 2026",
+      "Chapter 252 December 2, 2026",
+      "Chapter 251 November 20, 2026"
+     ],
+     "ms": 258,
+     "url": "https://rosyscans.com/the-remarried-empress-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 1,
+     "ms": 1539
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.sasangeyou-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "sasangeyou.net",
+    "pindah": false,
+    "detik": 1.45,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 31,
+     "sampul": 30,
+     "aneh": 0,
+     "contoh": [
+      "Tane no Nai Hachi (Original) Bahasa Indonesia",
+      "Haha to Musuko no Kazoku Seikatsu (Original) Bahasa Indonesia",
+      "Saimin Seishidou (Original) Bahasa Indonesia"
+     ],
+     "url": "https://sasangeyou.net/manga/shikatanaku-kaa-chan-to-sex-shimasu-original-bahasa-indonesia/",
+     "ms": 2761
+    },
+    "search": {
+     "jumlah": 11,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "Tane no Nai Hachi (Original) Bahasa Indonesia",
+      "Haha to Musuko no Kazoku Seikatsu (Original) Bahasa Indonesia",
+      "3-sai kara no Oshikko Sensei (Original) Bahasa Indonesia"
+     ],
+     "url": "https://sasangeyou.net/manga/tane-no-nai-hachi-original-bahasa-indonesia/",
+     "ms": 2516,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Tane no Nai Hachi (Original) Bahasa Indonesia",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1342,
+     "url": "https://sasangeyou.net/manga/tane-no-nai-hachi-original-bahasa-indonesia/"
+    },
+    "bab": {
+     "jumlah": 5,
+     "nomorMax": 7,
+     "contoh": [
+      "Chapter Batch 07/05/2025",
+      "Chapter 4 - END 10/16/2021",
+      "Chapter 3 10/12/2021"
+     ],
+     "ms": 239,
+     "url": "https://sasangeyou.net/tane-no-nai-hachi-original-chapter-1-bahasa-indonesia/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 3,
+     "ms": 1509
+    }
+   },
+   "galat": []
+  },
+  "ja.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 1.36,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 99
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "ko.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.94,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 65
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.02-ngomik-cc": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "02.ngomik.cc",
+    "pindah": false,
+    "detik": 2.95,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 22,
+     "sampul": 22,
+     "aneh": 0,
+     "contoh": [
+      "Magic Emperor",
+      "Nano Machine",
+      "Eleceed"
+     ],
+     "url": "https://02.ngomik.cc/manga/magic-emperor/",
+     "ms": 4440
+    },
+    "search": {
+     "jumlah": 9,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "The Heavenly Demon Destroys the Tower",
+      "The Third Generation Of Chaebols That Dominate",
+      "Magic Emperor"
+     ],
+     "url": "https://02.ngomik.cc/manga/the-heavenly-demon-destroys-the-tower/",
+     "ms": 2275,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Heavenly Demon Destroys the Tower",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 1638,
+     "url": "https://02.ngomik.cc/manga/the-heavenly-demon-destroys-the-tower/"
+    },
+    "bab": {
+     "jumlah": 22,
+     "nomorMax": 21,
+     "contoh": [
+      "Chapter 21 Desember 6, 2026",
+      "Chapter 20 Desember 5, 2026",
+      "Chapter 19 Desember 5, 2026"
+     ],
+     "ms": 77,
+     "url": "https://02.ngomik.cc/the-heavenly-demon-destroys-the-tower-chapter-00/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 2,
+     "ms": 2363
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.m1-manhwalist-my-id": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "m1.manhwalist.my.id",
+    "pindah": false,
+    "detik": 1.95,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 30,
+     "sampul": 30,
+     "aneh": 0,
+     "contoh": [
+      "Lookism",
+      "Killer Peter",
+      "The Bully In Charge"
+     ],
+     "url": "https://m1.manhwalist.my.id/manga/lookism/",
+     "ms": 5621
+    },
+    "search": {
+     "jumlah": 3,
+     "sampul": 3,
+     "aneh": 0,
+     "contoh": [
+      "One Piece",
+      "Onee-san-ha no Ore ga Naze Chicchai Kimi wo Suki ni Natta no ka?",
+      "The Squirrel Will Raise the Baby Tiger"
+     ],
+     "url": "https://m1.manhwalist.my.id/manga/one-piece/",
+     "ms": 2669,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "One Piece",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 4023,
+     "url": "https://m1.manhwalist.my.id/manga/one-piece/"
+    },
+    "bab": {
+     "jumlah": 1220,
+     "nomorMax": 1201,
+     "contoh": [
+      "Chapter 1201 December 3, 2026",
+      "Chapter 1200 November 27, 2026",
+      "Chapter 1199 August 31, 2023"
+     ],
+     "ms": 529,
+     "url": "https://m1.manhwalist.my.id/one-piece-chapter-1/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 2,
+     "ms": 1774
+    }
+   },
+   "galat": []
+  },
+  "pt.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.87,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 71
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.noromax02-my-id": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "noromax02.my.id",
+    "pindah": false,
+    "detik": 2.94,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 1,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Surprise Me!"
+     ],
+     "url": null,
+     "ms": 5216
+    },
+    "search": {
+     "jumlah": 9,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Surprise Me!",
+      "All Hail the Sect Leader Bahasa Indonesia",
+      "Scoring the Sacred Body of the Ancients from the Get-go Bahasa Indonesia"
+     ],
+     "url": "https://noromax02.my.id/manga/all-hail-the-sect-leader-bahasa-indonesia/",
+     "ms": 4754,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "All Hail the Sect Leader Bahasa Indonesia",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 3591,
+     "url": "https://noromax02.my.id/manga/all-hail-the-sect-leader-bahasa-indonesia/"
+    },
+    "bab": {
+     "jumlah": 590,
+     "nomorMax": 576,
+     "contoh": [
+      "Chapter 576🔒 December 7, 2026",
+      "Chapter 575 December 7, 2026",
+      "Chapter 574 November 30, 2026"
+     ],
+     "ms": 175,
+     "url": "https://noromax02.my.id/all-hail-the-sect-leader-chapter-01-bahasa-indonesia/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 42,
+     "ms": 3232
+    }
+   },
+   "galat": []
+  },
+  "ru.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.94,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 124
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "vi.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 1.05,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 66
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "zh.kouhi.mangadex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mangadex.org",
+    "pindah": false,
+    "detik": 0.99,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "Unexpected end of JSON input",
+     "ms": 41
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: Unexpected end of JSON input",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.webtoons": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "m.webtoons.com",
+    "pindah": true,
+    "detik": 4.62,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 4175
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.blume-verse-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "blume-verse.com",
+    "pindah": false,
+    "detik": 1.48,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Buy Points",
+      "Log In",
+      "Kiss the Ground"
+     ],
+     "url": "https://blume-verse.com/buy-points/",
+     "ms": 1671
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "Binding the Noble One",
+      "Grandpa, When Are You Going to Die?",
+      "How to Protect the Loan Shark"
+     ],
+     "url": "https://blume-verse.com/series/binding-the-noble-one/",
+     "ms": 1976,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Binding the Noble One",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 1159,
+     "url": "https://blume-verse.com/series/binding-the-noble-one/"
+    },
+    "bab": {
+     "jumlah": 207,
+     "nomorMax": 207,
+     "contoh": [
+      "Ch. 207 Binding the Noble One 207 July 28, 2026",
+      "Ch. 206 Binding the Noble One 206 July 28, 2026",
+      "Ch. 205 Binding the Noble One 205 July 28, 2026"
+     ],
+     "ms": 76,
+     "url": "https://blume-verse.com/binding-the-noble-one-1/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 11121,
+     "ms": 1437
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.eternalune-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "eternalune.com",
+    "pindah": false,
+    "detik": 1.22,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 18,
+     "sampul": 18,
+     "aneh": 0,
+     "contoh": [
+      "The Whipping Maid of House Calley",
+      "Don&#8217;t Keep a Dog in the Garden",
+      "Winter Bud"
+     ],
+     "url": "https://eternalune.com/novel/the-whipping-maid-of-house-calley/",
+     "ms": 4255
+    },
+    "search": {
+     "jumlah": 3,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "NOVELS",
+      "Coin",
+      "Read more →"
+     ],
+     "url": "https://eternalune.com/all-novels/",
+     "ms": 1715,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "All Novels",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1398,
+     "url": "https://eternalune.com/all-novels/"
+    },
+    "bab": {
+     "jumlah": 16,
+     "nomorMax": 148,
+     "contoh": [
+      "Chapter 20",
+      "Chapter 19",
+      "Chapter 80"
+     ],
+     "ms": 390,
+     "url": "https://eternalune.com/novel/swan-grave/chapter-52/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 9571,
+     "ms": 1542
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.knoxt-space": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "knoxt.space",
+    "pindah": false,
+    "detik": 0.69,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 2443
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.duskblossoms-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "duskblossoms.com",
+    "pindah": false,
+    "detik": 1.55,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 18,
+     "sampul": 18,
+     "aneh": 0,
+     "contoh": [
+      "Though I Try to End This Love with Death",
+      "Somehow, I Ended Up with an Ex-Husband",
+      "At the End of Running Away, I Found You"
+     ],
+     "url": "https://duskblossoms.com/novel/though-i-try-to-end-this-love-with-death/",
+     "ms": 4793
+    },
+    "search": {
+     "jumlah": 14,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "R19",
+      "Latest Public Releases",
+      "Buy Blooms"
+     ],
+     "url": "https://duskblossoms.com/novel/the-monster-grand-dukes-beloved-wife/",
+     "ms": 2113,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Monster Grand Duke’s Beloved Wife",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1505,
+     "url": "https://duskblossoms.com/novel/the-monster-grand-dukes-beloved-wife/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 214
+    }
+   },
+   "galat": [
+    "bab: kosong"
+   ]
+  },
+  "en.kouhi.kakushitranslations-wordpress-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "kakushitranslations.wordpress.com",
+    "pindah": false,
+    "detik": 1.22,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 5,
+     "aneh": 0,
+     "contoh": [
+      "Kuromaku – Vol 01 Chapter 8",
+      "Kuromaku &#8211; Vol 01 Chapter 7",
+      "Kuromaku – Vol 01 Chapter 6"
+     ],
+     "url": "https://kakushitranslations.wordpress.com/2023/03/09/kuromaku-vol-01-chapter-8/",
+     "ms": 2031
+    },
+    "search": {
+     "jumlah": 5,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Volume 01 &#8211; Chapter 08",
+      "Volume 01 &#8211; Chapter 06",
+      "Volume 01 &#8211; Chapter 02"
+     ],
+     "url": "https://kakushitranslations.wordpress.com/ongoing-projects/monogatari-no-kuromaku-ni-tensei-shite/volume-01-chapter-08/",
+     "ms": 1239,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Volume 01 &#8211; Chapter 08",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1757,
+     "url": "https://kakushitranslations.wordpress.com/ongoing-projects/monogatari-no-kuromaku-ni-tensei-shite/volume-01-chapter-08/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 8,
+     "contoh": [
+      "Chapter 08",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 570,
+     "url": "https://kakushitranslations.wordpress.com/ongoing-projects/monogatari-no-kuromaku-ni-tensei-shite/volume-01-chapter-08/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3543
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.hyacinthbloom-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "hyacinthbloom.com",
+    "pindah": false,
+    "detik": 1.46,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Poisonous Peasant ‘Concubine’",
+      "Web Novel",
+      "My Soft Rice Cake"
+     ],
+     "url": "https://hyacinthbloom.com/series/poisonous-peasant-concubine/",
+     "ms": 2499
+    },
+    "search": {
+     "jumlah": 6,
+     "sampul": 5,
+     "aneh": 0,
+     "contoh": [
+      "One-Room Dictator",
+      "Sugar Boy",
+      "Today&#8217;s Chicken Mukbang W"
+     ],
+     "url": "https://hyacinthbloom.com/series/one-room-dictator/",
+     "ms": 2032,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "One-Room Dictator",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1417,
+     "url": "https://hyacinthbloom.com/series/one-room-dictator/"
+    },
+    "bab": {
+     "jumlah": 105,
+     "nomorMax": 105,
+     "contoh": [
+      "Ch. 105 One-Room Dictator 105 July 18, 2025",
+      "Ch. 104 One-Room Dictator 104 July 18, 2025",
+      "Ch. 103 One-Room Dictator 103 July 18, 2025"
+     ],
+     "ms": 48,
+     "url": "https://hyacinthbloom.com/one-room-dictator/one-room-dictator-1/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 12061,
+     "ms": 5252
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.hiraethtranslation-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "hiraethtranslation.com",
+    "pindah": false,
+    "detik": 2.23,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 38,
+     "sampul": 38,
+     "aneh": 0,
+     "contoh": [
+      "I&#8217;m in Love with the Gorilla Sitting Next to Me",
+      "Kissing My Student, It&#8217;s Over if We&#8217;re Caught",
+      "The Delinquent Shimizu-san Sitting Next to Me Has Dyed Her Hair Black"
+     ],
+     "url": "https://hiraethtranslation.com/novel/im-in-love-with-the-gorilla-sitting-next-to-me/",
+     "ms": 7411
+    },
+    "search": {
+     "jumlah": 8,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Light Novel",
+      "Web Novel JP",
+      "Web Novel KR"
+     ],
+     "url": "https://hiraethtranslation.com/cdn-cgi/l/email-protection#d8b0b1aab9bdacb0acb498bfb5b9b1b4f6bbb7b5",
+     "ms": 2364,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "I&#8217;m in Love with the Gorilla Sitting Next to Me",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 3191,
+     "url": "https://hiraethtranslation.com/novel/im-in-love-with-the-gorilla-sitting-next-to-me/"
+    },
+    "bab": {
+     "jumlah": 55,
+     "nomorMax": 1,
+     "contoh": [
+      "Volume 1 SS 1 - Epilogue of the Epilogue",
+      "Volume 1 Epilogue",
+      "Volume 1 Chapter 6.16 - Secrets are meant to be revealed"
+     ],
+     "ms": 119,
+     "url": "https://hiraethtranslation.com/novel/im-in-love-with-the-gorilla-sitting-next-to-me/volume-1-chapter-0-0/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 11,
+     "ms": 1419
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.impatientmtlreader533234643-wordpress-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "impatientmtlreader533234643.wordpress.com",
+    "pindah": false,
+    "detik": 1.38,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 15,
+     "sampul": 9,
+     "aneh": 0,
+     "contoh": [
+      "Omiai Shitakunakattanode, Muri Nandai na Jouken wo Tsuketara Doukyuusei ga Kita ",
+      "Mawaru Gakuen to, Senpai to Boku: Simple Life",
+      "Tanin wo Yosetsukenai Buaisouna Joshi ni Sekkyou shitara, Mechakucha Natsukareta"
+     ],
+     "url": "https://impatientmtlreader533234643.wordpress.com/current-projects/fiancee/",
+     "ms": 1795
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "V4 &#8211; Episode 15 &#8211; I missed one episode. Tehepero.",
+      "Episode 2 &#8211; A Girl Who Can&#8217;t be Left Alone",
+      "V5 &#8211; Episode 16 &#8211; Shopping with Fiancee"
+     ],
+     "url": "https://impatientmtlreader533234643.wordpress.com/2021/11/12/fiancee-v4-ep-15/",
+     "ms": 1330,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "V4 &#8211; Episode 15 &#8211; I missed one episode. Tehepero.",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1909,
+     "url": "https://impatientmtlreader533234643.wordpress.com/2021/11/12/fiancee-v4-ep-15/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 596
+    }
+   },
+   "galat": [
+    "bab: kosong"
+   ]
+  },
+  "en.kouhi.lovelyblossoms-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "lovelyblossoms.com",
+    "pindah": false,
+    "detik": 1.63,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "The Prince is a Cat?! [Transmigration]",
+      "The Useless Beauty Who Went Viral Across the Stars",
+      "The World-Destroying Demon Lord is Pregnant with My Child"
+     ],
+     "url": "https://lovelyblossoms.com/manga/the-prince-is-a-cat-transmigration/",
+     "ms": 1490
+    },
+    "search": {
+     "jumlah": 8,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Buy Hearts ♡",
+      "Casino sur mobile : les critères pour choisir une expérience fiable",
+      "Paiements et retraits au casino Asino : les points à vérifier"
+     ],
+     "url": "https://lovelyblossoms.com/buy-hearts-2/",
+     "ms": 2289,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1087,
+     "url": "https://lovelyblossoms.com/buy-hearts-2/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 145
+    }
+   },
+   "galat": [
+    "detail: judul kosong",
+    "bab: kosong"
+   ]
+  },
+  "en.kouhi.mizupanshoko-wordpress-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "mizupanshoko.wordpress.com",
+    "pindah": false,
+    "detik": 1.2,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Former Yang Guifei Chapter 2: How the Engagement Came to Be",
+      "Former Yang Guifei Chapter 1: Past Life Memories",
+      "Shisha Sosei Chapter 39: Victory Party"
+     ],
+     "url": "https://mizupanshoko.wordpress.com/2022/01/26/former-yang-guifei-chapter-2-how-the-engagement-came-to-be/",
+     "ms": 1199
+    },
+    "search": {
+     "jumlah": 6,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Shisha Sosei Chapter 39: Victory Party",
+      "Shisha Sosei Chapter 36: Transformation",
+      "Shisha Sosei Chapter 33: Doba"
+     ],
+     "url": "https://mizupanshoko.wordpress.com/2022/01/23/shisha-sosei-chapter-39-victory-party/",
+     "ms": 1234,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Shisha Sosei Chapter 39: Victory Party",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1698,
+     "url": "https://mizupanshoko.wordpress.com/2022/01/23/shisha-sosei-chapter-39-victory-party/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 23,
+     "contoh": [
+      "January 23, 2022January 26, 2022",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 358,
+     "url": "https://mizupanshoko.wordpress.com/2022/01/23/shisha-sosei-chapter-39-victory-party/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3001
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.maehwasup-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "maehwasup.com",
+    "pindah": false,
+    "detik": 1.39,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Chapter 2006",
+      "Special Spinoff. Chapter 100",
+      "Chapter 2005"
+     ],
+     "url": "https://maehwasup.com/2026/12/11/chapter-2006/",
+     "ms": 1131
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Side Story: Someone’s Story",
+      "Side Story. “Someone’s Story.” Part IV",
+      "Special Spinoff. Chapter 11"
+     ],
+     "url": "https://maehwasup.com/side-story-someones-story/",
+     "ms": 1079,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Return of the Mount Hua",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1577,
+     "url": "https://maehwasup.com/2026/04/26/special-spinoff-chapter-11/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 26.4,
+     "contoh": [
+      "26.4.2026",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 148,
+     "url": "https://maehwasup.com/2026/04/26/special-spinoff-chapter-11/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3033
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.novel-short-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "novel-short.com",
+    "pindah": false,
+    "detik": 1.32,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "The Alpha Ordered My Pups Gone, I Came Back With Three",
+      "They Planned My Death, The Lucan King Claimed Me",
+      "They Loved Me Only After I Died at Christmas"
+     ],
+     "url": "https://novel-short.com/novel/the-alpha-ordered-my-pups-gone-i-came-back-with-three/",
+     "ms": 1467
+    },
+    "search": {
+     "jumlah": 38,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Action",
+      "Adventure",
+      "Boys"
+     ],
+     "url": "https://novel-short.com/user-settings/",
+     "ms": 1434,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Alpha Ordered My Pups Gone, I Came Back With Three",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1171,
+     "url": "https://novel-short.com/novel/the-alpha-ordered-my-pups-gone-i-came-back-with-three/"
+    },
+    "bab": {
+     "jumlah": 12,
+     "nomorMax": 100,
+     "contoh": [
+      "Chapter (14)",
+      "Chapter (13)",
+      "Chapter (14)"
+     ],
+     "ms": 214,
+     "url": "https://novel-short.com/novel/luna-untouchable-after-divorcing-the-alpha/chapter-99/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 10550,
+     "ms": 1396
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.lullobox-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "lullobox.com",
+    "pindah": false,
+    "detik": 1.73,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 12,
+     "sampul": 12,
+     "aneh": 0,
+     "contoh": [
+      "The Villain Has Gone Mad For Me (Completed Main Story)",
+      "The Youngest Daughter of the Swordsmanship Family Turned Great Mage (32 Chapters",
+      "A Different Husband Every Night (Completed Main Story)"
+     ],
+     "url": "https://lullobox.com/manga/the-villain-has-gone-mad-for-me/",
+     "ms": 1907
+    },
+    "search": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "COINS STORE",
+      "TALK TO ME",
+      "Genres"
+     ],
+     "url": "https://lullobox.com/cookies-bank/",
+     "ms": 2349,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Coins Store",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2548,
+     "url": "https://lullobox.com/cookies-bank/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 218
+    }
+   },
+   "galat": [
+    "bab: kosong"
+   ]
+  },
+  "en.kouhi.nyx-translation-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "nyx-translation.com",
+    "pindah": false,
+    "detik": 1.46,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "I Got A Cheat Ability In A Different World, And Become Extraordinary Even In The",
+      "I Got A Cheat Ability In A Different World, And Become Extraordinary Even In The",
+      "Striving For The Luxury Liner &#8211; Vol 25 Chapter 12"
+     ],
+     "url": "https://nyx-translation.com/2026/06/24/i-got-a-cheat-ability-in-a-different-world-and-become-extraordinary-even-in-the-real-world-vol-20-chapter-1-part-3/",
+     "ms": 1543
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Will I End Up As A Hero Or As a Demon King &#8211; Chapter 283",
+      "Will I End Up As A Hero Or As a Demon King &#8211; Chapter 270",
+      "Will I End Up As A Hero Or As a Demon King &#8211; Chapter 244"
+     ],
+     "url": "https://nyx-translation.com/2025/10/19/will-i-end-up-as-a-hero-or-as-a-demon-king-chapter-283/",
+     "ms": 1257,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Will I End Up As A Hero Or As a Demon King &#8211; Chapter 283",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1588,
+     "url": "https://nyx-translation.com/2025/10/19/will-i-end-up-as-a-hero-or-as-a-demon-king-chapter-283/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 19,
+     "contoh": [
+      "October 19, 2025October 19, 2025",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 432,
+     "url": "https://nyx-translation.com/2025/10/19/will-i-end-up-as-a-hero-or-as-a-demon-king-chapter-283/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3295
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.eatapplepies-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "eatapplepies.com",
+    "pindah": false,
+    "detik": 3.28,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "TWSB &#8211; Chapter 311: Transcending Heart (10)",
+      "Trash of the Count’s Family Part 2 Chapter 447: &#8230;I can take everything? (1",
+      "Trash of the Count’s Family Part 2 Chapter 446: &#8230;I can take everything? (9"
+     ],
+     "url": "https://eatapplepies.com/twsb-311/",
+     "ms": 3386
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 9,
+     "aneh": 0,
+     "contoh": [
+      "Trash of the Count’s Family Part 2 Chapter 375: One Sword (6)",
+      "Trash of the Count’s Family Part 2 Chapter 373: One Sword (4)",
+      "Trash of the Count’s Family Part 2 Chapter 372: One Sword (3)"
+     ],
+     "url": "https://eatapplepies.com/tcf2-375/",
+     "ms": 4270,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "EAP",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 3122,
+     "url": "https://eatapplepies.com/tcf2-375/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 159
+    }
+   },
+   "galat": [
+    "bab: kosong"
+   ]
+  },
+  "en.kouhi.noicetranslations-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "noicetranslations.com",
+    "pindah": false,
+    "detik": 1.32,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 16,
+     "sampul": 16,
+     "aneh": 0,
+     "contoh": [
+      "After I Cut Ties, My Family Regretted It",
+      "My Bride Told Me to Keep My Hands Off Her, but Now the Emperor Wants Me to Marry",
+      "I Just Wanted to Be a Spoiled Heir, but My Whole Sect Went Bride-Hunting for Me"
+     ],
+     "url": "https://noicetranslations.com/manga/after-i-cut-ties-my-family-regretted-it/",
+     "ms": 1473
+    },
+    "search": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Buy Coins",
+      "After I Cut Ties, My Family Regretted It",
+      "My Bride Told Me to Keep My Hands Off Her, but Now the Emperor Wants Me to Marry"
+     ],
+     "url": "https://noicetranslations.com/manga/after-i-cut-ties-my-family-regretted-it/",
+     "ms": 1170,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "After I Cut Ties, My Family Regretted It",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1359,
+     "url": "https://noicetranslations.com/manga/after-i-cut-ties-my-family-regretted-it/"
+    },
+    "bab": {
+     "jumlah": 1,
+     "nomorMax": 1,
+     "contoh": [
+      "Read First"
+     ],
+     "ms": 376,
+     "url": "https://noicetranslations.com/manga/after-i-cut-ties-my-family-regretted-it/chapter-1/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 8448,
+     "ms": 2137
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.primodialtranslation-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "primodialtranslation.com",
+    "pindah": false,
+    "detik": 1.37,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Account",
+      "Buy Coins",
+      "DLC"
+     ],
+     "url": "https://primodialtranslation.com/series/dlc/",
+     "ms": 1640
+    },
+    "search": {
+     "jumlah": 11,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Account",
+      "Buy Coins",
+      "The Regressed Extra Becomes a Genius"
+     ],
+     "url": "https://primodialtranslation.com/series/the-regressed-extra-becomes-a-genius/",
+     "ms": 1394,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "The Regressed Extra Becomes a Genius",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 2775,
+     "url": "https://primodialtranslation.com/series/the-regressed-extra-becomes-a-genius/"
+    },
+    "bab": {
+     "jumlah": 553,
+     "nomorMax": 553,
+     "contoh": [
+      "Ch. 553 (END) The Regressed Extra Becomes a Genius Chapter 553 Side Story (END) ",
+      "Ch. 552 The Regressed Extra Becomes a Genius Chapter 552 Side Story June 21, 202",
+      "Ch. 551 The Regressed Extra Becomes a Genius Chapter 551 Side Story June 21, 202"
+     ],
+     "ms": 240,
+     "url": "https://primodialtranslation.com/the-regressed-extra-becomes-a-genius-chapter-1/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 13002,
+     "ms": 2842
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.ossantl-my-id": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "ossantl.my.id",
+    "pindah": false,
+    "detik": 2.94,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Membership Status",
+      "I Got My Cheat Skill by Acting My Way into a Horror Protagonist Role",
+      "“I… Don’t Want to Work Anymore” I Quit Being an Adventurer."
+     ],
+     "url": "https://ossantl.my.id/series/i-got-my-cheat-skill-by-acting-my-way-into-a-horror-protagonist-role/",
+     "ms": 2450
+    },
+    "search": {
+     "jumlah": 7,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Membership Status",
+      "Arafoo Kenja no Isekai Seikatsu Nikki",
+      "Seijo wa Tokkuni Shokan sa Rete iru. Nihon ni"
+     ],
+     "url": "https://ossantl.my.id/series/arafoo-kenja-no-isekai-seikatsu-nikki/",
+     "ms": 2177,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Arafoo Kenja no Isekai Seikatsu Nikki",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 2055,
+     "url": "https://ossantl.my.id/series/arafoo-kenja-no-isekai-seikatsu-nikki/"
+    },
+    "bab": {
+     "jumlah": 240,
+     "nomorMax": 286,
+     "contoh": [
+      "Ch. 286 Each One's End November 14, 2026",
+      "Ch. 285 Exorcist, Uses the Talisman He Received November 14, 2026",
+      "Ch. 284 Genza, This Time It's a Serious Match November 14, 2026"
+     ],
+     "ms": 85,
+     "url": "https://ossantl.my.id/arafoo-kenja-no-isekai-seikatsu-nikki/ossan-chapter-47/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 39906,
+     "ms": 1463
+    }
+   },
+   "galat": []
+  },
+  "en.kouhi.royalroad": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "royalroad.com",
+    "pindah": false,
+    "detik": 0.88,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 954
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.scribblehub": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "scribblehub.com",
+    "pindah": false,
+    "detik": 1.05,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 890
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "id.kouhi.wbnovel-com": {
+   "domain": {
+    "kode": "500",
+    "kelas": "server-error",
+    "hostAkhir": "wbnovel.com",
+    "pindah": false,
+    "detik": 1.88,
+    "galat": null
+   },
+   "tahap": null,
+   "galat": null
+  },
+  "en.kouhi.gutendex": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "gutendex.com",
+    "pindah": false,
+    "detik": 1.07,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "galat": "plugin[nama] is not a function",
+     "ms": 0
+    },
+    "search": {
+     "jumlah": 2,
+     "sampul": 2,
+     "aneh": 0,
+     "contoh": [
+      "Festival plays : $b one-act pieces for New Year's day, St. Valentine's day, East",
+      "The Nest, The White Pagoda, The Suicide, A Forsaken Temple, Miss Jones and the M"
+     ],
+     "url": "https://gutendex.com/books/74498",
+     "ms": 741,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Festival plays : $b one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and a chil",
+     "penulis": "Merington, Marguerite",
+     "status": "Lengkap",
+     "genre": 3,
+     "ringkasan": "\"Festival Plays: One-Act Pieces for New Year's Day, St. Valentine's Day, Easter, All Hallow'e'en, Christmas, and a Child's Birthday\" by Marguerite Merington is a collection of one-act plays written in the early 20th century. This compilation focuses on various holidays, offering a creative and theatrical exploration of themes associated with celebration and festivity. Each play appears designed to",
+     "sampul": true,
+     "ms": 1054,
+     "url": "https://gutendex.com/books/74498"
+    },
+    "bab": {
+     "jumlah": 1,
+     "nomorMax": 1,
+     "contoh": [
+      "Full Text · Festival plays : $b one-act pieces for New Year's day, St. Valentine"
+     ],
+     "ms": 0,
+     "url": "https://www.gutenberg.org/ebooks/74498.html.images"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 273475,
+     "ms": 3090
+    }
+   },
+   "galat": [
+    "popular: plugin[nama] is not a function"
+   ]
+  },
+  "en.kouhi.ao3": {
+   "domain": {
+    "kode": "000",
+    "kelas": "tls",
+    "hostAkhir": "archiveofourown.org",
+    "pindah": false,
+    "detik": 0.47,
+    "galat": "curl: (35) TLS connect error: error:0A000438:SSL routines::tlsv1 alert internal error"
+   },
+   "tahap": null,
+   "galat": null
+  },
+  "en.kouhi.rinkagetranslation-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "rinkagetranslation.com",
+    "pindah": false,
+    "detik": 1.26,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Yuusha Party no Kawaii Ko ga ita no de, Kokuhaku Shite Mita (WN) Chapter 225",
+      "Yuusha Party no Kawaii Ko ga ita no de, Kokuhaku Shite Mita (WN) Chapter 224",
+      "Yuusha Party no Kawaii Ko ga ita no de, Kokuhaku Shite Mita (WN) Chapter 223"
+     ],
+     "url": "https://rinkagetranslation.com/2026/12/06/yuusha-party-no-kawaii-ko-ga-ita-no-de-kokuhaku-shite-mita-wn-chapter-225/",
+     "ms": 1709
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Yuusha Party no Kawaii Ko ga ita no de, Kokuhaku Shite Mita (WN) Chapter 215",
+      "Yuusha Party no Kawaii Ko ga ita no de, Kokuhaku Shite Mita (WN) Chapter 94",
+      "Netooku Otoko no Tanoshii Isekai Boueki (WN) Chapter 59"
+     ],
+     "url": "https://rinkagetranslation.com/2026/08/31/yuusha-party-no-kawaii-ko-ga-ita-no-de-kokuhaku-shite-mita-wn-chapter-215/",
+     "ms": 1394,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "RinkageTranslation",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1591,
+     "url": "https://rinkagetranslation.com/2026/08/31/yuusha-party-no-kawaii-ko-ga-ita-no-de-kokuhaku-shite-mita-wn-chapter-215/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 31,
+     "contoh": [
+      "August 31, 2026September 10, 2026",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 389,
+     "url": "https://rinkagetranslation.com/2026/08/31/yuusha-party-no-kawaii-ko-ga-ita-no-de-kokuhaku-shite-mita-wn-chapter-215/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3166
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.taxingcorn117stranslations-wordpress-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "taxingcorn117stranslations.wordpress.com",
+    "pindah": false,
+    "detik": 1.29,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "In This World of Beasts, I Am The Biggest BOSS! Chapter 118",
+      "In This World of Beasts, I Am The Biggest BOSS! Chapter 117",
+      "In This World of Beasts, I Am The Biggest BOSS! Chapter 116"
+     ],
+     "url": "https://taxingcorn117stranslations.wordpress.com/2022/12/31/in-this-world-of-beasts-i-am-the-biggest-boss-chapter-118/",
+     "ms": 1820
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "My Mom is my Guardian Deity Chapter 9",
+      "Leveling Up From Rank F Chapter 6",
+      "Leveling Up From Rank F Chapter 3"
+     ],
+     "url": "https://taxingcorn117stranslations.wordpress.com/2022/05/01/my-mom-is-my-guardian-deity-chapter-9/",
+     "ms": 1575,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "My Mom is my Guardian Deity Chapter 9",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1679,
+     "url": "https://taxingcorn117stranslations.wordpress.com/2022/05/01/my-mom-is-my-guardian-deity-chapter-9/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 3,
+     "contoh": [
+      "May 1, 2022April 3, 2022",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 169,
+     "url": "https://taxingcorn117stranslations.wordpress.com/2022/05/01/my-mom-is-my-guardian-deity-chapter-9/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3047
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.isogashiineeto-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "isogashiineeto.com",
+    "pindah": false,
+    "detik": 1.43,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 10,
+     "aneh": 0,
+     "contoh": [
+      "NEET Hello Work 8: Chapter 8",
+      "NEET Hello Work 8: Chapter 7",
+      "NEET Hello Work 8: Chapter 6"
+     ],
+     "url": "https://isogashiineeto.com/2021/09/09/neet-hello-work-8-chapter-8/",
+     "ms": 1973
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 1,
+     "aneh": 0,
+     "contoh": [
+      "NEET Hello Work 7: Chapter 6",
+      "NEET Hello Work 8: Chapter 7",
+      "NEET Hello Work 8: Chapter 6"
+     ],
+     "url": "https://isogashiineeto.com/2019/05/19/neet-hello-work-7-chapter-6/",
+     "ms": 1670,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "NEET Hello Work 7: Chapter 6",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1702,
+     "url": "https://isogashiineeto.com/2019/05/19/neet-hello-work-7-chapter-6/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 19,
+     "contoh": [
+      "May 19, 2019",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 228,
+     "url": "https://isogashiineeto.com/2019/05/19/neet-hello-work-7-chapter-6/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 2956
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "en.kouhi.ynvermoon-wordpress-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "ynvermoon.wordpress.com",
+    "pindah": false,
+    "detik": 1.37,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 9,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Chapter 1 Part 5",
+      "Chapter 1 Part 4",
+      "Chapter 1 Part 3"
+     ],
+     "url": "https://ynvermoon.wordpress.com/2021/06/25/chapter-1-part-5/",
+     "ms": 1766
+    },
+    "search": {
+     "jumlah": 9,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Chapter 1 Part 5",
+      "Yandere Imouto ni Aisaresugite Kozukuri Kankin Seikatsu &#8211; Prologue",
+      "Sore, Itadakimasu &#8211; C7"
+     ],
+     "url": "https://ynvermoon.wordpress.com/2021/06/25/chapter-1-part-5/",
+     "ms": 1575,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Chapter 1 Part 5",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1252,
+     "url": "https://ynvermoon.wordpress.com/2021/06/25/chapter-1-part-5/"
+    },
+    "bab": {
+     "jumlah": 3,
+     "nomorMax": 25,
+     "contoh": [
+      "June 25, 2021",
+      "Share on X (Opens in new window) X",
+      "Share on Facebook (Opens in new window) Facebook"
+     ],
+     "ms": 221,
+     "url": "https://ynvermoon.wordpress.com/2021/06/25/chapter-1-part-5/?share=facebook"
+    },
+    "isi": {
+     "galat": "Tidak menemukan gambar atau teks di halaman ini",
+     "ms": 3129
+    }
+   },
+   "galat": [
+    "isi: Tidak menemukan gambar atau teks di halaman ini"
+   ]
+  },
+  "jp.kouhi.syosetu": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "syosetu.com",
+    "pindah": true,
+    "detik": 4.15,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 20,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "とんでもスキルで異世界放浪メシ",
+      "無職転生　- 異世界行ったら本気だす -",
+      "転生したらスライムだった件"
+     ],
+     "url": null,
+     "ms": 2292
+    },
+    "search": {
+     "jumlah": 4,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "ネット小説廃人の感想日記",
+      "偉大なる鉄心",
+      "嘘つきでヘタレな彼に惚れた僕"
+     ],
+     "url": null,
+     "ms": 1554,
+     "kata": "one piece"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "en.kouhi.taptotale-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "taptotale.com",
+    "pindah": false,
+    "detik": 1.92,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Chapter 6: Bidding Competition",
+      "Chapter 6: Finding the Formation Eye and Slashing Down",
+      "Chapter 6: The Wrath of Wind"
+     ],
+     "url": "https://taptotale.com/number-one-sword-immortal-6/",
+     "ms": 2397
+    },
+    "search": {
+     "jumlah": 10,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Chapter 25: The One Who Holds the Chess Pieces",
+      "Chapter 131: One Simply Cannot Be Too Much Like Xie Lanting",
+      "Chapter 109: Not Someone Easily Coaxed"
+     ],
+     "url": "https://taptotale.com/offending-the-imperial-daughter-chapter-25/",
+     "ms": 2347,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Taptotale",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": false,
+     "ms": 1684,
+     "url": "https://taptotale.com/offending-the-imperial-daughter-chapter-25/"
+    },
+    "bab": {
+     "jumlah": 1,
+     "nomorMax": 25,
+     "contoh": [
+      "Chapter 25: The One Who Holds the Chess Pieces"
+     ],
+     "ms": 252,
+     "url": "https://taptotale.com/offending-the-imperial-daughter-chapter-25/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 7777,
+     "ms": 69
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.meionovel": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "meionovel.id",
+    "pindah": false,
+    "detik": 1.67,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 2440
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "jp.kouhi.kakuyomu": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "kakuyomu.jp",
+    "pindah": false,
+    "detik": 1.53,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 3157
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "multi.kouhi.tunovelaligera-com": {
+   "domain": {
+    "kode": "403",
+    "kelas": "terlindung",
+    "hostAkhir": "tunovelaligera.com",
+    "pindah": false,
+    "detik": 0.9,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 0,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [],
+     "url": null,
+     "ms": 3455
+    },
+    "search": {
+     "jumlah": 0,
+     "galat": "kosong untuk semua kata uji"
+    },
+    "detail": {
+     "kosong": true,
+     "galat": "tidak ada halaman seri yang terbaca"
+    }
+   },
+   "galat": [
+    "popular: kosong",
+    "search: kosong",
+    "detail: tidak ada halaman seri yang terbaca"
+   ]
+  },
+  "multi.kouhi.hizomanga-net": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "hizomanga.net",
+    "pindah": false,
+    "detik": 1.92,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 18,
+     "sampul": 18,
+     "aneh": 0,
+     "contoh": [
+      "even if i fall into a horror story, i still have to go to work",
+      "The Law of Immutability",
+      "The Blade of Evolution Walking Alone In The Dungeon"
+     ],
+     "url": "https://hizomanga.net/content/160224/",
+     "ms": 3548
+    },
+    "search": {
+     "jumlah": 2,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "القصص المكتملة",
+      "أفضل المانجات اليابانية لعام 2023"
+     ],
+     "url": "https://hizomanga.net/2023/12/04/%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d9%85%d8%a7%d9%86%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d9%84%d8%b9%d8%a7%d9%85-2023/",
+     "ms": 1636,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 1733,
+     "url": "https://hizomanga.net/2023/12/04/%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d9%85%d8%a7%d9%86%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d9%84%d8%b9%d8%a7%d9%85-2023/"
+    },
+    "bab": {
+     "jumlah": 0,
+     "nomorMax": null,
+     "contoh": [],
+     "ms": 124
+    }
+   },
+   "galat": [
+    "detail: judul kosong",
+    "bab: kosong"
+   ]
+  },
+  "multi.kouhi.turkcelightnovels-com": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "turkcelightnovels.com",
+    "pindah": false,
+    "detik": 2.07,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 40,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Isekai",
+      "Aksiyon",
+      "Fantastik"
+     ],
+     "url": "https://turkcelightnovels.com/manga-etiketi/isekai/",
+     "ms": 4820
+    },
+    "search": {
+     "jumlah": 26,
+     "sampul": 0,
+     "aneh": 0,
+     "contoh": [
+      "Isekai",
+      "Aksiyon",
+      "Fantastik"
+     ],
+     "url": "https://turkcelightnovels.com/manga-etiketi/isekai/",
+     "ms": 2199,
+     "kata": "one piece"
+    },
+    "detail": {
+     "judul": "Isekai",
+     "penulis": "",
+     "status": "",
+     "genre": 0,
+     "ringkasan": "",
+     "sampul": true,
+     "ms": 2233,
+     "url": "https://turkcelightnovels.com/manga-etiketi/isekai/"
+    },
+    "bab": {
+     "jumlah": 9,
+     "nomorMax": 24,
+     "contoh": [
+      "Cilt 24 - Bölüm 25",
+      "Cilt 24 - Bölüm 24",
+      "Bölüm 5"
+     ],
+     "ms": 134,
+     "url": "https://turkcelightnovels.com/light-novel/deneme-1/bolum-1-deneme/"
+    },
+    "isi": {
+     "tipe": "IMAGES",
+     "jumlah": 9,
+     "ms": 2306
+    }
+   },
+   "galat": []
+  },
+  "id.kouhi.indowebnovel-id": {
+   "domain": {
+    "kode": "200",
+    "kelas": "hidup",
+    "hostAkhir": "indowebnovel.id",
+    "pindah": false,
+    "detik": 2.13,
+    "galat": null
+   },
+   "tahap": {
+    "latest": {
+     "dilewati": true
+    },
+    "popular": {
+     "jumlah": 20,
+     "sampul": 3,
+     "aneh": 0,
+     "contoh": [
+      "Never Die Extra",
+      "The Desolate Era",
+      "Pursuit of the Truth"
+     ],
+     "url": "https://indowebnovel.id/series/never-die-extra/",
+     "ms": 2502
+    },
+    "search": {
+     "jumlah": 1,
+     "sampul": 1,
+     "aneh": 0,
+     "contoh": [
+      "Shadow Slave"
+     ],
+     "url": "https://indowebnovel.id/series/shadow-slave/",
+     "ms": 1999,
+     "kata": "shadow"
+    },
+    "detail": {
+     "judul": "Never Die Extra",
+     "penulis": "토이카",
+     "status": "Web Novel · Completed",
+     "genre": 8,
+     "ringkasan": "Tokoh figuran mati setiap hari dengan berbagai cara dalam game [Yo-Ma Great War 3]. Dia adalah sosok figuran saat dia bereinkarnasi ke dalam permainan. Aku tidak akan pernah mati. Tidak akan pernah. “Mari kita mulai.” Evan telah sampai pada suatu kesimpulan. Ia menepuk-nepuk pipinya sebagai isyarat pada dirinya sendiri bahwa ia telah mengambil keputusan. Dia akan menjadi karakter yang tidak pernah",
+     "sampul": true,
+     "ms": 2652,
+     "url": "https://indowebnovel.id/series/never-die-extra/"
+    },
+    "bab": {
+     "jumlah": 497,
+     "nomorMax": 500,
+     "contoh": [
+      "Chapter 500",
+      "Chapter 499",
+      "Chapter 498"
+     ],
+     "ms": 185,
+     "url": "https://indowebnovel.id/never-die-extra-chapter-1-prologue-evan-d-sherden-dream-bahasa-indonesia/"
+    },
+    "isi": {
+     "tipe": "TEXT",
+     "panjang": 14712,
+     "ms": 1740
+    }
+   },
+   "galat": []
+  }
+ }
+}

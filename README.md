@@ -166,6 +166,22 @@ node tools/uji/jalan.js plugins/novel/indowebnovel-id/plugin.js  # uji live
 populer, terbaru, cari, detail, daftar bab, dan isi bab terhadap situs asli.
 Rinciannya di [`tools/uji/README.md`](tools/uji/README.md).
 
+### Pantau perubahan situs
+
+```bash
+python3 tools/pantau/pantau.py --dasar   # rekam kondisi awal (sekali)
+python3 tools/pantau/pantau.py           # periksa + bandingkan
+python3 tools/pantau/pantau.py --terima  # terima kondisi baru setelah dicek
+python3 tools/pantau/pantau.py --ringkas # ringkasan pendek untuk alert
+```
+
+Laporan ditulis ke `pantau/terakhir.md` (tidak ikut repo). Dua lapis isinya:
+kondisi sekarang (domain hidup/mati dan plugin yang gagal) dan perubahan
+dibanding rekaman dasar: domain pindah, daftar/bab/isi kosong, jumlah turun
+drastis, sampul atau ringkasan hilang, dan bentuk isi yang berubah. Kode keluar
+0/1/2 dipakai untuk memicu notifikasi. Rinciannya di
+[`tools/pantau/README.md`](tools/pantau/README.md).
+
 Validasi tidak menyentuh jaringan. Kalau satu entri rusak, perintah berhenti
 dengan daftar galat, tetapi berkas sayap lain tidak diubah.
 
