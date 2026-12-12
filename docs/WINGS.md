@@ -57,8 +57,8 @@ python3 tools/new_plugin.py --wing comic --name "Nama Situs" \
   --url https://situs.example --lang id
 
 # Tambah plugin dari tema umum (katalog)
-python3 tools/generate_plugins.py --dry-run
-python3 tools/generate_plugins.py
+python3 tools/generate_plugins.py --tambah --dry-run
+python3 tools/generate_plugins.py --tambah
 
 # Segarkan daftar yang dibaca manusia
 python3 tools/render_sources_md.py

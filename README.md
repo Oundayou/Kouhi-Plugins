@@ -110,13 +110,17 @@ Kouhi Reader juga menambahkan `Referer` + `User-Agent` otomatis saat mengunduh g
 
 ```bash
 # 1. Tambah satu objek ke tools/catalog.json
-# 2. Lihat rencana
-python3 tools/generate_plugins.py --dry-run
+# 2. Lihat rencana (tidak menulis apa pun)
+python3 tools/generate_plugins.py --tambah --dry-run
 # 3. Generate plugin + perbarui index.json dan index/<sayap>.json
-python3 tools/generate_plugins.py
+python3 tools/generate_plugins.py --tambah
 # 4. Periksa hasilnya
 python3 tools/validate.py
 ```
+
+Tanpa `--tambah`, generator tidak menambah kandidat baru; ini mencegah
+155 kandidat yang belum diverifikasi ikut terbit sekaligus. `--rebuild`
+hanya menulis ulang plugin `generated` yang sudah ada.
 
 Generator menulis ke `plugins/<sayap>/<slug>/plugin.js` sesuai `type` di katalog.
 Situs bertipe `ANIME` sengaja dilewati karena mesin universal belum punya

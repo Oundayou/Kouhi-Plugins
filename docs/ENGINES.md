@@ -25,10 +25,10 @@ Mesin yang dipakai setiap plugin tercatat di `index/<sayap>.json` pada field
 $EDITOR tools/catalog.json
 
 # 2. Lihat rencana tanpa menulis apa pun
-python3 tools/generate_plugins.py --dry-run
+python3 tools/generate_plugins.py --tambah --dry-run
 
 # 3. Tulis plugin baru + perbarui index.json dan index/<sayap>.json
-python3 tools/generate_plugins.py
+python3 tools/generate_plugins.py --tambah
 
 # 4. Tulis ulang semua plugin hasil generate (mis. setelah mengubah template)
 python3 tools/generate_plugins.py --rebuild
@@ -37,12 +37,13 @@ python3 tools/generate_plugins.py --rebuild
 python3 tools/validate.py
 ```
 
+Tanpa `--tambah`, tidak ada kandidat baru yang ditulis. `--rebuild` hanya
+menyentuh plugin yang sudah bertanda `"generated": true`.
+
 Generator hanya menulis sayap `COMIC` dan `NOVEL`. Situs bertipe `ANIME`
 dilewati karena mesin universal tidak punya pembaca stream; tulis plugin
-anime dengan tangan saat kontraknya siap.
-
-Generator tidak pernah menyentuh plugin tulisan tangan. Entri hasil generate
-ditandai `"generated": true` sehingga aman ditulis ulang.
+anime dengan tangan saat kontraknya siap. Generator tidak pernah menyentuh
+plugin tulisan tangan (`"generated": false`).
 
 ## Prinsip "baca langsung, unduh pilihan"
 

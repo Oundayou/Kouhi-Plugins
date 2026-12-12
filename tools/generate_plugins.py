@@ -8,9 +8,13 @@ Generator hanya menulis sayap COMIC dan NOVEL. Situs ANIME butuh pembaca
 stream, jadi harus ditulis tangan lewat tools/new_plugin.py.
 
 Jalankan:
-    python3 tools/generate_plugins.py           # tambah plugin baru
-    python3 tools/generate_plugins.py --dry-run # lihat rencana saja
-    python3 tools/generate_plugins.py --rebuild # tulis ulang semua plugin generated
+    python3 tools/generate_plugins.py --tambah    # tambah kandidat baru dari katalog
+    python3 tools/generate_plugins.py --tambah --dry-run
+    python3 tools/generate_plugins.py --rebuild   # tulis ulang plugin generated
+
+Tanpa --tambah atau --rebuild, tidak ada berkas yang ditulis. Ini sengaja:
+katalog berisi kandidat yang belum tentu hidup, jadi penambahan massal harus
+diminta secara eksplisit.
 """
 from __future__ import annotations
 
@@ -60,6 +64,16 @@ def render(site: dict) -> str:
 def main() -> int:
     dry_run = "--dry-run" in sys.argv
     rebuild = "--rebuild" in sys.argv
+    tambah = "--tambah" in sys.argv
+
+    if not rebuild and not tambah:
+        print(
+            "Tidak ada yang ditulis. Pilih:\n"
+            "  --tambah   tambah kandidat baru dari tools/catalog.json\n"
+            "  --rebuild  tulis ulang plugin generated yang sudah ada\n"
+            "Tambahkan --dry-run untuk melihat rencana."
+        )
+        return 0
 
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     index = json.loads(INDEX.read_text(encoding="utf-8"))
