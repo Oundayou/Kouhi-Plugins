@@ -55,8 +55,9 @@ def main() -> int:
             kept.append(plugin)
         else:
             dropped.append(plugin)
-            if not args.dry_run:
-                shutil.rmtree(PLUGINS / slugify(host_of(plugin.get("baseUrl", ""))), ignore_errors=True)
+            script = plugin.get("scriptUrl", "")
+            if not args.dry_run and script:
+                shutil.rmtree(ROOT / Path(script).parent, ignore_errors=True)
 
     index["plugins"] = kept
     if not args.dry_run:

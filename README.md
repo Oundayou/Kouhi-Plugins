@@ -1,13 +1,19 @@
 # Kouhi Plugins
 
-Repositori plugin resmi dan mandiri untuk **Kouhi Reader** (`Kouhi Plugin API v1`).
+Repositori plugin resmi dan mandiri untuk **Kouhi Reader**.
 Setiap sumber adalah **satu berkas JavaScript** yang berjalan di sandbox QuickJS.
 Tidak ada APK per situs, tidak ada izin Android tambahan, dan tidak ada proses
-"unduh ekstensi" seperti Mihon/Tachiyomi. Pasang repo sekali — semua sumber langsung
-bisa dibaca.
+"unduh ekstensi" seperti Mihon/Tachiyomi.
 
-**100 plugin** · 66 komik · 34 novel · 11 bahasa · 80 sumber hasil generate yang
-sudah diuji buka → daftar chapter → isi chapter.
+**100 plugin** · 66 komik · 34 novel · 0 anime · 11 bahasa.
+80 di antaranya hasil generate yang sudah diuji buka → daftar chapter → isi chapter.
+
+> **Format.** Plugin di repo ini memakai format lama `KouhiPlugin`
+> (`popular`, `latest`, `search`, `detail`, `chapters`, `content`) dengan
+> global `kouhi.http` / `kouhi.html`. Kontrak `manifest` + `SourcePlugin`
+> adalah format aplikasi yang lebih baru; jembatannya dijelaskan di
+> [`docs/FORMAT.md`](docs/FORMAT.md). Jangan mencampur dua bentuk dalam
+> satu berkas.
 
 ## Baca langsung, unduh hanya kalau kamu mau
 
@@ -17,6 +23,36 @@ sudah diuji buka → daftar chapter → isi chapter.
 - Unduhan offline **tidak pernah otomatis**. Tombol unduh per chapter dan
   "Unduh Semua" hanya berjalan saat kamu menekannya.
 - Header `Referer` + `User-Agent` dikirim otomatis untuk CDN anti-hotlink.
+
+## Satu kastil, tiga sayap
+
+Repo ini satu, tetapi isinya dipisah menjadi tiga jalur yang tidak saling
+menular:
+
+```
+plugins/
+  novel/<slug>/plugin.js    plugin tipe NOVEL
+  comic/<slug>/plugin.js    plugin tipe COMIC
+  anime/<slug>/plugin.js    plugin tipe ANIME (belum ada)
+index/
+  novel.json                daftar plugin sayap novel
+  comic.json                daftar plugin sayap komik
+  anime.json                daftar plugin sayap anime (kosong)
+index.json                  peta seluruh kastil
+```
+
+Aturannya:
+
+1. **Satu plugin = satu berkas** di sayap yang cocok dengan `type`-nya.
+   `tools/validate.py` menolak plugin yang salah sayap.
+2. **Index per sayap.** Menambah atau merusak satu sayap hanya menulis ulang
+   `index/<sayap>.json`; sayap lain tidak ikut berubah.
+3. **Tidak ada impor antar-sayap.** Plugin tidak boleh membaca berkas plugin
+   lain. Kalau butuh kode bersama, salin ke berkasnya sendiri.
+4. **Kegagalan terkurung.** Plugin yang manifest/berkasnya rusak dilewati oleh
+   validasi dan tidak boleh menghalangi sayap lain terbit.
+
+Penjelasan lengkap ada di [`docs/WINGS.md`](docs/WINGS.md).
 
 ## Cara Memakai di Kouhi Reader
 
@@ -30,16 +66,25 @@ sudah diuji buka → daftar chapter → isi chapter.
 https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index.json
 ```
 
+Kalau hanya ingin satu jalur, pasang index sayapnya langsung:
+
+```
+https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index/comic.json
+https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index/novel.json
+https://raw.githubusercontent.com/Oundayou/Kouhi-Plugins/main/index/anime.json
+```
+
 > **Tidak menemukan situsmu?** Kouhi Reader punya **Sumber Web Kustom**: tempel alamat
 > beranda situs WordPress/Madara di tab Jelajah dan situs itu langsung bisa dibaca tanpa
 > plugin. Lihat `docs/CUSTOM_SOURCES.md` di repo Kouhi-Reader.
 
 ## Isi Repo
 
-| Jenis | Jumlah | Contoh |
+| Sayap | Jumlah | Contoh |
 |-------|--------|--------|
 | Komik | 66 | MangaDex (10 bahasa), Komik Station, Komikindo, Luvyaa, Noromax, Manhwa List, NarasiNinja, Rosyscans, Sasangeyou, APKOMIK, Ngomik, LINE Webtoon |
 | Novel | 34 | AO3, RoyalRoad, ScribbleHub, Kakuyomu, Syosetu, Project Gutenberg, WBNovel, MeioNovel, dan puluhan situs novel terjemahan |
+| Anime | 0 | menunggu kontrak `stream()` di app; lihat `plugins/anime/README.md` |
 
 Daftar lengkap nama + domain + mesin ada di [`docs/SOURCES.md`](docs/SOURCES.md).
 Berkas mesin universal ada di [`tools/universal_plugin.js.tmpl`](tools/universal_plugin.js.tmpl),
@@ -67,16 +112,45 @@ Kouhi Reader juga menambahkan `Referer` + `User-Agent` otomatis saat mengunduh g
 # 1. Tambah satu objek ke tools/catalog.json
 # 2. Lihat rencana
 python3 tools/generate_plugins.py --dry-run
-# 3. Generate plugin + perbarui index.json (sha256 otomatis)
+# 3. Generate plugin + perbarui index.json dan index/<sayap>.json
 python3 tools/generate_plugins.py
+# 4. Periksa hasilnya
+python3 tools/validate.py
 ```
+
+Generator menulis ke `plugins/<sayap>/<slug>/plugin.js` sesuai `type` di katalog.
+Situs bertipe `ANIME` sengaja dilewati karena mesin universal belum punya
+pembaca stream; plugin anime harus ditulis tangan.
 
 ### Situs dengan API/struktur khusus
 
-1. Salin `TEMPLATE_plugin.js` ke `plugins/<id>/plugin.js`.
-2. Tambahkan entri di `index.json` (isi `sha256` dengan hash berkas plugin).
-3. Hitung hash: `sha256sum plugins/<id>/plugin.js`.
-4. Spesifikasi lengkap ada di repo utama `Oundayou/Kouhi-Reader` (`docs/PLUGIN_SDK.md`).
+```bash
+python3 tools/new_plugin.py --wing comic --name "Nama Situs" \
+  --url https://situs.example --lang id
+```
+
+Perintah itu membuat `plugins/comic/<slug>/plugin.js` dari template sayap,
+menghitung `sha256`, dan menambahkan entri ke index sayap yang benar. Setelah
+itu:
+
+1. Edit `plugins/<sayap>/<slug>/plugin.js` (selector, URL, header).
+2. Jalankan `python3 tools/validate.py` untuk memeriksa path, hash, dan index.
+3. Uji di Kouhi Reader: buka Jelajah → plugin → Populer → chapter → isi.
+
+Spesifikasi lengkap ada di repo utama `Oundayou/Kouhi-Reader`
+(`docs/PLUGIN-MODEL.md`) dan di [`docs/FORMAT.md`](docs/FORMAT.md) repo ini
+(pemetaan format lama ke kontrak aplikasi).
+
+## Memeriksa Repo
+
+```bash
+python3 tools/validate.py            # path, tipe, sha256, id dobel, index sayap
+python3 tools/validate.py --wing comic
+python3 tools/render_sources_md.py   # tulis ulang docs/SOURCES.md dari index.json
+```
+
+Validasi tidak menyentuh jaringan. Kalau satu entri rusak, perintah berhenti
+dengan daftar galat, tetapi berkas sayap lain tidak diubah.
 
 ## Catatan Domain
 

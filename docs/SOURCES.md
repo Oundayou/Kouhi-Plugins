@@ -1,7 +1,9 @@
 # Daftar Sumber
 
-Total **100 plugin** di [`index.json`](../index.json).
+Total **100 plugin** — 66 komik, 34 novel, 0 anime.
 Semua dibaca langsung (streaming). Unduhan opsional per chapter.
+
+Index per sayap: [Komik](../index/comic.json), [Novel](../index/novel.json), [Anime](../index/anime.json).
 
 ## Komik · English (46)
 
@@ -172,3 +174,7 @@ Semua dibaca langsung (streaming). Unduhan opsional per chapter.
 | HizoManga | `hizomanga.net` | `madara` |
 | TuNovelaLigera | `tunovelaligera.com` | `madara` |
 | TurkceLightNovels | `turkcelightnovels.com` | `madara` |
+
+## Anime (0)
+
+Sayap ini sudah disiapkan tetapi belum berisi plugin. Kontrak stream belum dibekukan; lihat `docs/FORMAT.md`.

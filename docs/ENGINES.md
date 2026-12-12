@@ -14,8 +14,9 @@ ekstensi, tidak ada izin Android tambahan, dan tidak ada proses instalasi per si
 | `lightnovelwp` | Situs novel WordPress + LightNovelWP | `m_orderby`, `.novel-item`, `.text-left` |
 | `wp` | WordPress umum / tema kustom yang masih server-rendered | `wp-content`, `article`, `.entry-title` |
 
-Mesin yang dipakai setiap plugin tercatat di `index.json` pada field `engine`.
-Plugin yang ditulis tangan (MangaDex, AO3, XKCD, dsb.) tidak memakai mesin ini.
+Mesin yang dipakai setiap plugin tercatat di `index/<sayap>.json` pada field
+`engine`. Plugin yang ditulis tangan (MangaDex, AO3, XKCD, dsb.) memakai
+`"engine": "khusus"`.
 
 ## Alur generate
 
@@ -26,12 +27,19 @@ $EDITOR tools/catalog.json
 # 2. Lihat rencana tanpa menulis apa pun
 python3 tools/generate_plugins.py --dry-run
 
-# 3. Tulis plugin baru + perbarui index.json (sha256 dihitung otomatis)
+# 3. Tulis plugin baru + perbarui index.json dan index/<sayap>.json
 python3 tools/generate_plugins.py
 
 # 4. Tulis ulang semua plugin hasil generate (mis. setelah mengubah template)
 python3 tools/generate_plugins.py --rebuild
+
+# 5. Periksa path, hash, dan index sayap
+python3 tools/validate.py
 ```
+
+Generator hanya menulis sayap `COMIC` dan `NOVEL`. Situs bertipe `ANIME`
+dilewati karena mesin universal tidak punya pembaca stream; tulis plugin
+anime dengan tangan saat kontraknya siap.
 
 Generator tidak pernah menyentuh plugin tulisan tangan. Entri hasil generate
 ditandai `"generated": true` sehingga aman ditulis ulang.
@@ -65,5 +73,6 @@ ditandai `"generated": true` sehingga aman ditulis ulang.
 4. Jalankan generator, lalu uji di Kouhi Reader: buka Jelajah → plugin → Populer.
 
 Situs yang memuat konten lewat JavaScript murni (SPA, API tertutup, Cloudflare
-ketat) butuh plugin khusus, bukan mesin universal. Tambahkan plugin tulisan tangan
-di `plugins/<id>/plugin.js` seperti biasa.
+ketat) butuh plugin khusus, bukan mesin universal. Tambahkan plugin tulisan
+tangan lewat `python3 tools/new_plugin.py --wing <sayap> …`; berkasnya lahir di
+`plugins/<sayap>/<slug>/plugin.js` dan index sayap yang benar.
