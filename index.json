@@ -1449,7 +1449,7 @@
       "lang": "en",
       "baseUrl": "https://gutendex.com",
       "scriptUrl": "plugins/novel/gutendex/plugin.js",
-      "sha256": "efa0ff0de781ff616f3f303814b05f31f6f753768992bcb9f8601c95fa1760b2",
+      "sha256": "ef8fbf1014eecbb69a504c20be4e691c286f9e41c4384a8baab9f933c1de8943",
       "format": "legacy"
     },
     {
@@ -1584,18 +1584,6 @@
       "generated": false
     },
     {
-      "id": "id.kouhi.meionovel",
-      "name": "MeioNovel",
-      "version": "1.1.0",
-      "apiVersion": 1,
-      "type": "NOVEL",
-      "lang": "id",
-      "baseUrl": "https://meionovel.id",
-      "scriptUrl": "plugins/novel/meionovel/plugin.js",
-      "sha256": "09fcb252c2e0d9bfcdeb6877e2a3367d21280382028b6cb481ef46a4117d033b",
-      "format": "legacy"
-    },
-    {
       "id": "id.kouhi.wbnovel-com",
       "name": "WBNovel",
       "version": "1.0.0",
@@ -1711,7 +1699,7 @@
     },
     "novel": {
       "index": "index/novel.json",
-      "count": 35
+      "count": 34
     },
     "anime": {
       "index": "index/anime.json",

@@ -1,9 +1,22 @@
 const API = "https://gutendex.com/books";
 
+// API kadang menjawab kosong atau bukan JSON (permintaan gagal/terlalu cepat).
+// Tanpa penjagaan ini, JSON.parse melempar dan seluruh tahap uji ikut gagal.
+function ambilJson(url) {
+  try {
+    const teks = kouhi.http.get(url);
+    if (!teks || !String(teks).trim()) return null;
+    return JSON.parse(teks);
+  } catch (e) {
+    return null;
+  }
+}
+
 const KouhiPlugin = {
   // Gutendex tidak punya halaman HTML; dua daftar ini memakai API-nya.
   daftar(urut, page) {
-    const data = JSON.parse(kouhi.http.get(`${API}/?sort=${urut}&page=${page}`));
+    const data = ambilJson(`${API}/?sort=${urut}&page=${page}`);
+    if (!data) return [];
     return (data.results || []).slice(0, 20).map((book) => ({
       url: `${API}/${book.id}`,
       title: book.title,
@@ -21,7 +34,8 @@ const KouhiPlugin = {
 
   detail(seriesUrl) {
     try {
-      const book = JSON.parse(kouhi.http.get(seriesUrl));
+      const book = ambilJson(seriesUrl);
+      if (!book) return null;
       const formats = book.formats || {};
       return {
         title: book.title || null,
@@ -37,7 +51,8 @@ const KouhiPlugin = {
   search(query, page) {
     const q = encodeURIComponent((query || "").trim());
     const url = q ? `${API}/?search=${q}&page=${page}` : `${API}/?page=${page}`;
-    const data = JSON.parse(kouhi.http.get(url));
+    const data = ambilJson(url);
+    if (!data) return [];
     const results = data.results || [];
     return results.slice(0, 20).map(book => {
       const formats = book.formats || {};
@@ -51,7 +66,8 @@ const KouhiPlugin = {
   },
 
   chapters(seriesUrl) {
-    const book = JSON.parse(kouhi.http.get(seriesUrl));
+    const book = ambilJson(seriesUrl);
+    if (!book) return [];
     const formats = book.formats || {};
     const htmlUrl =
       formats["text/html; charset=utf-8"] ||

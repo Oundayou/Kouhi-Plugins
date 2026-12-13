@@ -1407,13 +1407,6 @@
     "engine": "wp"
   },
   {
-    "name": "MeioNovel",
-    "baseUrl": "https://meionovels.com",
-    "lang": "id",
-    "type": "NOVEL",
-    "engine": "wp"
-  },
-  {
     "name": "NovelRingan",
     "baseUrl": "https://novelringan.com",
     "lang": "id",

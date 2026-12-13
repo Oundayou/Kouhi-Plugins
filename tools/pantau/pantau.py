@@ -79,6 +79,12 @@ def host_of(url: str) -> str:
 AKHIRAN_GANDA = {"co", "com", "org", "net", "ac", "gov", "or", "ne", "go", "edu", "web", "sch"}
 
 
+POLA_DAFTAR = re.compile(
+    r"/(manga|comic|komik|series|novel)s?/|(\?|&)(s|q|search|order|orderby|m_orderby|sort)=",
+    re.I,
+)
+
+
 def situs_of(host: str) -> str:
     """Apex situs: m.webtoons.com dan www.webtoons.com sama-sama webtoons.com.
 
@@ -227,7 +233,11 @@ def banding(entri: dict, kini: dict, dulu: dict) -> list[dict]:
         if not akhir:
             continue
         host = host_of(akhir)
-        if host and situs_of(host) != situs_of(host_dasar):
+        if (
+            host
+            and situs_of(host) != situs_of(host_dasar)
+            and POLA_DAFTAR.search(h.get("url") or "")
+        ):
             host_pindah.add(host)
     for host in sorted(host_pindah):
         tambah(
