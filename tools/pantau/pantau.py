@@ -76,6 +76,23 @@ def host_of(url: str) -> str:
     return re.sub(r"^https?://", "", url or "").split("/")[0].lower().replace("www.", "")
 
 
+AKHIRAN_GANDA = {"co", "com", "org", "net", "ac", "gov", "or", "ne", "go", "edu", "web", "sch"}
+
+
+def situs_of(host: str) -> str:
+    """Apex situs: m.webtoons.com dan www.webtoons.com sama-sama webtoons.com.
+
+    Subdomain ponsel/redirect internal bukan pindah domain; yang dianggap
+    pindah hanya kalau apex-nya berubah (lagoonscans.com -> lagoonscans.net).
+    """
+    bagian = [b for b in (host or "").lower().strip(".").split(".") if b]
+    if len(bagian) < 2:
+        return ".".join(bagian)
+    if len(bagian) >= 3 and bagian[-2] in AKHIRAN_GANDA:
+        return ".".join(bagian[-3:])
+    return ".".join(bagian[-2:])
+
+
 def cek_domain(url: str) -> dict:
     perintah = [
         "curl", "-sS", "-L", "-o", "/dev/null", "-m", "10",
@@ -191,7 +208,7 @@ def banding(entri: dict, kini: dict, dulu: dict) -> list[dict]:
     # Dilaporkan tanpa perlu dasar: situs yang mengalihkan ke domain lain berarti
     # plugin masih menunjuk alamat lama dan harus diperbarui. Ini yang dulu
     # terlewat kalau dasar belum pernah direkam atau sudah direkam setelah pindah.
-    if d1.get("pindah") and d1.get("hostAkhir"):
+    if d1.get("pindah") and d1.get("hostAkhir") and situs_of(d1["hostAkhir"]) != situs_of(host_of(entri["baseUrl"])):
         dulu_host = (d0 or {}).get("hostAkhir")
         ekor = f" (dasar: {dulu_host})" if dulu_host and dulu_host != d1["hostAkhir"] else ""
         tambah(
@@ -210,7 +227,7 @@ def banding(entri: dict, kini: dict, dulu: dict) -> list[dict]:
         if not akhir:
             continue
         host = host_of(akhir)
-        if host and host != host_dasar:
+        if host and situs_of(host) != situs_of(host_dasar):
             host_pindah.add(host)
     for host in sorted(host_pindah):
         tambah(
