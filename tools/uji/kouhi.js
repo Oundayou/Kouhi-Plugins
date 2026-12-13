@@ -12,6 +12,20 @@ const { create } = require("./html");
 const UA =
   "Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
 
+// Beberapa API menolak UA browser (MangaDex justru menyuruh memakai UA
+// non-browser), jadi host API memakai UA aplikasi.
+const UA_API = "KouhiReader/1.0 (Android)";
+
+function pilihUA(url) {
+  try {
+    const h = new URL(url).hostname;
+    if (h === "api.mangadex.org" || h === "uploads.mangadex.org") return UA_API;
+  } catch (e) {
+    // biarkan UA bawaan
+  }
+  return UA;
+}
+
 // Batas waktu satu permintaan. Pemantauan rutin memakai 8 dtk supaya situs
 // mati tidak menahan seluruh pemeriksaan.
 const BATAS = Number(process.env.KOUHI_TIMEOUT_MS || 25000);
@@ -28,8 +42,8 @@ function get(url) {
     isi = execFileSync(
       "curl",
       [
-        "-sS", "-L", "--compressed", "-m", String(Math.max(3, Math.ceil(BATAS / 1000))),
-        "-A", UA,
+        "-g", "-sS", "-L", "--compressed", "-m", String(Math.max(3, Math.ceil(BATAS / 1000))),
+        "-A", pilihUA(url),
         "-H", "Accept-Language: id,en;q=0.8",
         "-w", "\n__KODE__%{http_code}",
         url,

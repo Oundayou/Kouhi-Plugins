@@ -76,8 +76,6 @@ function pilihUrls(daftar, batas = 8) {
     if (bukanSeri(jalur)) continue;
     const bagian = jalur.split("/").filter(Boolean);
     if (!bagian.length) continue;
-    // Satu bagian di akar situs hanya diterima bila mirip slug seri.
-    if (bagian.length === 1 && !/-/.test(bagian[0]) && bagian[0].length < 12) continue;
     hasil.push(u);
     if (hasil.length >= batas) break;
   }
@@ -109,16 +107,27 @@ function jalankan(berkas, opsi = {}) {
   const kataCoba = opsi.cari ? [opsi.cari] : ["one piece", "shadow", "solo", "love"];
   const tahap = {};
   const hasil = { berkas, tahap, http: [], galat: [] };
+
+  // Selalu sertakan catatan HTTP, termasuk saat pengujian berhenti lebih awal.
+  function tutup() {
+    hasil.http = laporan().map((p) => ({
+      url: p.url,
+      kode: p.kode,
+      ms: p.ms,
+      ukuran: p.ukuran,
+    }));
+    return hasil;
+  }
   let plugin;
   try {
     plugin = muat(berkas);
   } catch (e) {
     hasil.galat.push("muat: " + String((e && e.message) || e));
-    return hasil;
+    return tutup();
   }
   if (!plugin) {
     hasil.galat.push("muat: KouhiPlugin tidak ada");
-    return hasil;
+    return tutup();
   }
 
   const kandidat = [];
@@ -164,7 +173,7 @@ function jalankan(berkas, opsi = {}) {
   // cari kandidat pertama yang benar-benar punya judul dan daftar bab.
   const calon = [];
   if (opsi.seri) calon.push(opsi.seri);
-  for (const u of kandidatCari.concat(kandidat)) {
+  for (const u of kandidat.concat(kandidatCari)) {
     if (!calon.includes(u)) calon.push(u);
   }
 
@@ -202,7 +211,7 @@ function jalankan(berkas, opsi = {}) {
     if (!cadangan) {
       tahap.detail = { kosong: true, galat: "tidak ada halaman seri yang terbaca" };
       hasil.galat.push("detail: tidak ada halaman seri yang terbaca");
-      return hasil;
+      return tutup();
     }
     seri = cadangan.seri;
     d = cadangan.d;
@@ -229,11 +238,13 @@ function jalankan(berkas, opsi = {}) {
     if (!tahap.detail.judul) hasil.galat.push("detail: judul kosong");
   }
 
+  let daftarBab = [];
   if (c.galat) {
     tahap.bab = { galat: c.galat, ms: c.ms };
     hasil.galat.push("bab: " + c.galat);
   } else {
     const daftar = Array.isArray(c.hasil) ? c.hasil : [];
+    daftarBab = daftar;
     const nomor = daftar
       .map((b) => Number(b && b.number))
       .filter((n) => isFinite(n));
@@ -247,38 +258,55 @@ function jalankan(berkas, opsi = {}) {
     else tahap.bab.url = String(daftar[daftar.length - 1].url || "");
   }
 
-  if (tahap.bab && tahap.bab.url) {
-    const t = jam(() => plugin.content(tahap.bab.url));
-    if (t.galat) {
-      tahap.isi = { galat: t.galat, ms: t.ms };
-      hasil.galat.push("isi: " + t.galat);
-    } else {
+  // Isi bab: coba beberapa bab, bukan hanya yang terakhir. Banyak novel
+  // menaruh bab terbaru di balik bayar/iklan, sementara bab lama tetap bebas.
+  if (daftarBab.length) {
+    const indeks = [0, daftarBab.length - 1, Math.floor(daftarBab.length / 2)];
+    const dicoba = [];
+    for (const i of indeks) {
+      if (i >= 0 && i < daftarBab.length && !dicoba.includes(i)) dicoba.push(i);
+    }
+    let menang = null;
+    let pesanGagal = null;
+    for (const i of dicoba) {
+      const url = String((daftarBab[i] && daftarBab[i].url) || "");
+      if (!url) continue;
+      const t = jam(() => plugin.content(url));
+      if (t.galat) {
+        pesanGagal = pesanGagal || t.galat;
+        continue;
+      }
       const isi = t.hasil || {};
       if (isi.type === "IMAGES") {
         const urls = Array.isArray(isi.urls) ? isi.urls : [];
-        tahap.isi = { tipe: "IMAGES", jumlah: urls.length, ms: t.ms };
-        if (!urls.length) hasil.galat.push("isi: gambar kosong");
+        if (urls.length) {
+          menang = { tipe: "IMAGES", jumlah: urls.length, ms: t.ms };
+          break;
+        }
+        pesanGagal = pesanGagal || "gambar kosong";
       } else if (isi.type === "TEXT") {
         const teks = String(isi.html || "")
           .replace(/<[^>]+>/g, " ")
           .replace(/\s+/g, " ")
           .trim();
-        tahap.isi = { tipe: "TEXT", panjang: teks.length, ms: t.ms };
-        if (teks.length < 200) hasil.galat.push("isi: teks terlalu pendek");
+        if (teks.length >= 200) {
+          menang = { tipe: "TEXT", panjang: teks.length, ms: t.ms };
+          break;
+        }
+        pesanGagal = pesanGagal || "teks terlalu pendek";
       } else {
-        tahap.isi = { tipe: "tidak dikenal", ms: t.ms };
-        hasil.galat.push("isi: bentuk tidak dikenal");
+        pesanGagal = pesanGagal || "bentuk tidak dikenal";
       }
+    }
+    if (menang) {
+      tahap.isi = menang;
+    } else {
+      tahap.isi = { galat: pesanGagal || "isi bab tidak terbaca", ms: 0 };
+      hasil.galat.push("isi: " + (pesanGagal || "isi bab tidak terbaca"));
     }
   }
 
-  hasil.http = laporan().map((p) => ({
-    url: p.url,
-    kode: p.kode,
-    ms: p.ms,
-    ukuran: p.ukuran,
-  }));
-  return hasil;
+  return tutup();
 }
 
 module.exports = { jalankan };

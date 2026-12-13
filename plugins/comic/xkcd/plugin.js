@@ -1,6 +1,33 @@
 const BASE = "https://xkcd.com";
 
+// Arsip xkcd: daftar judul + nomor, dipakai untuk popular/latest/search.
+function arsip() {
+  const html = kouhi.http.get(`${BASE}/archive/`);
+  const teks = kouhi.html.selectText(html, "#middleContainer a");
+  const hrefs = kouhi.html.selectAttr(html, "#middleContainer a", "href");
+  const out = [];
+  for (let i = 0; i < hrefs.length; i++) {
+    const m = String(hrefs[i] || "").match(/^\/(\d+)\/$/);
+    if (!m) continue;
+    out.push({ num: parseInt(m[1], 10), title: String(teks[i] || "").trim() });
+  }
+  return out;
+}
+
 const KouhiPlugin = {
+  popular(page) {
+    const latest = JSON.parse(kouhi.http.get(`${BASE}/info.0.json`));
+    return [{
+      url: `${BASE}/archive/`,
+      title: `XKCD · ${latest.num} komik terbaru`,
+      coverUrl: latest.img || null
+    }];
+  },
+
+  latest(page) {
+    return this.popular(page);
+  },
+
   detail(seriesUrl) {
     try {
       const m = seriesUrl.match(/\/(\d+)$/);
@@ -30,16 +57,10 @@ const KouhiPlugin = {
   },
 
   search(query, page) {
-    const latest = JSON.parse(kouhi.http.get(`${BASE}/info.0.json`));
-    const items = [
-      {
-        url: `${BASE}/archive`,
-        title: `XKCD Archive (Terbaru #${latest.num}: ${latest.title})`,
-        coverUrl: latest.img || null
-      }
-    ];
-    if (!query || query.trim() === "") return items;
-    const q = query.trim();
+    const q = (query || "").trim().toLowerCase();
+    if (!q) return this.popular(page);
+    const daftar = arsip();
+    // Nomor langsung selalu bisa dibuka.
     if (/^\d+$/.test(q)) {
       const item = JSON.parse(kouhi.http.get(`${BASE}/${q}/info.0.json`));
       return [{
@@ -48,7 +69,14 @@ const KouhiPlugin = {
         coverUrl: item.img || null
       }];
     }
-    return items.filter(it => it.title.toLowerCase().includes(q.toLowerCase()));
+    return daftar
+      .filter((it) => it.title.toLowerCase().includes(q))
+      .slice(0, 20)
+      .map((it) => ({
+        url: `${BASE}/${it.num}`,
+        title: `XKCD #${it.num}: ${it.title}`,
+        coverUrl: null
+      }));
   },
 
   chapters(seriesUrl) {

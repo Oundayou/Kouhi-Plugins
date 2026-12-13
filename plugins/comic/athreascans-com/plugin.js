@@ -294,12 +294,34 @@ var KouhiPlugin = {
     try {
       var html = safeGet(seriesUrl);
       if (!html) return null;
-      var titles = textOf(html, "h1");
+      // Selector gabungan mengembalikan urutan dokumen, jadi menu nav di atas halaman
+      // bisa menang (mis. h1 "Characters"). Coba per kelompok: h1 dulu, lalu tema lain.
+      // h1 yang isinya kata navigasi dilewati supaya logo/menu tidak jadi judul seri.
+      var titleSelectors = [
+        "h1",
+        ".manga-title h1",
+        ".entry-title",
+        ".post-title h1",
+        ".manga-title",
+        ".novel-title",
+        ".series-title"
+      ];
       var title = null;
-      for (var i = 0; i < titles.length; i++) {
-        if (clean(titles[i])) {
-          title = clean(titles[i]);
+      for (var t = 0; t < titleSelectors.length && !title; t++) {
+        var titles = textOf(html, titleSelectors[t]);
+        for (var i = 0; i < titles.length; i++) {
+          var calon = clean(titles[i]);
+          if (!calon || calon.length < 2) continue;
+          if (NAV_WORDS.indexOf(calon.toLowerCase()) >= 0) continue;
+          title = calon;
           break;
+        }
+      }
+      if (!title) {
+        // Banyak tema menaruh judul hanya di <title> halaman.
+        var judulDok = textOf(html, "title");
+        if (judulDok.length) {
+          title = clean(String(judulDok[0]).split(" - ")[0].split(" | ")[0]) || clean(judulDok[0]);
         }
       }
       var authors = textOf(html, ".author-content a, .author-content, .manga-authors a, .novel-author a");

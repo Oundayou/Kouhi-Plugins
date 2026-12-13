@@ -59,12 +59,19 @@ const KouhiPlugin = {
   chapters(seriesId) {
     const url = `${API}/manga/${seriesId}/feed?limit=100&translatedLanguage[]=${LANG}&order[chapter]=asc`;
     const data = JSON.parse(kouhi.http.get(url));
-    return (data.data || []).map((ch, idx) => {
-      const a = ch.attributes || {};
-      const chNum = parseFloat(a.chapter) || (idx + 1);
-      const label = a.chapter ? `Ch. ${a.chapter}${a.title ? " · " + a.title : ""}` : (a.title || `Chapter ${idx + 1}`);
-      return { url: ch.id, name: label, number: chNum };
-    });
+    // Bab "eksternal" hanya menaut ke situs lain (Webnovel, Tappytoon, ...);
+    // isinya tidak bisa diambil lewat MangaDex, jadi jangan dipakai.
+    return (data.data || [])
+      .filter((ch) => {
+        const a = ch.attributes || {};
+        return !a.externalUrl && (a.pages || 0) > 0;
+      })
+      .map((ch, idx) => {
+        const a = ch.attributes || {};
+        const chNum = parseFloat(a.chapter) || (idx + 1);
+        const label = a.chapter ? `Ch. ${a.chapter}${a.title ? " · " + a.title : ""}` : (a.title || `Chapter ${idx + 1}`);
+        return { url: ch.id, name: label, number: chNum };
+      });
   },
   content(chapterId) {
     const data = JSON.parse(kouhi.http.get(`${API}/at-home/server/${chapterId}`));

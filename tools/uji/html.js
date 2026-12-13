@@ -2,7 +2,7 @@
 // Kouhi di Node tanpa aplikasi.
 //
 // Yang didukung: tag, #id, .kelas, [atribut], gabungan (mis. a.chapter[href]),
-// dan keturunan (spasi). Tidak ada pseudo-class, anak langsung, atau koma.
+// keturunan (spasi), dan daftar selector dipisah koma (mis. "h1, .title").
 
 const VOID = new Set([
   "area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",
@@ -140,7 +140,7 @@ function matches(el, m) {
   return true;
 }
 
-function select(root, selector) {
+function selectSatu(root, selector) {
   const chain = parts(selector);
   let current = [root];
   for (const m of chain) {
@@ -154,6 +154,26 @@ function select(root, selector) {
     if (!current.length) break;
   }
   return current;
+}
+
+// Daftar selector dipisah koma: gabungkan hasil, selector pertama lebih dulu,
+// tanpa elemen kembar.
+function select(root, selector) {
+  const grup = String(selector)
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (grup.length <= 1) return selectSatu(root, grup[0] || String(selector));
+  const hasil = [];
+  const terlihat = new Set();
+  for (const g of grup) {
+    for (const el of selectSatu(root, g)) {
+      if (terlihat.has(el)) continue;
+      terlihat.add(el);
+      hasil.push(el);
+    }
+  }
+  return hasil;
 }
 
 function squish(s) {

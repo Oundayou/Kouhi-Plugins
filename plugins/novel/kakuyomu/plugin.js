@@ -16,37 +16,54 @@ const KouhiPlugin = {
   },
 
   popular(page) {
-    const html = kouhi.http.get(`${BASE}/rankings/all/weekly`);
-    const titles = kouhi.html.selectText(html, "h3.widget-workCard-title a");
-    const hrefs = kouhi.html.selectAttr(html, "h3.widget-workCard-title a", "href");
-    return titles.slice(0, 25).map((title, i) => ({
-      url: hrefs[i].startsWith("http") ? hrefs[i] : `${BASE}${hrefs[i]}`,
-      title,
-      coverUrl: null
-    }));
+    return this.dariDaftar(`${BASE}/rankings/all/weekly`, 25);
+  },
+
+  // Kartu karya memakai kelas ber-hash yang berganti tiap rilis; yang stabil
+  // hanya tautan /works/<id>. Ambil semua tautan di dalam judul, saring itu.
+  dariDaftar(url, batas) {
+    const html = kouhi.http.get(url);
+    const teks = kouhi.html.selectText(html, "a[href]");
+    const hrefs = kouhi.html.selectAttr(html, "a[href]", "href");
+    const out = [];
+    const dilihat = {};
+    for (let i = 0; i < hrefs.length; i++) {
+      const href = String(hrefs[i] || "");
+      if (!/^\/works\/\d+$/.test(href)) continue;
+      if (dilihat[href]) continue;
+      dilihat[href] = true;
+      out.push({
+        url: `${BASE}${href}`,
+        title: String(teks[i] || "").trim() || href,
+        coverUrl: null
+      });
+      if (batas && out.length >= batas) break;
+    }
+    return out;
   },
   latest(page) { return this.popular(page); },
   search(query, page) {
     const q = encodeURIComponent((query || "").trim());
     if (!q) return this.popular(page);
-    const html = kouhi.http.get(`${BASE}/search?q=${q}&page=${page}`);
-    const titles = kouhi.html.selectText(html, "h3 a[href^='/works/']");
-    const hrefs = kouhi.html.selectAttr(html, "h3 a[href^='/works/']", "href");
-    return titles.map((title, i) => ({
-      url: `${BASE}${hrefs[i]}`,
-      title,
-      coverUrl: null
-    }));
+    return this.dariDaftar(`${BASE}/search?q=${q}&page=${page}`, 0);
   },
   chapters(seriesUrl) {
     const html = kouhi.http.get(seriesUrl);
-    const names = kouhi.html.selectText(html, "a.widget-toc-episode-episodeTitle");
-    const hrefs = kouhi.html.selectAttr(html, "a.widget-toc-episode-episodeTitle", "href");
-    return names.map((name, i) => ({
-      url: hrefs[i].startsWith("http") ? hrefs[i] : `${BASE}${hrefs[i]}`,
-      name,
-      number: i + 1
-    }));
+    const teks = kouhi.html.selectText(html, "a[href]");
+    const hrefs = kouhi.html.selectAttr(html, "a[href]", "href");
+    const out = [];
+    const dilihat = {};
+    for (let i = 0; i < hrefs.length; i++) {
+      const href = String(hrefs[i] || "");
+      if (!/^\/works\/\d+\/episodes\/\d+$/.test(href)) continue;
+      if (dilihat[href]) continue;
+      dilihat[href] = true;
+      const name = String(teks[i] || "")
+        .replace(/\d{4}年\d{1,2}月\d{1,2}日公開$/, "")
+        .trim() || `Bab ${out.length + 1}`;
+      out.push({ url: `${BASE}${href}`, name, number: out.length + 1 });
+    }
+    return out;
   },
   content(chapterUrl) {
     const html = kouhi.http.get(chapterUrl);

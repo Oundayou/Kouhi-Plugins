@@ -1,6 +1,24 @@
 const API = "https://gutendex.com/books";
 
 const KouhiPlugin = {
+  // Gutendex tidak punya halaman HTML; dua daftar ini memakai API-nya.
+  daftar(urut, page) {
+    const data = JSON.parse(kouhi.http.get(`${API}/?sort=${urut}&page=${page}`));
+    return (data.results || []).slice(0, 20).map((book) => ({
+      url: `${API}/${book.id}`,
+      title: book.title,
+      coverUrl: (book.formats || {})["image/jpeg"] || null
+    }));
+  },
+
+  popular(page) {
+    return this.daftar("popular", page);
+  },
+
+  latest(page) {
+    return this.daftar("descending", page);
+  },
+
   detail(seriesUrl) {
     try {
       const book = JSON.parse(kouhi.http.get(seriesUrl));
