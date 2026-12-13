@@ -272,17 +272,17 @@
       "format": "legacy"
     },
     {
-      "id": "en.kouhi.lagoonscans-com",
+      "id": "en.kouhi.lagoonscans-net",
       "name": "Lagoon Scans",
       "version": "1.0.0",
       "apiVersion": 1,
       "type": "COMIC",
       "lang": "en",
-      "baseUrl": "https://lagoonscans.com",
-      "scriptUrl": "plugins/comic/lagoonscans-com/plugin.js",
-      "sha256": "79c202a98b795d4ebebd4741560bd8afcd0e5186212808bba4d5972109d75d89",
-      "iconUrl": "https://lagoonscans.com/favicon.ico",
-      "description": "Baca comic dari lagoonscans.com langsung di Kouhi Reader. Streaming tanpa unduhan; unduh hanya jika kamu mau.",
+      "baseUrl": "https://lagoonscans.net",
+      "scriptUrl": "plugins/comic/lagoonscans-net/plugin.js",
+      "sha256": "16ec1fe8dcedd78fea788d46421cc5ab17c76abcbbaff36daf65cdff3c23678f",
+      "iconUrl": "https://lagoonscans.net/favicon.ico",
+      "description": "Baca comic dari lagoonscans.net langsung di Kouhi Reader. Streaming tanpa unduhan; unduh hanya jika kamu mau.",
       "engine": "wp",
       "nsfw": false,
       "generated": true,
@@ -1057,18 +1057,6 @@
       "format": "legacy"
     },
     {
-      "id": "ja.kouhi.mangadex",
-      "name": "MangaDex (日本語)",
-      "version": "1.1.0",
-      "apiVersion": 1,
-      "type": "COMIC",
-      "lang": "ja",
-      "baseUrl": "https://mangadex.org",
-      "scriptUrl": "plugins/comic/mangadex-ja/plugin.js",
-      "sha256": "274eef042bfcfcd064a05fd534593e47d57b201a0ddd2273e1a13dff89f56bee",
-      "format": "legacy"
-    },
-    {
       "id": "ko.kouhi.mangadex",
       "name": "MangaDex (한국어)",
       "version": "1.1.0",
@@ -1719,7 +1707,7 @@
   "wings": {
     "comic": {
       "index": "index/comic.json",
-      "count": 67
+      "count": 66
     },
     "novel": {
       "index": "index/novel.json",

@@ -5,7 +5,7 @@
 // Semua situs dibaca LANGSUNG dari jaringan (streaming). Tidak ada unduhan
 // wajib: tombol unduh di app hanya dipakai kalau pengguna memilihnya.
 
-const BASE = "https://lagoonscans.com";
+const BASE = "https://lagoonscans.net";
 const NAME = "Lagoon Scans";
 const TYPE = "COMIC";
 const ENGINE = "wp";

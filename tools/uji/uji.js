@@ -113,6 +113,7 @@ function jalankan(berkas, opsi = {}) {
     hasil.http = laporan().map((p) => ({
       url: p.url,
       kode: p.kode,
+      akhir: p.akhir,
       ms: p.ms,
       ukuran: p.ukuran,
     }));

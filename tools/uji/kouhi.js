@@ -38,6 +38,7 @@ function get(url) {
   const mulai = Date.now();
   let isi = "";
   let kode = "000";
+  let akhir = "";
   try {
     isi = execFileSync(
       "curl",
@@ -45,21 +46,24 @@ function get(url) {
         "-g", "-sS", "-L", "--compressed", "-m", String(Math.max(3, Math.ceil(BATAS / 1000))),
         "-A", pilihUA(url),
         "-H", "Accept-Language: id,en;q=0.8",
-        "-w", "\n__KODE__%{http_code}",
+        // %{url_effective} memperlihatkan ke mana redirect berakhir, supaya
+        // pantau bisa melaporkan situs yang pindah domain.
+        "-w", "\n__KODE__%{http_code}\n__URL__%{url_effective}",
         url,
       ],
       { maxBuffer: 64 * 1024 * 1024, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }
     );
-    const m = isi.match(/\n__KODE__(\d{3})$/);
+    const m = isi.match(/\n__KODE__(\d{3})\n__URL__([^\n]*)$/);
     if (m) {
       kode = m[1];
+      akhir = m[2];
       isi = isi.slice(0, m.index);
     }
   } catch (e) {
     isi = "";
     kode = "gagal";
   }
-  catatan.push({ url, kode, ms: Date.now() - mulai, ukuran: isi.length });
+  catatan.push({ url, kode, akhir, ms: Date.now() - mulai, ukuran: isi.length });
   cache.set(url, isi);
   return isi;
 }

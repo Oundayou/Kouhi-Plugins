@@ -187,6 +187,39 @@ def banding(entri: dict, kini: dict, dulu: dict) -> list[dict]:
     # --- domain ---
     d0 = (dulu or {}).get("domain") or {}
     d1 = kini.get("domain") or {}
+
+    # Dilaporkan tanpa perlu dasar: situs yang mengalihkan ke domain lain berarti
+    # plugin masih menunjuk alamat lama dan harus diperbarui. Ini yang dulu
+    # terlewat kalau dasar belum pernah direkam atau sudah direkam setelah pindah.
+    if d1.get("pindah") and d1.get("hostAkhir"):
+        dulu_host = (d0 or {}).get("hostAkhir")
+        ekor = f" (dasar: {dulu_host})" if dulu_host and dulu_host != d1["hostAkhir"] else ""
+        tambah(
+            PERHATIAN,
+            "domain",
+            f"pindah ke {d1['hostAkhir']}{ekor}; baseUrl plugin masih "
+            f"{host_of(entri['baseUrl'])} — perlu diperbarui",
+        )
+
+    # Halaman plugin yang berakhir di host lain: tanda paling awal situs pindah.
+    # Diperiksa dari catatan HTTP pengujian, tanpa perlu dasar.
+    host_dasar = host_of(entri["baseUrl"])
+    host_pindah = set()
+    for h in (kini.get("http") or []):
+        akhir = h.get("akhir") or ""
+        if not akhir:
+            continue
+        host = host_of(akhir)
+        if host and host != host_dasar:
+            host_pindah.add(host)
+    for host in sorted(host_pindah):
+        tambah(
+            PERHATIAN,
+            "domain",
+            f"halaman dialihkan ke {host}; baseUrl plugin masih {host_dasar} "
+            "— perlu diperbarui",
+        )
+
     if d0 and d1:
         if d0.get("kelas") in ("hidup", "terlindung") and d1.get("kelas") in (
             "dns-mati", "mati", "tls", "timeout",
@@ -198,12 +231,6 @@ def banding(entri: dict, kini: dict, dulu: dict) -> list[dict]:
             "kelas"
         ) in ("hidup", "terlindung"):
             tambah(INFO, "domain", f"domain menjawab lagi (dulu {d0.get('kelas')})")
-        if d1.get("pindah") and d0.get("hostAkhir") != d1.get("hostAkhir"):
-            tambah(
-                PERHATIAN,
-                "domain",
-                f"pindah ke {d1.get('hostAkhir')} (dulu {d0.get('hostAkhir') or host_of(entri['baseUrl'])})",
-            )
 
     # --- struktur & isi ---
     t0 = (dulu or {}).get("tahap") or {}
